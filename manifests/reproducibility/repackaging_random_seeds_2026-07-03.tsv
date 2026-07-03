@@ -1,0 +1,9 @@
+stage	seed_or_rule	evidence_path	notes
+global_training_seed	42	configs/train/pretrain_1p2b_v0_0_9_targeted_clean_cpt.yaml	Used by v0.0.9 CPT train config; SFT/DPO configs also use seed 42.
+target_eval_generation_seed	42	scripts/evaluation/evaluate_target_posttrain_tasks_strict.py	Default strict target generation seed.
+CPT_append_lawbook_plus_opendataloader	41	reproducibility/make_llm_nonmodel_snapshot_2026-06-23_0125/evidence/final_lineage/results/02_training_runs/pretrain_1p2b_v0_0_9_targeted_clean_cpt_initweights_2026-06-15_160758/dataset_manifest.json	First shuffle append stage for lawbook + OpenDataLoader policy pack.
+CPT_append_policy_synthetic	42	reproducibility/make_llm_nonmodel_snapshot_2026-06-23_0125/evidence/final_lineage/results/02_training_runs/pretrain_1p2b_v0_0_9_targeted_clean_cpt_initweights_2026-06-15_160758/dataset_manifest.json	Second shuffle append stage for synthetic policy pack.
+CPT_append_policy_raw_clean	43	reproducibility/make_llm_nonmodel_snapshot_2026-06-23_0125/evidence/final_lineage/results/02_training_runs/pretrain_1p2b_v0_0_9_targeted_clean_cpt_initweights_2026-06-15_160758/dataset_manifest.json	Final combined_2048_shuffle append stage; 4408 blocks, 9027584 tokens.
+stable_split_rule	blake2b digest modulo 10000	reproducibility/make_llm_nonmodel_snapshot_2026-06-23_0125/project/scripts/prepare_maywell_korean_datasets.py	Maywell split is deterministic from record id/text and val_ratio, not a global RNG shuffle.
+nemotron_split_rule	blake2b uuid modulo 10000	reproducibility/make_llm_nonmodel_snapshot_2026-06-23_0125/project/scripts/prepare_nemotron_personas_korea.py	Nemotron split is deterministic by uuid with default val_ratio 0.01.
+tokenizer_shuffle_rule	SentencePiece shuffle_input_sentence=True	reproducibility/make_llm_nonmodel_snapshot_2026-06-23_0125/project/scripts/train_tokenizer.py	Tokenizer training keeps SentencePiece shuffle enabled; exact replay requires the original text stream and environment.

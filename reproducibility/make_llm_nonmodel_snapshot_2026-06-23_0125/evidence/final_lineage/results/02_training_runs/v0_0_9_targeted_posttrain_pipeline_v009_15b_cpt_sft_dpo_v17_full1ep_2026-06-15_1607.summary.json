@@ -1,0 +1,15 @@
+{
+  "run_stamp": "v009_15b_cpt_sft_dpo_v17_full1ep_2026-06-15_1607",
+  "base_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b/checkpoint",
+  "cpt_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/pretrain_1p2b_v0_0_9_targeted_clean_cpt_initweights_2026-06-15_160758/checkpoint_final",
+  "sft_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00097862",
+  "dpo_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_dpo_full1ep_2026-06-16_054138/checkpoint_final",
+  "final_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_dpo_full1ep_2026-06-16_054138/checkpoint_final",
+  "posttrain_pack": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_general_policy_sft_mega_v17_refusal_phrase_cleanup_2026-06-15_1630",
+  "cpt_dataset": "/DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_9_targeted_clean_cpt_80k_2026-06-15_0134/combined_2048_shuffle",
+  "target_eval_dir": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_general_policy_sft_mega_v17_refusal_phrase_cleanup_2026-06-15_1630/target_eval",
+  "pipeline_log": "/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_targeted_posttrain_cpt_sft_dpo_grpo_v009_15b_cpt_sft_dpo_v17_full1ep_2026-06-15_1607.log",
+  "memory_guard_log": "/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_targeted_posttrain_cpt_sft_dpo_grpo_v009_15b_cpt_sft_dpo_v17_full1ep_2026-06-15_1607.memory_guard.log",
+  "launch_manifest": "/DATA/castle/projects/make_llm/results/run_manifests/v0_0_9_targeted_posttrain_cpt_sft_dpo_grpo_v009_15b_cpt_sft_dpo_v17_full1ep_2026-06-15_1607.launch.json",
+  "completed_at_utc": "2026-06-16T07:40:30Z"
+}

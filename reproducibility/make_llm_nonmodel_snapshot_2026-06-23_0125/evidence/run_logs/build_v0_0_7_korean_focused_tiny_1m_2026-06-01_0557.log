@@ -1,0 +1,35 @@
+[2026-06-01T05:57:39Z] wrap mode start threshold_gib=32 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-01T05:57:39Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/build_v0_0_7_streaming_pretrain_pack.py --mode official_korean_focused --split train --output-dir data/05_datasets/pretrain/v0_0_7_korean_focused_tiny_1m_2026-06-01_0557 --target-tokens 1000000 --shard-tokens 1048576 --seq-len 4096 --compat-single-pt --sample-decodes 12 
+[2026-06-01T05:57:39Z] launched child_pid=2406987 process_group=2406987
+[2026-06-01T05:57:39Z] mem_available_gib=188 threshold_gib=32
+[2026-06-01T05:57:44Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:57:49Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:57:54Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:57:59Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:04Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:09Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:14Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:19Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:24Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:29Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:34Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:39Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:44Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:49Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:54Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:58:59Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:04Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:09Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:14Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:19Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:24Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:29Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:34Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:39Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:44Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:49Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:54Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T05:59:59Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:00:05Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:00:10Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:00:15Z] wrap mode finished child_pid=2406987 exit_code=143

@@ -1,0 +1,252 @@
+{
+  "configs/02_model/make_llm_1.2b.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 2048,
+    "intermediate_size": 4096,
+    "num_hidden_layers": 28,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 131072000,
+      "per_layer": 37752832,
+      "transformer_layers": 1057079296,
+      "lm_head": 0,
+      "total": 1188153344,
+      "total_b": 1.188153344
+    },
+    "memory_gib": {
+      "bf16_weights_only": 2.2131080627441406,
+      "bf16_gradients": 2.2131080627441406,
+      "fp32_master_weights": 4.426216125488281,
+      "adam_states_fp32_m_v": 8.852432250976562,
+      "rough_training_state_total_adamw": 17.704864501953125
+    }
+  },
+  "configs/02_model/make_llm_1.34b_32l_probe.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 2048,
+    "intermediate_size": 4096,
+    "num_hidden_layers": 32,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 131072000,
+      "per_layer": 37752832,
+      "transformer_layers": 1208090624,
+      "lm_head": 0,
+      "total": 1339164672,
+      "total_b": 1.339164672
+    },
+    "memory_gib": {
+      "bf16_weights_only": 2.4943885803222656,
+      "bf16_gradients": 2.4943885803222656,
+      "fp32_master_weights": 4.988777160644531,
+      "adam_states_fp32_m_v": 9.977554321289062,
+      "rough_training_state_total_adamw": 19.955108642578125
+    }
+  },
+  "configs/02_model/make_llm_1.49b_36l_probe.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 2048,
+    "intermediate_size": 4096,
+    "num_hidden_layers": 36,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 131072000,
+      "per_layer": 37752832,
+      "transformer_layers": 1359101952,
+      "lm_head": 0,
+      "total": 1490176000,
+      "total_b": 1.490176
+    },
+    "memory_gib": {
+      "bf16_weights_only": 2.7756690979003906,
+      "bf16_gradients": 2.7756690979003906,
+      "fp32_master_weights": 5.551338195800781,
+      "adam_states_fp32_m_v": 11.102676391601562,
+      "rough_training_state_total_adamw": 22.205352783203125
+    }
+  },
+  "configs/02_model/make_llm_1.94b_48l_probe.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 2048,
+    "intermediate_size": 4096,
+    "num_hidden_layers": 48,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 131072000,
+      "per_layer": 37752832,
+      "transformer_layers": 1812135936,
+      "lm_head": 0,
+      "total": 1943209984,
+      "total_b": 1.943209984
+    },
+    "memory_gib": {
+      "bf16_weights_only": 3.6195106506347656,
+      "bf16_gradients": 3.6195106506347656,
+      "fp32_master_weights": 7.239021301269531,
+      "adam_states_fp32_m_v": 14.478042602539062,
+      "rough_training_state_total_adamw": 28.956085205078125
+    }
+  },
+  "configs/02_model/make_llm_2.25b_56l_probe.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 2048,
+    "intermediate_size": 4096,
+    "num_hidden_layers": 56,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 131072000,
+      "per_layer": 37752832,
+      "transformer_layers": 2114158592,
+      "lm_head": 0,
+      "total": 2245232640,
+      "total_b": 2.24523264
+    },
+    "memory_gib": {
+      "bf16_weights_only": 4.182071685791016,
+      "bf16_gradients": 4.182071685791016,
+      "fp32_master_weights": 8.364143371582031,
+      "adam_states_fp32_m_v": 16.728286743164062,
+      "rough_training_state_total_adamw": 33.456573486328125
+    }
+  },
+  "configs/02_model/make_llm_2.52b_2560h_40l_probe.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 2560,
+    "intermediate_size": 5120,
+    "num_hidden_layers": 40,
+    "num_attention_heads": 20,
+    "num_key_value_heads": 10,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 163840000,
+      "per_layer": 58987520,
+      "transformer_layers": 2359500800,
+      "lm_head": 0,
+      "total": 2523343360,
+      "total_b": 2.52334336
+    },
+    "memory_gib": {
+      "bf16_weights_only": 4.7000932693481445,
+      "bf16_gradients": 4.7000932693481445,
+      "fp32_master_weights": 9.400186538696289,
+      "adam_states_fp32_m_v": 18.800373077392578,
+      "rough_training_state_total_adamw": 37.600746154785156
+    }
+  },
+  "configs/02_model/make_llm_3.00b_2560h_48l_probe.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 2560,
+    "intermediate_size": 5120,
+    "num_hidden_layers": 48,
+    "num_attention_heads": 20,
+    "num_key_value_heads": 10,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 163840000,
+      "per_layer": 58987520,
+      "transformer_layers": 2831400960,
+      "lm_head": 0,
+      "total": 2995243520,
+      "total_b": 2.99524352
+    },
+    "memory_gib": {
+      "bf16_weights_only": 5.579075813293457,
+      "bf16_gradients": 5.579075813293457,
+      "fp32_master_weights": 11.158151626586914,
+      "adam_states_fp32_m_v": 22.316303253173828,
+      "rough_training_state_total_adamw": 44.632606506347656
+    }
+  },
+  "configs/02_model/make_llm_3.59b_3072h_40l_probe.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 3072,
+    "intermediate_size": 6144,
+    "num_hidden_layers": 40,
+    "num_attention_heads": 24,
+    "num_key_value_heads": 12,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 196608000,
+      "per_layer": 84940800,
+      "transformer_layers": 3397632000,
+      "lm_head": 0,
+      "total": 3594243072,
+      "total_b": 3.594243072
+    },
+    "memory_gib": {
+      "bf16_weights_only": 6.694799423217773,
+      "bf16_gradients": 6.694799423217773,
+      "fp32_master_weights": 13.389598846435547,
+      "adam_states_fp32_m_v": 26.779197692871094,
+      "rough_training_state_total_adamw": 53.55839538574219
+    }
+  },
+  "configs/02_model/make_llm_4.27b_3072h_48l_probe.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 3072,
+    "intermediate_size": 6144,
+    "num_hidden_layers": 48,
+    "num_attention_heads": 24,
+    "num_key_value_heads": 12,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 196608000,
+      "per_layer": 84940800,
+      "transformer_layers": 4077158400,
+      "lm_head": 0,
+      "total": 4273769472,
+      "total_b": 4.273769472
+    },
+    "memory_gib": {
+      "bf16_weights_only": 7.960515975952148,
+      "bf16_gradients": 7.960515975952148,
+      "fp32_master_weights": 15.921031951904297,
+      "adam_states_fp32_m_v": 31.842063903808594,
+      "rough_training_state_total_adamw": 63.68412780761719
+    }
+  },
+  "configs/02_model/make_llm_4.95b_3072h_56l_probe.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 3072,
+    "intermediate_size": 6144,
+    "num_hidden_layers": 56,
+    "num_attention_heads": 24,
+    "num_key_value_heads": 12,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 196608000,
+      "per_layer": 84940800,
+      "transformer_layers": 4756684800,
+      "lm_head": 0,
+      "total": 4953295872,
+      "total_b": 4.953295872
+    },
+    "memory_gib": {
+      "bf16_weights_only": 9.226232528686523,
+      "bf16_gradients": 9.226232528686523,
+      "fp32_master_weights": 18.452465057373047,
+      "adam_states_fp32_m_v": 36.904930114746094,
+      "rough_training_state_total_adamw": 73.80986022949219
+    }
+  }
+}

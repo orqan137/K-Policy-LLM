@@ -1,0 +1,24 @@
+run_stamp=2026-06-15_0142
+cuda_visible_devices=0
+base_checkpoint=<unset>
+posttrain_pack=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130
+cpt_dataset=/DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_9_targeted_clean_cpt_80k_2026-06-15_0134/combined_2048_shuffle
+target_eval_dir=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/target_eval
+pipe_log=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_targeted_posttrain_cpt_sft_dpo_grpo_2026-06-15_0142.log
+guard_log=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_targeted_posttrain_cpt_sft_dpo_grpo_2026-06-15_0142.memory_guard.log
+
+== free -h ==
+               total        used        free      shared  buff/cache   available
+Mem:           235Gi        43Gi       980Mi        21Mi       191Gi       190Gi
+Swap:             0B          0B          0B
+
+== nvidia-smi ==
+0, NVIDIA RTX A6000, 43831 MiB, 49140 MiB, 100 %
+1, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+2, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+3, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+4, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+
+selected_gpu=0 gpu_free_mib=4721 min_gpu_free_mib=43008
+selected GPU does not have enough free memory for the default v0.0.9 full posttrain settings.
+Use a freer 48GB-class GPU, or explicitly lower SFT_SEQ_LEN/DPO_SEQ_LEN and MIN_GPU_FREE_GIB for a constrained ablation.

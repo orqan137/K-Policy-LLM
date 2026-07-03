@@ -1,0 +1,81 @@
++ cd /DATA/castle/projects/make_llm
++ require_under_castle /DATA/castle/projects/make_llm
++ local path=/DATA/castle/projects/make_llm
++ case "${path}" in
++ require_under_castle /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130
++ local path=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130
++ case "${path}" in
++ require_under_castle /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model
++ local path=/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model
++ case "${path}" in
++ require_under_castle /DATA/castle/projects/make_llm/results/02_training_runs
++ local path=/DATA/castle/projects/make_llm/results/02_training_runs
++ case "${path}" in
++ require_under_castle /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729
++ local path=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729
++ case "${path}" in
++ require_under_castle /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/target_eval
++ local path=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/target_eval
++ case "${path}" in
++ '[' -z '' ']'
+++ find /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729 -maxdepth 1 -type d -name 'checkpoint_best_eval_step_*' -printf '%f\n'
+++ sort
+++ tail -n 1
++ latest_name=checkpoint_best_eval_step_00002600
++ '[' -z checkpoint_best_eval_step_00002600 ']'
++ SFT_CHECKPOINT=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00002600
++ require_under_castle /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00002600
++ local path=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00002600
++ case "${path}" in
++ DPO_TRAIN=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/dpo/train.jsonl
++ DPO_VAL=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/dpo/val.jsonl
++ GRPO_TRAIN=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/grpo_numeric/train.jsonl
++ GRPO_VAL=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/grpo_numeric/val.jsonl
++ DPO_PREFIX=v0_0_9_fasttrack_partial_dpo
++ GRPO_PREFIX=v0_0_9_fasttrack_partial_grpo_numeric
+++ date -u +%Y-%m-%dT%H:%M:%SZ
++ echo fasttrack_started_at_utc=2026-06-15T04:22:15Z
+fasttrack_started_at_utc=2026-06-15T04:22:15Z
++ echo log_path=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_fasttrack_from_current_sft_2026-06-15_fasttrack_042215.log
+log_path=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_fasttrack_from_current_sft_2026-06-15_fasttrack_042215.log
++ echo sft_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00002600
+sft_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00002600
++ echo fast_gpu=1
+fast_gpu=1
++ echo fast_dpo_max_steps=3000
+fast_dpo_max_steps=3000
++ echo fast_grpo_max_steps=1000
+fast_grpo_max_steps=1000
++ echo 'note=fast-track partial candidate; official full pipeline is separate'
+note=fast-track partial candidate; official full pipeline is separate
++ FAST_STAGE_GUARD_LOG=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_fasttrack_train_2026-06-15_fasttrack_042215.memory_guard.log
++ export CUDA_VISIBLE_DEVICES=1
++ CUDA_VISIBLE_DEVICES=1
++ export CUDA_DEVICE_ORDER=PCI_BUS_ID
++ CUDA_DEVICE_ORDER=PCI_BUS_ID
++ export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
++ PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
++ export MIN_MEM_AVAILABLE_GIB=96
++ MIN_MEM_AVAILABLE_GIB=96
++ export POLL_SECONDS=10
++ POLL_SECONDS=10
++ export BREACH_COUNT=3
++ BREACH_COUNT=3
++ export LOG_PATH=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_fasttrack_train_2026-06-15_fasttrack_042215.memory_guard.log
++ LOG_PATH=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_fasttrack_train_2026-06-15_fasttrack_042215.memory_guard.log
++ /DATA/castle/projects/workspace/scripts/memory_guard.sh wrap -- /DATA/castle/envs/make_llm/.venv/bin/python -u scripts/train_reasoning_dpo.py --train-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/dpo/train.jsonl --eval-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/dpo/val.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --policy-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00002600 --reference-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00002600 --output-root /DATA/castle/projects/make_llm/results/02_training_runs --device cuda:0 --seq-len 2048 --micro-batch-size 1 --gradient-accumulation-steps 8 --learning-rate 5e-6 --weight-decay 0.0 --beta 0.1 --max-steps 3000 --max-eval-batches 32 --gradient-checkpointing --run-id-prefix v0_0_9_fasttrack_partial_dpo --run-type v0_0_9_fasttrack_partial_dpo --seed 42
+[2026-06-15T04:22:15Z] wrap mode start threshold_gib=96 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-15T04:22:15Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/train_reasoning_dpo.py --train-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/dpo/train.jsonl --eval-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/dpo/val.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --policy-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00002600 --reference-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00002600 --output-root /DATA/castle/projects/make_llm/results/02_training_runs --device cuda:0 --seq-len 2048 --micro-batch-size 1 --gradient-accumulation-steps 8 --learning-rate 5e-6 --weight-decay 0.0 --beta 0.1 --max-steps 3000 --max-eval-batches 32 --gradient-checkpointing --run-id-prefix v0_0_9_fasttrack_partial_dpo --run-type v0_0_9_fasttrack_partial_dpo --seed 42 
+[2026-06-15T04:22:15Z] launched child_pid=3555038 process_group=3555038
+[2026-06-15T04:22:15Z] mem_available_gib=194 threshold_gib=96
+[2026-06-15T04:22:25Z] mem_available_gib=194 threshold_gib=96
+[2026-06-15T04:22:35Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T04:22:45Z] mem_available_gib=192 threshold_gib=96
+[2026-06-15T04:22:55Z] mem_available_gib=192 threshold_gib=96
+[2026-06-15T04:23:05Z] mem_available_gib=192 threshold_gib=96
+[2026-06-15T04:23:15Z] mem_available_gib=192 threshold_gib=96
+[2026-06-15T04:23:25Z] mem_available_gib=192 threshold_gib=96
+[2026-06-15T04:23:35Z] mem_available_gib=192 threshold_gib=96
+[2026-06-15T04:23:45Z] mem_available_gib=192 threshold_gib=96
+[2026-06-15T04:23:56Z] mem_available_gib=192 threshold_gib=96
+[2026-06-15T04:24:06Z] mem_available_gib=192 threshold_gib=96

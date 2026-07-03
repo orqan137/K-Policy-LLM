@@ -1,0 +1,45 @@
+[2026-05-14T08:19:04Z] wrap mode start threshold_gib=96 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-05-14T08:19:04Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/probe_model_memory.py --model-config configs/02_model/make_llm_4.61b_3072h_52l_probe.yaml --seq-len 4096 --batch-size 1 --dtype bf16 --backward --optimizer adamw --gradient-checkpointing --output results/00_data_audit/model_memory_probe/a6000_4p61b_3072h_52l_seq4096_backward_gc_adamw.json 
+[2026-05-14T08:19:04Z] launched child_pid=1814683 process_group=1814683
+[2026-05-14T08:19:04Z] mem_available_gib=197 threshold_gib=96
+[2026-05-14T08:19:09Z] mem_available_gib=196 threshold_gib=96
+[2026-05-14T08:19:14Z] mem_available_gib=196 threshold_gib=96
+[2026-05-14T08:19:19Z] mem_available_gib=196 threshold_gib=96
+[2026-05-14T08:19:24Z] mem_available_gib=196 threshold_gib=96
+[2026-05-14T08:19:29Z] mem_available_gib=193 threshold_gib=96
+[2026-05-14T08:19:34Z] mem_available_gib=189 threshold_gib=96
+[2026-05-14T08:19:39Z] mem_available_gib=186 threshold_gib=96
+[2026-05-14T08:19:44Z] mem_available_gib=181 threshold_gib=96
+[2026-05-14T08:19:49Z] mem_available_gib=179 threshold_gib=96
+[2026-05-14T08:19:54Z] mem_available_gib=179 threshold_gib=96
+[2026-05-14T08:19:59Z] mem_available_gib=179 threshold_gib=96
+[2026-05-14T08:20:04Z] mem_available_gib=179 threshold_gib=96
+[2026-05-14T08:20:09Z] mem_available_gib=194 threshold_gib=96
+{
+  "created_at_utc": "2026-05-14T08:20:12Z",
+  "model_config": "configs/02_model/make_llm_4.61b_3072h_52l_probe.yaml",
+  "params": 4613532672,
+  "params_b": 4.613532672,
+  "batch_size": 1,
+  "seq_len": 4096,
+  "vocab_size": 64000,
+  "dtype": "bf16",
+  "device": "cuda:0",
+  "device_name": "NVIDIA RTX A6000",
+  "device_total_gib": 47.41253662109375,
+  "cuda_visible_devices": "0",
+  "cuda_device_order": "PCI_BUS_ID",
+  "backward": true,
+  "optimizer": "adamw",
+  "gradient_checkpointing": true,
+  "loss": 11.650492668151855,
+  "init_seconds": 43.49267244338989,
+  "step_seconds": 5.241623401641846,
+  "tokens_per_second": 781.4372926366668,
+  "memory_gib": {
+    "peak_after_init": 8.59340524673462,
+    "peak_total": 43.488661766052246
+  }
+}
+[2026-05-14T08:20:14Z] mem_available_gib=197 threshold_gib=96
+[2026-05-14T08:20:19Z] wrap mode finished child_pid=1814683 exit_code=0

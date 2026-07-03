@@ -1,0 +1,39 @@
+{
+  "schema_version": "election_grounded_instruction_eval_manifest_v1",
+  "created_at_utc": "2026-05-22T13:18:18Z",
+  "script": "scripts/build_election_instruction_eval.py",
+  "input_dir": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed",
+  "xlsx_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1250_ocr_fixed/xlsx_sheets.jsonl",
+  "sft_output_dir": "data/05_datasets/sft/election_grounded_seed_v0_0_2",
+  "eval_output_dir": "data/05_datasets/eval/election_grounded_v0_0_2",
+  "counts": {
+    "train": 4000,
+    "val": 300,
+    "eval": 500,
+    "numeric_eval": 82
+  },
+  "task_counts": {
+    "election_policy_grounded_summary": 884,
+    "election_policy_field_classification": 1271,
+    "election_policy_grounding_limits": 1271,
+    "election_policy_comparison": 1374
+  },
+  "split_policy": {
+    "sft_train": "rag_chunks split=train, narrative_text only",
+    "sft_val": "rag_chunks split=val, narrative_text only",
+    "eval": "heldout_eval_source, narrative_text only",
+    "table_policy": "table_pdf_text kept as RAG/eval source; not converted into SFT until numeric QA is verifiable",
+    "numeric_eval": "xlsx_sheets-derived deterministic first-turnout regional comparisons"
+  },
+  "notes": [
+    "Examples are grounded/extractive instruction seeds, not human-verified final alignment data.",
+    "Held-out eval source is copied separately so generated eval items can be audited against source chunks."
+  ],
+  "paths": {
+    "sft_train": "data/05_datasets/sft/election_grounded_seed_v0_0_2/train.jsonl",
+    "sft_val": "data/05_datasets/sft/election_grounded_seed_v0_0_2/val.jsonl",
+    "eval": "data/05_datasets/eval/election_grounded_v0_0_2/eval.jsonl",
+    "numeric_eval": "data/05_datasets/eval/election_grounded_v0_0_2/numeric_eval.jsonl",
+    "eval_source": "data/05_datasets/eval/election_grounded_v0_0_2/heldout_eval_source.jsonl"
+  }
+}

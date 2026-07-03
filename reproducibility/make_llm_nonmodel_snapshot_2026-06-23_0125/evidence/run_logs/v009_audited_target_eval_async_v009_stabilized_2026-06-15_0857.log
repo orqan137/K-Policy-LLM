@@ -1,0 +1,21 @@
+run_stamp=v009_stabilized_2026-06-15_0857
+watch_start_epoch=1781513868
+cuda_visible_devices=1
+target_eval_dir=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_stabilized_posttrain_2026-06-15_085440/target_eval
+watch_log=/DATA/castle/projects/make_llm/results/run_logs/v009_audited_target_eval_async_v009_stabilized_2026-06-15_0857.log
+guard_log=/DATA/castle/projects/make_llm/results/run_logs/v009_audited_target_eval_async_v009_stabilized_2026-06-15_0857.memory_guard.log
+
+== free -h ==
+               total        used        free      shared  buff/cache   available
+Mem:           235Gi        36Gi       7.9Gi       5.0Mi       191Gi       197Gi
+Swap:             0B          0B          0B
+
+== nvidia-smi ==
+0, NVIDIA RTX A6000, 0 MiB, 48551 MiB, 49140 MiB, 0 %
+1, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20029 MiB, 20475 MiB, 0 %
+2, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20029 MiB, 20475 MiB, 0 %
+3, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20029 MiB, 20475 MiB, 2 %
+4, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20029 MiB, 20475 MiB, 0 %
+
+selected_eval_gpu=1 gpu_free_mib=20029 min_eval_gpu_free_mib=10240
+

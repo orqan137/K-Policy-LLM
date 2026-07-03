@@ -1,0 +1,72 @@
+{
+  "run_stamp_utc": "2026-05-14_0555",
+  "raw_zip_root": "/DATA/castle/projects/make_llm/data/00_raw_zips",
+  "extracted_raw_root": "/DATA/castle/projects/make_llm/data/01_extracted",
+  "datasets": {
+    "022": {
+      "dataset_name": "022",
+      "archives": 17,
+      "members": 139485,
+      "compressed_bytes": 533741308,
+      "uncompressed_bytes": 1865149622,
+      "extract_root": "/DATA/castle/projects/make_llm/data/01_extracted/022",
+      "by_split_kind": {
+        "Sublabel::sublabel": {
+          "archives": 1,
+          "members": 48849,
+          "uncompressed_bytes": 1368079328
+        },
+        "Training::label": {
+          "archives": 4,
+          "members": 40282,
+          "uncompressed_bytes": 299650860
+        },
+        "Training::source": {
+          "archives": 4,
+          "members": 40282,
+          "uncompressed_bytes": 142218700
+        },
+        "Validation::label": {
+          "archives": 4,
+          "members": 5036,
+          "uncompressed_bytes": 37594352
+        },
+        "Validation::source": {
+          "archives": 4,
+          "members": 5036,
+          "uncompressed_bytes": 17606382
+        }
+      }
+    },
+    "030": {
+      "dataset_name": "030",
+      "archives": 4,
+      "members": 117994,
+      "compressed_bytes": 9608372142,
+      "uncompressed_bytes": 40976995331,
+      "extract_root": "/DATA/castle/projects/make_llm/data/01_extracted/030",
+      "by_split_kind": {
+        "Training::label": {
+          "archives": 1,
+          "members": 51830,
+          "uncompressed_bytes": 24360196432
+        },
+        "Training::source": {
+          "archives": 1,
+          "members": 51830,
+          "uncompressed_bytes": 12032606739
+        },
+        "Validation::label": {
+          "archives": 1,
+          "members": 7167,
+          "uncompressed_bytes": 3045725564
+        },
+        "Validation::source": {
+          "archives": 1,
+          "members": 7167,
+          "uncompressed_bytes": 1538466596
+        }
+      }
+    }
+  }
+}

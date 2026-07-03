@@ -1,0 +1,1671 @@
+/DATA/castle/envs/make_llm/.venv/lib/python3.10/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+{
+  "schema_version": "election_raw_pdf_extraction_manifest_v1",
+  "created_at_utc": "2026-05-22T12:31:32Z",
+  "ended_at_utc": "2026-05-22T12:32:32Z",
+  "script": "scripts/extract_election_raw_pdf.py",
+  "input_dir": "data/00_raw_external/raw_pdf",
+  "output_dir": "data/01_extracted/external/election_raw_pdf_2026-05-22_1231",
+  "max_pdfs": null,
+  "max_pages_per_pdf": null,
+  "max_zip_files": null,
+  "max_xlsx_per_zip": null,
+  "chunk_max_chars": 2400,
+  "chunk_min_chars": 120,
+  "pdf_summary": {
+    "pdf_files": 34,
+    "root_pdf_files": 18,
+    "zip_pdf_files": 16,
+    "pdf_documents_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1231/pdf_documents.jsonl",
+    "pdf_pages_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1231/pdf_pages.jsonl",
+    "pdf_chunks_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1231/pdf_chunks.jsonl",
+    "document_records": 34,
+    "page_records": 13491,
+    "chunk_records": 6764,
+    "document_stats": [
+      {
+        "doc_id": "election_pdf_95ac2b3f5bb3",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/5회지선_당선자공약_본문_인쇄용.pdf",
+        "source_file_name": "5회지선_당선자공약_본문_인쇄용.pdf",
+        "page_count": 1104,
+        "pages_extracted": 1104,
+        "empty_pages": 22,
+        "chars": 688439,
+        "chunks": 310,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 5,
+        "election_round_start": 5,
+        "election_round_end": 5,
+        "election_rounds": [
+          5
+        ],
+        "election_type": "local_election",
+        "material_type": "winner_pledge_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 5,
+          "election_round_start": 5,
+          "election_round_end": 5,
+          "election_rounds": [
+            5
+          ],
+          "election_type": "local_election",
+          "material_type": "winner_pledge_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_a500bee5ae7b",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/5회지선_정책정당 공약모음집.pdf",
+        "source_file_name": "5회지선_정책정당 공약모음집.pdf",
+        "page_count": 1272,
+        "pages_extracted": 1272,
+        "empty_pages": 32,
+        "chars": 769107,
+        "chunks": 348,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 5,
+        "election_round_start": 5,
+        "election_round_end": 5,
+        "election_rounds": [
+          5
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 5,
+          "election_round_start": 5,
+          "election_round_end": 5,
+          "election_rounds": [
+            5
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_703c0e24bdee",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/[결과보고서] 제21대 국회의원선거 투표율 분석.pdf",
+        "source_file_name": "[결과보고서] 제21대 국회의원선거 투표율 분석.pdf",
+        "page_count": 164,
+        "pages_extracted": 164,
+        "empty_pages": 14,
+        "chars": 235687,
+        "chunks": 111,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_d7b55abb3cee",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/[결과보고서]_제8회_전국동시지방선거_투표율_분석.pdf",
+        "source_file_name": "[결과보고서]_제8회_전국동시지방선거_투표율_분석.pdf",
+        "page_count": 696,
+        "pages_extracted": 696,
+        "empty_pages": 19,
+        "chars": 1605531,
+        "chunks": 741,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 8,
+        "election_round_start": 8,
+        "election_round_end": 8,
+        "election_rounds": [
+          8
+        ],
+        "election_type": "local_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 8,
+          "election_round_start": 8,
+          "election_round_end": 8,
+          "election_rounds": [
+            8
+          ],
+          "election_type": "local_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_5cfb7b934e28",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/대통령선거__정당·후보자_정책공약_모음집(제15대~제21대).pdf",
+        "source_file_name": "대통령선거__정당·후보자_정책공약_모음집(제15대~제21대).pdf",
+        "page_count": 1038,
+        "pages_extracted": 1038,
+        "empty_pages": 38,
+        "chars": 570837,
+        "chunks": 258,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": null,
+        "election_round_start": 15,
+        "election_round_end": 21,
+        "election_rounds": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "election_type": "presidential_election",
+        "material_type": "candidate_or_party_pledge_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round_start": 15,
+          "election_round_end": 21,
+          "election_rounds": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "election_type": "presidential_election",
+          "material_type": "candidate_or_party_pledge_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_c47b2b780b6b",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/정당정책_모음집(지선).pdf",
+        "source_file_name": "정당정책_모음집(지선).pdf",
+        "page_count": 222,
+        "pages_extracted": 222,
+        "empty_pages": 3,
+        "chars": 106783,
+        "chunks": 48,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 8,
+        "election_round_start": 8,
+        "election_round_end": 8,
+        "election_rounds": [
+          8
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 8,
+          "election_round_start": 8,
+          "election_round_end": 8,
+          "election_rounds": [
+            8
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_66647bf802e4",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제21대_대통령선거_선거여론조사_백서_게시용.pdf",
+        "source_file_name": "제21대_대통령선거_선거여론조사_백서_게시용.pdf",
+        "page_count": 191,
+        "pages_extracted": 191,
+        "empty_pages": 7,
+        "chars": 137857,
+        "chunks": 63,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "presidential_election",
+        "material_type": "election_survey_report",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "presidential_election",
+          "material_type": "election_survey_report"
+        }
+      },
+      {
+        "doc_id": "election_pdf_ccd3271d44e2",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제21대_대통령선거_투표율_분석.pdf",
+        "source_file_name": "제21대_대통령선거_투표율_분석.pdf",
+        "page_count": 204,
+        "pages_extracted": 204,
+        "empty_pages": 18,
+        "chars": 335209,
+        "chunks": 155,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "presidential_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "presidential_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_e758287aea4e",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제22대_국회의원선거_정당정책_모음집.pdf",
+        "source_file_name": "제22대_국회의원선거_정당정책_모음집.pdf",
+        "page_count": 541,
+        "pages_extracted": 541,
+        "empty_pages": 23,
+        "chars": 312122,
+        "chunks": 141,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 22,
+        "election_round_start": 22,
+        "election_round_end": 22,
+        "election_rounds": [
+          22
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "party_policy_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 22,
+          "election_round_start": 22,
+          "election_round_end": 22,
+          "election_rounds": [
+            22
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_8442b587973f",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제22대_국회의원선거_총람.pdf",
+        "source_file_name": "제22대_국회의원선거_총람.pdf",
+        "page_count": 1514,
+        "pages_extracted": 1514,
+        "empty_pages": 17,
+        "chars": 2050234,
+        "chunks": 931,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 22,
+        "election_round_start": 22,
+        "election_round_end": 22,
+        "election_rounds": [
+          22
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "election_compendium",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 22,
+          "election_round_start": 22,
+          "election_round_end": 22,
+          "election_rounds": [
+            22
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "election_compendium"
+        }
+      },
+      {
+        "doc_id": "election_pdf_79a8b0352e98",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제22대_국회의원선거_투표율_분석.pdf",
+        "source_file_name": "제22대_국회의원선거_투표율_분석.pdf",
+        "page_count": 190,
+        "pages_extracted": 190,
+        "empty_pages": 15,
+        "chars": 342487,
+        "chunks": 168,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 22,
+        "election_round_start": 22,
+        "election_round_end": 22,
+        "election_rounds": [
+          22
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 22,
+          "election_round_start": 22,
+          "election_round_end": 22,
+          "election_rounds": [
+            22
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_832a71e904f5",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제5회 지방선거 투표율분석.pdf",
+        "source_file_name": "제5회 지방선거 투표율분석.pdf",
+        "page_count": 240,
+        "pages_extracted": 240,
+        "empty_pages": 5,
+        "chars": 436709,
+        "chunks": 201,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 5,
+        "election_round_start": 5,
+        "election_round_end": 5,
+        "election_rounds": [
+          5
+        ],
+        "election_type": "local_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 5,
+          "election_round_start": 5,
+          "election_round_end": 5,
+          "election_rounds": [
+            5
+          ],
+          "election_type": "local_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_1f6917ebcc8f",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제6회 전국동시지방선거투표율분석.pdf",
+        "source_file_name": "제6회 전국동시지방선거투표율분석.pdf",
+        "page_count": 415,
+        "pages_extracted": 415,
+        "empty_pages": 7,
+        "chars": 842222,
+        "chunks": 460,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 6,
+        "election_round_start": 6,
+        "election_round_end": 6,
+        "election_rounds": [
+          6
+        ],
+        "election_type": "local_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 6,
+          "election_round_start": 6,
+          "election_round_end": 6,
+          "election_rounds": [
+            6
+          ],
+          "election_type": "local_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_c25262a3695f",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제6회 지방선거 당선인 선거공약 모음집(최종).pdf",
+        "source_file_name": "제6회 지방선거 당선인 선거공약 모음집(최종).pdf",
+        "page_count": 1209,
+        "pages_extracted": 1209,
+        "empty_pages": 25,
+        "chars": 746597,
+        "chunks": 338,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 6,
+        "election_round_start": 6,
+        "election_round_end": 6,
+        "election_rounds": [
+          6
+        ],
+        "election_type": "local_election",
+        "material_type": "winner_pledge_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 6,
+          "election_round_start": 6,
+          "election_round_end": 6,
+          "election_rounds": [
+            6
+          ],
+          "election_type": "local_election",
+          "material_type": "winner_pledge_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_0249ea4d3589",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제6회 지선_정당_정책공약모음집_최종.pdf",
+        "source_file_name": "제6회 지선_정당_정책공약모음집_최종.pdf",
+        "page_count": 849,
+        "pages_extracted": 849,
+        "empty_pages": 50,
+        "chars": 575188,
+        "chunks": 261,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 6,
+        "election_round_start": 6,
+        "election_round_end": 6,
+        "election_rounds": [
+          6
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 6,
+          "election_round_start": 6,
+          "election_round_end": 6,
+          "election_rounds": [
+            6
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_4abfb48388f4",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회 전국동시지방선거 투표율 분석.pdf",
+        "source_file_name": "제7회 전국동시지방선거 투표율 분석.pdf",
+        "page_count": 494,
+        "pages_extracted": 494,
+        "empty_pages": 12,
+        "chars": 1152286,
+        "chunks": 546,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_d40f2c404262",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회지선_당선인공약집_최종 파일.pdf",
+        "source_file_name": "제7회지선_당선인공약집_최종 파일.pdf",
+        "page_count": 1044,
+        "pages_extracted": 1044,
+        "empty_pages": 25,
+        "chars": 741680,
+        "chunks": 324,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "winner_pledge_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "winner_pledge_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_960f66484dac",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제8회_전국동시지방선거_당선인공약집.pdf",
+        "source_file_name": "제8회_전국동시지방선거_당선인공약집.pdf",
+        "page_count": 1086,
+        "pages_extracted": 1086,
+        "empty_pages": 23,
+        "chars": 701711,
+        "chunks": 320,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 8,
+        "election_round_start": 8,
+        "election_round_end": 8,
+        "election_rounds": [
+          8
+        ],
+        "election_type": "local_election",
+        "material_type": "winner_pledge_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 8,
+          "election_round_start": 8,
+          "election_round_end": 8,
+          "election_rounds": [
+            8
+          ],
+          "election_type": "local_election",
+          "material_type": "winner_pledge_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_f3a49b8de3b4",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/[DATA] 제21대 국회의원선거 투표율 분석.zip",
+        "source_file_name": "[통계자료] 제21대 국회의원선거 투표율 분석.pdf",
+        "page_count": 792,
+        "pages_extracted": 792,
+        "empty_pages": 14,
+        "chars": 2070478,
+        "chunks": 957,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "archive_path": "data/00_raw_external/raw_pdf/[DATA] 제21대 국회의원선거 투표율 분석.zip",
+        "archive_file_name": "[DATA] 제21대 국회의원선거 투표율 분석.zip",
+        "archive_sha256": "0b07d5dfe90b6ccd040f6ddcb91231471accefcdffb26f55922658f5afc57d46",
+        "zip_member_name": "[통계자료] 제21대 국회의원선거 투표율 분석.pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_11aca59754f6",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(한반도미래연합).pdf",
+        "page_count": 10,
+        "pages_extracted": 10,
+        "empty_pages": 0,
+        "chars": 4405,
+        "chunks": 2,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(한반도미래연합).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_eafa39d5e57e",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(더불어민주당).pdf",
+        "page_count": 20,
+        "pages_extracted": 20,
+        "empty_pages": 0,
+        "chars": 15033,
+        "chunks": 7,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(더불어민주당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_9f3daaaeaf8b",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(대한애국당).pdf",
+        "page_count": 13,
+        "pages_extracted": 13,
+        "empty_pages": 0,
+        "chars": 8315,
+        "chunks": 4,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(대한애국당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_fa31a9d91e1a",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(민주평화당).pdf",
+        "page_count": 20,
+        "pages_extracted": 20,
+        "empty_pages": 0,
+        "chars": 10148,
+        "chunks": 5,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(민주평화당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_400404e84868",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(바른미래당).pdf",
+        "page_count": 20,
+        "pages_extracted": 20,
+        "empty_pages": 0,
+        "chars": 13819,
+        "chunks": 7,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(바른미래당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_d5e7e5cbc711",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(자유한국당).pdf",
+        "page_count": 10,
+        "pages_extracted": 10,
+        "empty_pages": 0,
+        "chars": 11686,
+        "chunks": 6,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(자유한국당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_64049c812ed3",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(진리대한당).pdf",
+        "page_count": 10,
+        "pages_extracted": 10,
+        "empty_pages": 0,
+        "chars": 10055,
+        "chunks": 5,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(진리대한당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_02b7a76a7d85",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(우리미래).pdf",
+        "page_count": 11,
+        "pages_extracted": 11,
+        "empty_pages": 0,
+        "chars": 11627,
+        "chunks": 6,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(우리미래).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_65e0d1d03e02",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(친박연대).pdf",
+        "page_count": 20,
+        "pages_extracted": 20,
+        "empty_pages": 0,
+        "chars": 21543,
+        "chunks": 10,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(친박연대).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_01c6de105fc8",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(노동당).pdf",
+        "page_count": 18,
+        "pages_extracted": 18,
+        "empty_pages": 0,
+        "chars": 10915,
+        "chunks": 5,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(노동당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_4cc911bf0819",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(녹색당).pdf",
+        "page_count": 14,
+        "pages_extracted": 14,
+        "empty_pages": 0,
+        "chars": 8848,
+        "chunks": 4,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(녹색당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_4a1a06d5215c",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(민중당).pdf",
+        "page_count": 20,
+        "pages_extracted": 20,
+        "empty_pages": 0,
+        "chars": 14059,
+        "chunks": 7,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(민중당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_83dff2430da8",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(정의당).pdf",
+        "page_count": 20,
+        "pages_extracted": 20,
+        "empty_pages": 0,
+        "chars": 15072,
+        "chunks": 7,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(정의당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_8e3e6e9d2a14",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(코리아).pdf",
+        "page_count": 10,
+        "pages_extracted": 10,
+        "empty_pages": 0,
+        "chars": 8234,
+        "chunks": 4,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(코리아).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_86bd2d6436b6",
+        "source_type": "zip_pdf",
+        "source_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "source_file_name": "10대공약(홍익당).pdf",
+        "page_count": 10,
+        "pages_extracted": 10,
+        "empty_pages": 0,
+        "chars": 7315,
+        "chunks": 4,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "archive_path": "data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "archive_sha256": "f9622bf8957e2d11acd3b45806b5cf8f6e82a3abb95295023ad075f18e1dc5e3",
+        "zip_member_name": "10대공약(홍익당).pdf",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      }
+    ]
+  },
+  "xlsx_summary": {
+    "zip_files": 10,
+    "xlsx_sheets_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1231/xlsx_sheets.jsonl",
+    "xlsx_sheet_records": 956,
+    "archive_stats": [
+      {
+        "archive_id": "election_zip_eafe1e9a0e7d",
+        "archive_file_name": "(세부)통계자료-1(표본조사)(엑셀).zip",
+        "xlsx_files": 0,
+        "sheet_records": 0,
+        "errors": 0,
+        "extension_counts": {
+          ".xls": 39
+        },
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": null,
+        "election_round_start": null,
+        "election_round_end": null,
+        "election_rounds": null,
+        "election_type": "unknown",
+        "material_type": "election_document",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_type": "unknown",
+          "material_type": "election_document"
+        }
+      },
+      {
+        "archive_id": "election_zip_46e4328027fb",
+        "archive_file_name": "5회지선읍면동별개표자료.zip",
+        "xlsx_files": 0,
+        "sheet_records": 0,
+        "errors": 0,
+        "extension_counts": {
+          ".xls": 2395
+        },
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 5,
+        "election_round_start": 5,
+        "election_round_end": 5,
+        "election_rounds": [
+          5
+        ],
+        "election_type": "local_election",
+        "material_type": "vote_count_data",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 5,
+          "election_round_start": 5,
+          "election_round_end": 5,
+          "election_rounds": [
+            5
+          ],
+          "election_type": "local_election",
+          "material_type": "vote_count_data"
+        }
+      },
+      {
+        "archive_id": "election_zip_42bfa1825d46",
+        "archive_file_name": "[DATA] 제21대 국회의원선거 투표율 분석.zip",
+        "xlsx_files": 75,
+        "sheet_records": 303,
+        "errors": 0,
+        "extension_counts": {
+          ".pdf": 1,
+          ".xlsx": 75
+        },
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "archive_id": "election_zip_3551be43607b",
+        "archive_file_name": "[DATA]_제21대_대통령선거_투표율_분석_통계자료.zip",
+        "xlsx_files": 72,
+        "sheet_records": 216,
+        "errors": 0,
+        "extension_counts": {
+          ".xlsx": 72
+        },
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "presidential_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "presidential_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "archive_id": "election_zip_70676583aa4c",
+        "archive_file_name": "[DATA]_제22대_국회의원선거_투표율_분석_통계_자료.zip",
+        "xlsx_files": 72,
+        "sheet_records": 264,
+        "errors": 0,
+        "extension_counts": {
+          ".xlsx": 73
+        },
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 22,
+        "election_round_start": 22,
+        "election_round_end": 22,
+        "election_rounds": [
+          22
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 22,
+          "election_round_start": 22,
+          "election_round_end": 22,
+          "election_rounds": [
+            22
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "archive_id": "election_zip_1a48d6dca3af",
+        "archive_file_name": "[DATA]제8회_전국동시지방선거_투표율_분석.zip",
+        "xlsx_files": 64,
+        "sheet_records": 160,
+        "errors": 0,
+        "extension_counts": {
+          ".xlsx": 65
+        },
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 8,
+        "election_round_start": 8,
+        "election_round_end": 8,
+        "election_rounds": [
+          8
+        ],
+        "election_type": "local_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 8,
+          "election_round_start": 8,
+          "election_round_end": 8,
+          "election_rounds": [
+            8
+          ],
+          "election_type": "local_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "archive_id": "election_zip_8285381b2d06",
+        "archive_file_name": "제5회 지방선거 투표율분석(한글hwp).zip",
+        "xlsx_files": 0,
+        "sheet_records": 0,
+        "errors": 0,
+        "extension_counts": {
+          ".hwp": 2
+        },
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 5,
+        "election_round_start": 5,
+        "election_round_end": 5,
+        "election_rounds": [
+          5
+        ],
+        "election_type": "local_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 5,
+          "election_round_start": 5,
+          "election_round_end": 5,
+          "election_rounds": [
+            5
+          ],
+          "election_type": "local_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "archive_id": "election_zip_de98d1e7fe3e",
+        "archive_file_name": "제6회 전국동시지방선거 읍면동별 개표결과(총괄-시도별).zip",
+        "xlsx_files": 1,
+        "sheet_records": 4,
+        "errors": 0,
+        "extension_counts": {
+          ".xlsx": 1,
+          ".zip": 16
+        },
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 6,
+        "election_round_start": 6,
+        "election_round_end": 6,
+        "election_rounds": [
+          6
+        ],
+        "election_type": "local_election",
+        "material_type": "vote_count_data",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 6,
+          "election_round_start": 6,
+          "election_round_end": 6,
+          "election_rounds": [
+            6
+          ],
+          "election_type": "local_election",
+          "material_type": "vote_count_data"
+        }
+      },
+      {
+        "archive_id": "election_zip_54cfdb7d5c65",
+        "archive_file_name": "제7회_전국동시지방선거_정당의_정책공약.zip",
+        "xlsx_files": 0,
+        "sheet_records": 0,
+        "errors": 0,
+        "extension_counts": {
+          ".pdf": 15
+        },
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "archive_id": "election_zip_55aa3330362b",
+        "archive_file_name": "제8회_전국동시지방선거_읍면동별_개표결과-게시판게시.zip",
+        "xlsx_files": 9,
+        "sheet_records": 9,
+        "errors": 0,
+        "extension_counts": {
+          ".xlsx": 9
+        },
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 8,
+        "election_round_start": 8,
+        "election_round_end": 8,
+        "election_rounds": [
+          8
+        ],
+        "election_type": "local_election",
+        "material_type": "vote_count_data",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 8,
+          "election_round_start": 8,
+          "election_round_end": 8,
+          "election_rounds": [
+            8
+          ],
+          "election_type": "local_election",
+          "material_type": "vote_count_data"
+        }
+      }
+    ]
+  },
+  "material_type_counts": {
+    "winner_pledge_collection": 4,
+    "party_policy_collection": 19,
+    "turnout_analysis": 8,
+    "candidate_or_party_pledge_collection": 1,
+    "election_survey_report": 1,
+    "election_compendium": 1
+  },
+  "election_type_counts": {
+    "local_election": 26,
+    "national_assembly_election": 5,
+    "presidential_election": 3
+  }
+}
+	Command being timed: "/DATA/castle/envs/make_llm/.venv/bin/python scripts/extract_election_raw_pdf.py --output-dir data/01_extracted/external/election_raw_pdf_2026-05-22_1231"
+	User time (seconds): 64.97
+	System time (seconds): 1.24
+	Percent of CPU this job got: 109%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:00.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 526576
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 556747
+	Voluntary context switches: 106
+	Involuntary context switches: 1660
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 302792
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

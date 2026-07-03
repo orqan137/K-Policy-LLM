@@ -1,0 +1,20 @@
+{
+  "run_stamp": "v009_15b_cpt_sft_dpo_v17_fast_2026-06-15_1554",
+  "stage": "v0.0.9_targeted_posttrain",
+  "project": "/DATA/castle/projects/make_llm",
+  "canonical_env": "/DATA/castle/envs/make_llm/.venv/bin/python",
+  "start_time_utc": "2026-06-15T15:54:33Z",
+  "base_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b/checkpoint",
+  "tokenizer": "/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "model_config": "/DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b_v0_0_9_80k.yaml",
+  "posttrain_pack": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_general_policy_sft_mega_v17_refusal_phrase_cleanup_2026-06-15_1630",
+  "cpt_dataset": "/DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_9_targeted_clean_cpt_80k_2026-06-15_0134/combined_2048_shuffle",
+  "target_eval_dir": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_general_policy_sft_mega_v17_refusal_phrase_cleanup_2026-06-15_1630/target_eval",
+  "pipeline_log": "/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_targeted_posttrain_cpt_sft_dpo_grpo_v009_15b_cpt_sft_dpo_v17_fast_2026-06-15_1554.log",
+  "memory_guard_log": "/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_targeted_posttrain_cpt_sft_dpo_grpo_v009_15b_cpt_sft_dpo_v17_fast_2026-06-15_1554.memory_guard.log",
+  "output_root": "/DATA/castle/projects/make_llm/results/02_training_runs",
+  "eval_root": "/DATA/castle/projects/make_llm/results/03_evals/target_posttrain_tasks",
+  "cuda_visible_devices": "0",
+  "scope": "/DATA/castle only",
+  "method": "CPT -> SFT -> DPO -> optional GRPO numeric; target_eval after trainable instruction stages"
+}

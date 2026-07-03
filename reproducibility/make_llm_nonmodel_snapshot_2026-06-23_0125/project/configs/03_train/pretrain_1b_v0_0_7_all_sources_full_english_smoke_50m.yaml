@@ -1,0 +1,27 @@
+run_type: pretrain_1b_v0_0_7_all_sources_full_english_smoke_50m
+run_id_prefix: pretrain_1b_v0_0_7_all_sources_full_english_smoke_50m
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.0b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_7_all_sources_full_english_smoke_50m_2026-06-01_0700
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 12200
+learning_rate: 2.0e-4
+weight_decay: 0.1
+warmup_steps: 150
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 2440
+eval_every_steps: 2440
+seed: 42
+notes:
+  - v0.0.7 all-source full-English 50M-token smoke, not the full official run.
+  - Starts from random 1.0B weights and uses no resume checkpoint.
+  - Dataset includes legacy phase1 sources as separate groups: NIKL news, AIHub 030 web, AIHub 022 law, AIHub 023 assembly, KParlty, assembly summary, policy RSS.
+  - Dataset also includes election policy, AIHub 121 Korean, AIHub 121 RaG, all-English external cap for this smoke, and Nemotron Korea.
+  - Use --prefer-shards to verify the full-scale sharded loading path.

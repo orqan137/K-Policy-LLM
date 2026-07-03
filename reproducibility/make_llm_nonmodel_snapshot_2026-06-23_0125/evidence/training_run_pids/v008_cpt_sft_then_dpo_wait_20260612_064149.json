@@ -1,0 +1,8 @@
+{
+  "session": "v008_cpt_sft_then_dpo_wait_20260612_064149",
+  "stage": "wait CPT->SFT then DPO",
+  "cuda_visible_devices": "1",
+  "script": "/DATA/castle/projects/make_llm/scripts/run_v0_0_8_wait_cpt_sft_then_dpo_rtx_compare.sh",
+  "log": "/DATA/castle/projects/make_llm/results/02_training_runs/logs/v008_cpt_sft_then_dpo_wait_20260612_064149.log",
+  "started_utc": "2026-06-12T06:41:49Z"
+}

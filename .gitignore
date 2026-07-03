@@ -14,7 +14,20 @@ cache/
 __pycache__/
 *.pyc
 
+# Reproducibility snapshots intentionally preserve small logs/cache metadata.
+!reproducibility/
+!reproducibility/**
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.parquet
+*.arrow
+*.npy
+*.npz
+
 # Local environment files.
 .venv/
 .env
-

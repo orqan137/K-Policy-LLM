@@ -1,0 +1,242 @@
+{
+  "version": "v0.0.8",
+  "mode": "official_korean_focused",
+  "split": "train",
+  "created_at_utc": "2026-06-06T14:25:57Z",
+  "script": "scripts/build_v0_0_7_streaming_pretrain_pack.py",
+  "command": "scripts/build_v0_0_7_streaming_pretrain_pack.py --manifest-version v0.0.8 --mode official_korean_focused --split train --output-dir data/05_datasets/pretrain/v0_0_8_fineweb2_builder_smoke_2026-06-06_1428 --target-tokens 2000000 --weight ko_fineweb2_general=0.5 --weight ko_fineweb2_policy_core=0.5 --no-include-phase1 --no-include-election-policy --no-include-121 --no-include-121-external --no-include-nemotron --no-include-029 --no-include-maywell-pretrain --no-include-added-korean --include-fineweb2-kor-hang --fineweb2-max-files 1 --fineweb2-row-group-step 100 --drop-safety-patterns --drop-mojibake-suspect --sample-decodes 0 --estimate-only",
+  "env_path": "/DATA/castle/envs/make_llm/.venv",
+  "tokenizer_path": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+  "tokenizer_vocab_size": 64000,
+  "special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3
+  },
+  "seq_len": 4096,
+  "target_tokens": 2000000,
+  "target_mix_ratio": {
+    "ko_fineweb2_general": 0.5,
+    "ko_fineweb2_policy_core": 0.5
+  },
+  "source_caps": {
+    "ko_fineweb2_general": 1000000,
+    "ko_fineweb2_policy_core": 1000000
+  },
+  "near_duplicate_policy": "audit_only_no_near_duplicate_deletion",
+  "fineweb2_near_duplicate_policy": {
+    "max_minhash_cluster_size": 200,
+    "note": "FineWeb2 rows above this source-provided minhash cluster size are dropped when FineWeb2 is included."
+  },
+  "exact_dedup_policy": "sha256(remove_all_whitespace(text)) across all included pretrain sources in this pack run",
+  "pii_policy": "Drop email and Korean resident-registration-number patterns during pack build when --drop-safety-patterns is enabled; upstream 029 and Maywell staging also drop source-specific PII flags.",
+  "license_status": "mixed; each source group retains its license field. Groups marked license_review_required must be disclosed before public reporting.",
+  "eval_leakage_policy": "Pretraining reads train split only for staged sources. Public benchmark/eval/posttrain paths are blocked by validator and not read as pretraining input.",
+  "domain_strategy": {
+    "base_pretrain": "Korean-heavy general base. Official parliamentary/legal/policy source volume is limited, so domain specialization is completed through domain continued pretraining and post-training, not by repeating scarce source text inside the base pack.",
+    "fineweb2_policy_core": "Keyword-filtered web policy/legal/politics auxiliary text; useful for coverage but not equivalent to official National Assembly/legal source data."
+  },
+  "safety_filter_policy": {
+    "drop_safety_patterns": true,
+    "drop_mojibake_suspect": true,
+    "dropped_patterns": [
+      "replacement_char",
+      "control_char",
+      "email_pattern",
+      "rrn_pattern",
+      "mojibake_suspect"
+    ]
+  },
+  "repeated_tokens": 0,
+  "repeated_token_ratio": 0.0,
+  "counts": {
+    "records_in": 9410,
+    "records_after_filter": 2492,
+    "raw_tokens_after_dedup": 2000000,
+    "records_skipped_safety_pattern": 390,
+    "records_skipped_safety_pattern:email_pattern": 345,
+    "records_skipped_safety_pattern:mojibake_suspect": 43,
+    "records_skipped_safety_pattern:rrn_pattern": 1,
+    "records_skipped_safety_pattern:replacement_char": 4,
+    "stream_stopped_cap:fineweb2_kor_hang": 1
+  },
+  "group_records": {
+    "ko_fineweb2_general": 1723,
+    "ko_fineweb2_policy_core": 769
+  },
+  "source_records": {
+    "fineweb2_kor_hang": 2492
+  },
+  "tokens_by_source_group": {
+    "ko_fineweb2_general": 1000000,
+    "ko_fineweb2_policy_core": 1000000
+  },
+  "tokens_by_source_name": {
+    "fineweb2_kor_hang": 2000000
+  },
+  "tokens_by_language": {
+    "ko": 2000000
+  },
+  "actual_mix_ratio": {
+    "ko_fineweb2_general": 0.5,
+    "ko_fineweb2_policy_core": 0.5
+  },
+  "groups": {
+    "ko_legacy_news": {
+      "language": "ko",
+      "source_type": "legacy_phase1_nikl_news",
+      "license": "mixed"
+    },
+    "ko_legacy_web": {
+      "language": "ko",
+      "source_type": "legacy_phase1_aihub_030_web",
+      "license": "mixed"
+    },
+    "ko_legacy_law": {
+      "language": "ko",
+      "source_type": "legacy_phase1_aihub_022_law",
+      "license": "mixed"
+    },
+    "ko_legacy_assembly": {
+      "language": "ko",
+      "source_type": "legacy_phase1_aihub_023_assembly",
+      "license": "mixed"
+    },
+    "ko_legacy_parliament_minutes": {
+      "language": "ko",
+      "source_type": "legacy_phase1_nikl_kparlty",
+      "license": "mixed"
+    },
+    "ko_legacy_assembly_summary": {
+      "language": "ko",
+      "source_type": "legacy_phase1_nikl_assembly_summary",
+      "license": "mixed"
+    },
+    "ko_policy_rss": {
+      "language": "ko",
+      "source_type": "legacy_phase1_korea_policy_rss",
+      "license": "mixed"
+    },
+    "ko_election_policy": {
+      "language": "ko",
+      "source_type": "policy_only",
+      "license": "mixed"
+    },
+    "ko_121": {
+      "language": "ko",
+      "source_type": "aihub_121_korean",
+      "license": "mixed"
+    },
+    "ko_rag": {
+      "language": "ko",
+      "source_type": "aihub_121_rag_korean",
+      "license": "mixed"
+    },
+    "ko_029_books": {
+      "language": "ko",
+      "source_type": "aihub_029_purchased_books",
+      "license": "license_review_required"
+    },
+    "ko_added_expert": {
+      "language": "ko",
+      "source_type": "added_expert_domain_source",
+      "license": "license_review_required"
+    },
+    "ko_added_topic_dialog": {
+      "language": "ko",
+      "source_type": "added_topic_dialog_source",
+      "license": "license_review_required"
+    },
+    "ko_added_civil": {
+      "language": "ko",
+      "source_type": "added_civil_consulting_source",
+      "license": "license_review_required"
+    },
+    "ko_added_xlsx_dialog": {
+      "language": "ko",
+      "source_type": "added_xlsx_dialog_source",
+      "license": "license_review_required"
+    },
+    "ko_fineweb2_general": {
+      "language": "ko",
+      "source_type": "fineweb2_kor_hang_general_filtered",
+      "license": "ODC-By 1.0"
+    },
+    "ko_fineweb2_policy_core": {
+      "language": "ko",
+      "source_type": "fineweb2_kor_hang_policy_keyword_filtered",
+      "license": "ODC-By 1.0"
+    },
+    "ko_synthetic": {
+      "language": "ko",
+      "source_type": "nemotron_persona_prose",
+      "license": "CC BY 4.0"
+    },
+    "ko_maywell_pretrain": {
+      "language": "ko",
+      "source_type": "maywell_filtered_pretrain",
+      "license": "license_review_required"
+    },
+    "en_external": {
+      "language": "en",
+      "source_type": "aihub_121_external_english",
+      "license": "mixed"
+    }
+  },
+  "source_input_paths": {
+    "fineweb2_kor_hang": [
+      "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet"
+    ]
+  },
+  "group_counts": {
+    "ko_fineweb2_general": {
+      "records_in": 8442,
+      "records_after_filter": 1723,
+      "tokens_after_dedup": 1000000,
+      "records_skipped_safety_pattern": 191,
+      "records_skipped_safety_pattern:email_pattern": 157,
+      "records_skipped_safety_pattern:mojibake_suspect": 32,
+      "records_skipped_safety_pattern:rrn_pattern": 1,
+      "records_skipped_safety_pattern:replacement_char": 2,
+      "records_skipped_group_cap": 6528
+    },
+    "ko_fineweb2_policy_core": {
+      "records_in": 968,
+      "records_after_filter": 769,
+      "tokens_after_dedup": 1000000,
+      "records_skipped_safety_pattern": 199,
+      "records_skipped_safety_pattern:email_pattern": 188,
+      "records_skipped_safety_pattern:mojibake_suspect": 11,
+      "records_skipped_safety_pattern:replacement_char": 2
+    }
+  },
+  "source_counts": {
+    "fineweb2_kor_hang": {
+      "records_in": 9410,
+      "records_after_filter": 2492,
+      "tokens_after_dedup": 2000000,
+      "records_skipped_safety_pattern": 390,
+      "records_skipped_safety_pattern:email_pattern": 345,
+      "records_skipped_safety_pattern:mojibake_suspect": 43,
+      "records_skipped_safety_pattern:rrn_pattern": 1,
+      "records_skipped_safety_pattern:replacement_char": 4
+    }
+  },
+  "estimate_only": true,
+  "raw_tokens_after_dedup": 2000000,
+  "packed_tokens": 0,
+  "dropped_tail_tokens": 0,
+  "num_shards": 0,
+  "shards": [],
+  "compat_single_pt": null,
+  "compat_single_pt_sha256": null,
+  "sample_decode_path": null,
+  "progress_log_path": null,
+  "elapsed_seconds": 7.568,
+  "expected_host_ram_gib": 8,
+  "observed_peak_rss_gib": null,
+  "disk_usage_gib": null,
+  "validation_status": "created_not_yet_validated"
+}

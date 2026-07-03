@@ -1,0 +1,35 @@
+run_type: pretrain_1p2b_v0_0_8_step190464_cpt_law_policy_rtx
+run_id_prefix: pretrain_1p2b_v0_0_8_step190464_cpt_law_policy_rtx
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/combined_2048_shuffle
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 2048
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 3496
+max_optimizer_steps_override: 437
+learning_rate: 1.0e-5
+weight_decay: 0.1
+warmup_steps: 0
+lr_schedule: constant
+precision: bf16
+gradient_checkpointing: true
+flash_attention: true
+attention_backend: flash_attention_2
+optimizer_fused: true
+allow_tf32: true
+float32_matmul_precision: high
+torch_compile: false
+packing: true
+save_every_steps: 872
+log_every_steps: 10
+loss_chunk_tokens: 256
+seed: 42
+notes:
+  - CPT stage for v0.0.8 recent checkpoint before SFT/DPO/RL.
+  - Load only model weights from checkpoint_step_00190464 with --resume-model-only; do not resume pretraining optimizer, scheduler, RNG, or data cursor.
+  - Uses the v0.0.8 64K tokenizer because the selected checkpoint has vocab_size 64000.
+  - CPT data is packed from final v0.0.9 posttrain source buckets: cpt_lawbook/train.jsonl and election/policy hold-in train.jsonl.
+  - The packed CPT dataset has 3499 blocks and 7,165,952 tokens at seq_len 2048; max_steps 3496 consumes one near-complete pass and stays aligned to gradient_accumulation_steps.
+  - This run is an adapted/probe continuation of v0.0.8, not an official v0.0.9 lineage.

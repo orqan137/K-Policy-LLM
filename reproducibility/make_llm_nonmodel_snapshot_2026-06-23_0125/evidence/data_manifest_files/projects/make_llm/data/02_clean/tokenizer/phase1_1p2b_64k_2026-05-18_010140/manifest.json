@@ -1,0 +1,105 @@
+{
+  "created_at_utc": "2026-05-18T03:27:46Z",
+  "script": "scripts/build_phase1_tokenizer_corpus.py",
+  "command": "scripts/build_phase1_tokenizer_corpus.py --output-dir /DATA/castle/projects/make_llm/data/02_clean/tokenizer/phase1_1p2b_64k_2026-05-18_010140 --target-lines 300000 --selection-mode hash --split-assignment-mode streaming",
+  "split_version": "make_llm_split_v1",
+  "output_dir": "data/02_clean/tokenizer/phase1_1p2b_64k_2026-05-18_010140",
+  "train_txt": "data/02_clean/tokenizer/phase1_1p2b_64k_2026-05-18_010140/train.txt",
+  "target_lines": 300000,
+  "actual_lines": 300000,
+  "max_line_chars": 8000,
+  "mix": {
+    "nikl_newspaper": 0.38,
+    "030": 0.2,
+    "nikl_kparlty_2021": 0.2,
+    "022": 0.08,
+    "023": 0.07,
+    "nikl_assembly_summary": 0.06,
+    "korea_policy_rss": 0.01
+  },
+  "source_stats": {
+    "nikl_newspaper": {
+      "target_lines": 114000,
+      "written_lines": 114000,
+      "docs_seen": 114000,
+      "cycles": 1,
+      "split_counts_seen": {
+        "train": 114000,
+        "eval": 996,
+        "val": 768
+      }
+    },
+    "030": {
+      "target_lines": 60000,
+      "written_lines": 60000,
+      "docs_seen": 59978,
+      "cycles": 1,
+      "split_counts_seen": {
+        "train": 60332,
+        "val": 612,
+        "eval": 658
+      }
+    },
+    "nikl_kparlty_2021": {
+      "target_lines": 60000,
+      "written_lines": 60000,
+      "docs_seen": 7526,
+      "cycles": 2,
+      "split_counts_seen": {
+        "train": 7526,
+        "eval": 406,
+        "val": 459
+      }
+    },
+    "022": {
+      "target_lines": 24000,
+      "written_lines": 24000,
+      "docs_seen": 23740,
+      "cycles": 1,
+      "split_counts_seen": {
+        "train": 23744,
+        "eval": 1323,
+        "val": 1385
+      }
+    },
+    "023": {
+      "target_lines": 21000,
+      "written_lines": 21000,
+      "docs_seen": 20313,
+      "cycles": 1,
+      "split_counts_seen": {
+        "eval": 735,
+        "train": 20350,
+        "val": 847
+      }
+    },
+    "nikl_assembly_summary": {
+      "target_lines": 18000,
+      "written_lines": 18000,
+      "docs_seen": 3432,
+      "cycles": 5,
+      "split_counts_seen": {
+        "val": 268,
+        "train": 3432,
+        "eval": 143
+      }
+    },
+    "korea_policy_rss": {
+      "target_lines": 3000,
+      "written_lines": 3000,
+      "docs_seen": 2933,
+      "cycles": 5,
+      "split_counts_seen": {
+        "train": 3041,
+        "eval": 101,
+        "val": 67
+      }
+    }
+  },
+  "split_manifest": {
+    "split_version": "make_llm_streaming_split_v1",
+    "split_policy": "streaming_hash_threshold",
+    "reserved_eval_policy": "streaming group hash; assembly_date groups share one split across sources"
+  },
+  "reserved_eval_policy": "records with assigned_split != train are excluded from tokenizer corpus"
+}

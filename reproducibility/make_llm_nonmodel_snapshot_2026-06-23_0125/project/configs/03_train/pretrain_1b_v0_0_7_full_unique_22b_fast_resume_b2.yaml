@@ -1,0 +1,36 @@
+run_type: pretrain_1b_v0_0_7_full_unique_22b_fast_resume_b2
+run_id_prefix: pretrain_1b_v0_0_7_full_unique_22b_fast_resume_b2
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.0b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_7_all_sources_full_unique_2026-06-01_080232
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 2
+gradient_accumulation_steps: 4
+max_steps: 2804048
+max_optimizer_steps_override: 676436
+learning_rate: 2.0e-4
+weight_decay: 0.1
+warmup_steps: 2000
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: false
+flash_attention: false
+attention_backend: sdpa
+optimizer_fused: true
+allow_tf32: true
+float32_matmul_precision: high
+torch_compile: false
+torch_compile_mode: default
+packing: true
+save_every_steps: 8192
+eval_every_steps: 8192
+log_every_steps: 10
+seed: 42
+notes:
+  - Adapted v0.0.7 continuation config from checkpoint_step_00196608 using larger A6000 micro-batch.
+  - micro_batch_size=2 and gradient_accumulation_steps=4 keep the effective tokens per optimizer update equal to the original batch1/grad8 run.
+  - max_steps=2,804,048 is computed from the old checkpoint token count 805,306,368 plus the remaining v0.0.7 dataset tokens, rounded down to a grad_accum boundary.
+  - max_optimizer_steps_override=676,436 preserves the original total optimizer-step schedule.
+  - tokens_seen is resume-offset corrected by the trainer, so logs continue from 805,306,368 tokens rather than step*new_batch.
+  - The source checkpoint still lacks data_iterator state, so this remains an adapted continuation and not an official exact data-cursor resume.

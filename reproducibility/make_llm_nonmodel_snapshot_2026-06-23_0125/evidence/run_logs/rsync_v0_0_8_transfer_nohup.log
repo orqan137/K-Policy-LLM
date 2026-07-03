@@ -1,0 +1,2 @@
+nohup: ignoring input
+rsync error: received SIGINT, SIGTERM, or SIGHUP (code 20) at rsync.c(713) [sender=3.2.7]

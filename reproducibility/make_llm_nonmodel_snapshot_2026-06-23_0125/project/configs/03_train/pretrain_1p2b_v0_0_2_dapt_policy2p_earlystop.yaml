@@ -1,0 +1,29 @@
+run_type: pretrain_1p2b_v0_0_2_dapt_policy2p_earlystop
+run_id_prefix: pretrain_1p2b_v0_0_2_dapt_policy2p_earlystop
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_350m_election2p_policy_2026-05-25_1040
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 20000
+learning_rate: 3.0e-5
+weight_decay: 0.1
+warmup_steps: 100
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 2500
+eval_every_steps: 2500
+seed: 42
+notes:
+  - Corrected v0.0.2 training method after election-only scratch overfit.
+  - This is domain-adaptive continued pretraining from the phase1 1.2B checkpoint, not scratch pretraining.
+  - Training data is 98% phase1 general/base corpus plus 2% election policy/pledge natural-language corpus.
+  - Election turnout tables, XLSX sheets, table-heavy chunks, and numeric eval archives are excluded from the election extra dataset.
+  - Public benchmark light eval runs every 2500 steps; best public checkpoint is preserved separately.
+  - Monitor metric is supplied by runner as kr_avg = mean(kmmlu_pro, kobalt_700, click).
+  - Hard cap is 20000 steps to avoid repeated overfitting on the small election natural-language slice.

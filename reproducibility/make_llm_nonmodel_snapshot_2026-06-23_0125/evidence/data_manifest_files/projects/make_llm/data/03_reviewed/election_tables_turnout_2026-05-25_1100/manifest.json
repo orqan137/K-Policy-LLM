@@ -1,0 +1,76 @@
+{
+  "created_at_utc": "2026-05-25T11:17:19Z",
+  "script": "scripts/build_election_table_turnout_datasets.py",
+  "xlsx_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1250_ocr_fixed/xlsx_sheets.jsonl",
+  "rag_jsonl": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/rag_chunks.jsonl",
+  "numeric_eval_jsonl": "data/05_datasets/eval/election_grounded_v0_0_2/numeric_eval.jsonl",
+  "output_dir": "data/03_reviewed/election_tables_turnout_2026-05-25_1100",
+  "heldout_archives_from_existing_numeric_eval": [
+    "election_zip_1a48d6dca3af",
+    "election_zip_3551be43607b",
+    "election_zip_42bfa1825d46",
+    "election_zip_70676583aa4c"
+  ],
+  "tables": 956,
+  "turnout_tables": 943,
+  "cells": 738378,
+  "turnout_cells": 738378,
+  "pdf_table_chunks": 5073,
+  "rag_chunks": 6029,
+  "numeric_qa_candidates": 0,
+  "numeric_qa_review": 36365,
+  "table_split_counts": {
+    "holdout_existing_numeric_eval": 943,
+    "val_candidate": 4,
+    "train_candidate": 9
+  },
+  "cell_split_counts": {
+    "holdout_existing_numeric_eval": 738378
+  },
+  "qa_split_counts": {},
+  "qa_review_split_counts": {
+    "holdout_existing_numeric_eval": 36365
+  },
+  "cell_metric_counts": {
+    "사전투표율": 222012,
+    "투표율": 177497,
+    "이동투표율": 24192,
+    "합계": 21816,
+    "18세": 21816,
+    "19세": 21816,
+    "20-24세": 21816,
+    "25-29세": 21816,
+    "30-34세": 21816,
+    "35-39세": 21816,
+    "40-49세": 21816,
+    "50-59세": 21816,
+    "60-69세": 21816,
+    "70-79세": 21816,
+    "80세이상": 21816,
+    "시도별 투표율(종합)": 12780,
+    "선거인의 성별·연령대별 투표율(선거구별)": 9720,
+    "투표자의 성별·연령대별 투표율(선거구별)": 9720,
+    "선거인의 성별·연령대별 투표율(시도별)": 4536,
+    "투표자의 성별·연령대별 투표율(시도별)": 4536,
+    "투표율 (C) C=B/A": 2347,
+    "투표율 (D) D=C/A": 1163,
+    "투표율 (E) E=C/B": 1163,
+    "투표율 (G) G=F/A": 1163,
+    "투표율 (H) H=F/B": 1163,
+    "투표율 (J) J=I/A": 1163,
+    "투표율 (K) K=I/B": 1163,
+    "투표율 (M) M=L/A": 874,
+    "투표율 (N) N=L/B": 874,
+    "투표율(C) C=B/A": 268,
+    "투표율 (B)": 168,
+    "투표율 (A)": 84
+  },
+  "outputs": {
+    "tables_jsonl": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/tables.jsonl",
+    "turnout_cells_jsonl": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/turnout_cells.jsonl",
+    "turnout_cells_csv": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/turnout_cells.csv",
+    "table_rag_chunks_jsonl": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/table_rag_chunks.jsonl",
+    "turnout_numeric_qa_candidates_jsonl": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/turnout_numeric_qa_candidates.jsonl",
+    "turnout_numeric_qa_review_jsonl": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/turnout_numeric_qa_review.jsonl"
+  }
+}

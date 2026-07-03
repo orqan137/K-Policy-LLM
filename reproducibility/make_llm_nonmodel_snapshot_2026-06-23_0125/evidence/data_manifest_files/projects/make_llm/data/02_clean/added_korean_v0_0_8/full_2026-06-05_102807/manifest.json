@@ -1,0 +1,70 @@
+{
+  "created_at_utc": "2026-06-05T10:29:12Z",
+  "output_dir": "data/02_clean/added_korean_v0_0_8/full_2026-06-05_102807",
+  "script": "scripts/prepare_added_korean_v0_0_8_sources.py",
+  "min_chars": 100,
+  "counts": {
+    "records_seen": 141060,
+    "pretrain_train": 127012,
+    "chars_train": 93346971,
+    "drop:safety_flag": 33,
+    "drop:safety_flag:email_pattern": 5,
+    "drop:safety_flag:replacement_char": 27,
+    "drop:too_short": 19,
+    "drop:safety_flag:rrn_pattern": 1,
+    "pretrain_val": 13996,
+    "chars_val": 8554980
+  },
+  "source_counts": {
+    "added_korean_expert": {
+      "records_seen": 32143,
+      "pretrain_train": 30121,
+      "chars_train": 47770269,
+      "drop:safety_flag": 32,
+      "drop:safety_flag:email_pattern": 5,
+      "drop:safety_flag:replacement_char": 27,
+      "drop:too_short": 1,
+      "pretrain_val": 1989,
+      "chars_val": 1220731
+    },
+    "added_korean_topic_dialog": {
+      "records_seen": 98652,
+      "pretrain_train": 87674,
+      "chars_train": 34797056,
+      "drop:too_short": 18,
+      "pretrain_val": 10960,
+      "chars_val": 6065081
+    },
+    "added_korean_civil_consulting": {
+      "records_seen": 9132,
+      "pretrain_train": 8084,
+      "chars_train": 8831124,
+      "drop:safety_flag": 1,
+      "drop:safety_flag:rrn_pattern": 1,
+      "pretrain_val": 1047,
+      "chars_val": 1269168
+    },
+    "added_korean_xlsx_dialog": {
+      "records_seen": 1133,
+      "pretrain_train": 1133,
+      "chars_train": 1948522
+    }
+  },
+  "pretrain_train": "data/02_clean/added_korean_v0_0_8/full_2026-06-05_102807/pretrain/train.jsonl",
+  "pretrain_val": "data/02_clean/added_korean_v0_0_8/full_2026-06-05_102807/pretrain/val.jsonl",
+  "policy": {
+    "pretrain_included": [
+      "Training/[원천]전문분야_train.zip",
+      "020 source train/validation zip files",
+      "24 civil consulting source train/validation zip files",
+      "08 xlsx dialog train zip"
+    ],
+    "pretrain_excluded": [
+      "expert label zip files",
+      "020 label zip files",
+      "24 QA/summary/classification label zip files"
+    ],
+    "reason": "Label files are held for post-training candidates or duplicate source text; pretraining uses source text only."
+  },
+  "validation_status": "created_not_yet_validated"
+}

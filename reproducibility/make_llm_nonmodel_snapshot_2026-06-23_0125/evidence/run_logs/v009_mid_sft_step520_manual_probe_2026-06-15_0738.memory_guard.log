@@ -1,0 +1,5 @@
+[2026-06-15T07:37:42Z] wrap mode start threshold_gib=64 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-15T07:37:42Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python - 
+[2026-06-15T07:37:42Z] launched child_pid=3576396 process_group=3576396
+[2026-06-15T07:37:42Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T07:37:47Z] wrap mode finished child_pid=3576396 exit_code=0

@@ -1,0 +1,727 @@
+{
+  "version": "v0.0.7",
+  "mode": "official_korean_focused",
+  "split": "train",
+  "created_at_utc": "2026-06-01T06:27:14Z",
+  "tokenizer_vocab_size": 64000,
+  "special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3
+  },
+  "seq_len": 4096,
+  "target_tokens": 50000000,
+  "target_mix_ratio": {
+    "phase1_core": 0.1,
+    "ko_policy": 0.02,
+    "ko_121": 0.5,
+    "ko_rag": 0.13,
+    "ko_synthetic": 0.1,
+    "en_external": 0.15
+  },
+  "source_caps": {
+    "phase1_core": 5000000,
+    "ko_policy": 1000000,
+    "ko_121": 25000000,
+    "ko_rag": 6500000,
+    "ko_synthetic": 5000000,
+    "en_external": 7500000
+  },
+  "near_duplicate_policy": "audit_only_no_near_duplicate_deletion",
+  "exact_dedup_policy": "sha256(remove_all_whitespace(text)) across all included pretrain sources in this pack run",
+  "repeated_tokens": 0,
+  "repeated_token_ratio": 0.0,
+  "counts": {
+    "records_in": 289939,
+    "records_after_filter": 44739,
+    "raw_tokens_after_dedup": 49900228,
+    "stream_stopped_cap:phase1_core": 1,
+    "exact_duplicates_removed": 34,
+    "stream_stopped_cap:aihub_121_pretrain": 1,
+    "stream_stopped_cap:aihub_121_external": 1,
+    "stream_stopped_cap:nemotron_personas_korea": 1
+  },
+  "group_records": {
+    "phase1_core": 11711,
+    "ko_policy": 1001,
+    "ko_rag": 323,
+    "ko_121": 20074,
+    "en_external": 3209,
+    "ko_synthetic": 8421
+  },
+  "source_records": {
+    "phase1:nikl_newspaper": 11711,
+    "election_policy": 1001,
+    "aihub_121": 23606,
+    "nemotron_personas_korea": 8421
+  },
+  "tokens_by_source_group": {
+    "phase1_core": 5000000,
+    "ko_policy": 900228,
+    "ko_rag": 6500000,
+    "ko_121": 25000000,
+    "en_external": 7500000,
+    "ko_synthetic": 5000000
+  },
+  "tokens_by_source_name": {
+    "phase1:nikl_newspaper": 5000000,
+    "election_policy": 900228,
+    "aihub_121": 39000000,
+    "nemotron_personas_korea": 5000000
+  },
+  "tokens_by_language": {
+    "en": 7500000,
+    "ko": 42400228
+  },
+  "actual_mix_ratio": {
+    "phase1_core": 0.10019994297420845,
+    "ko_policy": 0.018040558852757144,
+    "ko_rag": 0.130259925866471,
+    "ko_121": 0.5009997148710422,
+    "en_external": 0.1502999144613127,
+    "ko_synthetic": 0.10019994297420845
+  },
+  "groups": {
+    "phase1_core": {
+      "language": "ko",
+      "source_type": "legacy_phase1_clean",
+      "license": "mixed"
+    },
+    "ko_policy": {
+      "language": "ko",
+      "source_type": "policy_only",
+      "license": "mixed"
+    },
+    "ko_121": {
+      "language": "ko",
+      "source_type": "aihub_121_korean",
+      "license": "mixed"
+    },
+    "ko_rag": {
+      "language": "ko",
+      "source_type": "aihub_121_rag_korean",
+      "license": "mixed"
+    },
+    "ko_synthetic": {
+      "language": "ko",
+      "source_type": "nemotron_persona_prose",
+      "license": "CC BY 4.0"
+    },
+    "en_external": {
+      "language": "en",
+      "source_type": "aihub_121_external_english",
+      "license": "mixed"
+    }
+  },
+  "group_counts": {
+    "phase1_core": {
+      "records_in": 11711,
+      "records_after_filter": 11711,
+      "tokens_after_dedup": 5000000
+    },
+    "ko_policy": {
+      "records_in": 1001,
+      "records_after_filter": 1001,
+      "tokens_after_dedup": 900228
+    },
+    "ko_rag": {
+      "records_in": 245489,
+      "records_after_filter": 323,
+      "tokens_after_dedup": 6500000,
+      "records_skipped_group_cap": 245166
+    },
+    "ko_121": {
+      "records_in": 20108,
+      "records_after_filter": 20074,
+      "tokens_after_dedup": 25000000,
+      "exact_duplicates_removed": 34
+    },
+    "en_external": {
+      "records_in": 3209,
+      "records_after_filter": 3209,
+      "tokens_after_dedup": 7500000
+    },
+    "ko_synthetic": {
+      "records_in": 8421,
+      "records_after_filter": 8421,
+      "tokens_after_dedup": 5000000
+    }
+  },
+  "source_counts": {
+    "phase1:nikl_newspaper": {
+      "records_in": 11711,
+      "records_after_filter": 11711,
+      "tokens_after_dedup": 5000000
+    },
+    "election_policy": {
+      "records_in": 1001,
+      "records_after_filter": 1001,
+      "tokens_after_dedup": 900228
+    },
+    "aihub_121": {
+      "records_in": 268806,
+      "records_after_filter": 23606,
+      "tokens_after_dedup": 39000000,
+      "exact_duplicates_removed": 34
+    },
+    "nemotron_personas_korea": {
+      "records_in": 8421,
+      "records_after_filter": 8421,
+      "tokens_after_dedup": 5000000
+    }
+  },
+  "raw_tokens_after_dedup": 49900228,
+  "packed_tokens": 49897472,
+  "dropped_tail_tokens": 2756,
+  "num_shards": 48,
+  "validation_status": "pass",
+  "shards": [
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 805696,
+        "ko_policy": 242880
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_policy": 657348,
+        "ko_rag": 391228
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 865892,
+        "ko_121": 182684
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 700068,
+        "en_external": 348508
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 860036,
+        "ko_synthetic": 188540
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_synthetic": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_synthetic": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_synthetic": 1048576
+      }
+    },
+    {
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_synthetic": 1048576
+      }
+    },
+    {
+      "tokens": 614400,
+      "blocks": 150,
+      "shape": [
+        150,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_synthetic": 614400
+      }
+    }
+  ],
+  "public_sanitized": true,
+  "excluded_fields": [
+    "absolute paths",
+    "command",
+    "env_path",
+    "progress_log_path",
+    "sample_decode_path",
+    "sample decode text",
+    "shard paths",
+    "shard sha256 values",
+    "tokenizer path/hash",
+    "source input paths"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "created_at_utc": "2026-05-31T13:01:07.587190+00:00",
+  "script": "scripts/prepare_121_korean_llm_data.py",
+  "raw_root": "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터",
+  "output_dir": "data/02_clean/korean_llm_121/smoke_2026-05-31_1301",
+  "limits": {
+    "max_source_records": 1000,
+    "max_sft_records": 200,
+    "max_preference_records": 200,
+    "max_rl_prompt_records": 200
+  },
+  "counts": {
+    "pretrain_train": 1000,
+    "skipped_zip_after_limit:pretrain": 48,
+    "rl_prompt_drop:too_short": 1898,
+    "rl_prompt_train": 200,
+    "preference_drop:too_short": 2096,
+    "preference_train": 200,
+    "pretrain_val": 1000,
+    "pretrain_drop:replacement_char": 1,
+    "rl_prompt_val": 200,
+    "sft_drop:too_short": 1190,
+    "sft_val": 145,
+    "preference_val": 200
+  },
+  "processed_zips": [
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL01.zip",
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_02.RLHF데이터.zip",
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/02.라벨링데이터/TL_02.RLHF데이터.zip",
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL01.zip",
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_02.RLHF데이터.zip",
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/02.라벨링데이터/VL.zip"
+  ],
+  "skipped_zips": [
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Other/Other.zip",
+      "reason": "File is not a zip file"
+    }
+  ],
+  "outputs": {
+    "pretrain_train": "pretrain/train.jsonl",
+    "pretrain_val": "pretrain/val.jsonl",
+    "sft_train": "sft/train.jsonl",
+    "sft_val": "sft/val.jsonl",
+    "preference_train": "preference/train.jsonl",
+    "preference_val": "preference/val.jsonl",
+    "rl_prompt_train": "rl_prompts/train.jsonl",
+    "rl_prompt_val": "rl_prompts/val.jsonl"
+  },
+  "notes": [
+    "Unlabeled 121 corpus records are staged for pretraining only.",
+    "SFT/RM/PPO records are staged separately for post-training review.",
+    "Not-listable zip files are skipped; rerun after upload completion.",
+    "This staging step does not pack/tokenize data and does not mutate any versioned training dataset."
+  ]
+}

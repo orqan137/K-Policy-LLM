@@ -1,0 +1,16 @@
+[2026-06-05T10:29:59Z] wrap mode start threshold_gib=96 poll_seconds=10 breach_count=2 term_grace_seconds=15
+[2026-06-05T10:29:59Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/build_v0_0_7_streaming_pretrain_pack.py --manifest-version v0.0.8 --mode full_unique --split train --output-dir data/05_datasets/pretrain/v0_0_8_added_korean_only_estimate_2026-06-05_102959 --target-tokens 0 --no-include-phase1 --no-include-election-policy --no-include-121 --no-include-121-external --no-include-nemotron --no-include-029 --no-include-maywell-pretrain --include-added-korean --drop-safety-patterns --drop-mojibake-suspect --sample-decodes 0 --estimate-only 
+[2026-06-05T10:29:59Z] launched child_pid=2618247 process_group=2618247
+[2026-06-05T10:29:59Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T10:30:10Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T10:30:20Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T10:30:30Z] mem_available_gib=196 threshold_gib=96
+[2026-06-05T10:30:40Z] mem_available_gib=196 threshold_gib=96
+[2026-06-05T10:30:50Z] mem_available_gib=196 threshold_gib=96
+{
+  "output_dir": "data/05_datasets/pretrain/v0_0_8_added_korean_only_estimate_2026-06-05_102959",
+  "tokens": 0,
+  "raw_tokens_after_dedup": 43633539,
+  "shards": 0
+}
+[2026-06-05T10:31:00Z] wrap mode finished child_pid=2618247 exit_code=0

@@ -1,0 +1,77 @@
+{
+  "created_at_utc": "2026-05-15T09:16:49Z",
+  "script": "scripts/build_phase1_split_manifest.py",
+  "command": "scripts/build_phase1_split_manifest.py --output-dir data/02_clean/splits/phase1_dryrun --selection-mode hash --max-records-per-dataset 300",
+  "split_version": "make_llm_split_v1",
+  "split_policy": "global_split_group_id_sorted_sha256_counts",
+  "mix": {
+    "nikl_newspaper": 0.38,
+    "030": 0.2,
+    "nikl_kparlty_2021": 0.2,
+    "022": 0.08,
+    "023": 0.07,
+    "nikl_assembly_summary": 0.06,
+    "korea_policy_rss": 0.01
+  },
+  "seed": 42,
+  "min_chars": 100,
+  "selection_mode": "hash",
+  "max_records_per_dataset": 300,
+  "groups": 1591,
+  "assigned_groups_by_first_source_dataset": {
+    "nikl_newspaper": {
+      "eval": 1,
+      "val": 1,
+      "train": 2
+    },
+    "030": {
+      "eval": 3,
+      "val": 3,
+      "train": 294
+    },
+    "nikl_kparlty_2021": {
+      "eval": 14,
+      "val": 14,
+      "train": 245
+    },
+    "022": {
+      "eval": 15,
+      "val": 15,
+      "train": 269
+    },
+    "023": {
+      "eval": 11,
+      "val": 11,
+      "train": 197
+    },
+    "nikl_assembly_summary": {
+      "eval": 20,
+      "val": 10,
+      "train": 166
+    },
+    "korea_policy_rss": {
+      "eval": 8,
+      "val": 8,
+      "train": 284
+    }
+  },
+  "records_seen_for_group_assignment": {
+    "nikl_newspaper": 300,
+    "030": 300,
+    "nikl_kparlty_2021": 300,
+    "022": 300,
+    "023": 300,
+    "nikl_assembly_summary": 300,
+    "korea_policy_rss": 300
+  },
+  "unique_groups_by_first_source_dataset": {
+    "nikl_newspaper": 4,
+    "030": 300,
+    "nikl_kparlty_2021": 273,
+    "022": 299,
+    "023": 219,
+    "nikl_assembly_summary": 196,
+    "korea_policy_rss": 300
+  },
+  "group_manifest": "data/02_clean/splits/phase1_dryrun/split_group_manifest.jsonl"
+}

@@ -1,0 +1,101 @@
+{
+  "schema_version": "election_grounded_instruction_eval_manifest_v0_0_3",
+  "created_at_utc": "2026-05-27T09:06:25Z",
+  "script": "scripts/build_election_instruction_sft_v0_0_3.py",
+  "input_dir": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed",
+  "xlsx_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1250_ocr_fixed/xlsx_sheets.jsonl",
+  "sft_output_dir": "data/05_datasets/sft/election_grounded_v0_0_3",
+  "eval_output_dir": "data/05_datasets/eval/election_grounded_v0_0_3",
+  "counts": {
+    "train": 2720,
+    "val": 386,
+    "eval": 211,
+    "numeric_eval": 80
+  },
+  "task_counts": {
+    "grounded_summary": 728,
+    "policy_classification": 953,
+    "grounding_limits": 953,
+    "general_policy_instruction": 200,
+    "insufficient_evidence_refusal": 180,
+    "table_numeric_qa": 320,
+    "policy_comparison": 63
+  },
+  "split_policy": {
+    "sft_train": "rag_chunks split=train, narrative_text only, cleaner filters",
+    "sft_val": "rag_chunks split=val, narrative_text only, cleaner filters",
+    "eval": "heldout_eval_source split=eval",
+    "numeric_train": "xlsx archives except 21st national assembly and 22nd national assembly",
+    "numeric_val": "21st national assembly turnout archive",
+    "numeric_eval": "22nd national assembly turnout archive"
+  },
+  "format_policy": {
+    "assistant_target": "plain final answer with brief evidence and explicit uncertainty; no evidence/final tags",
+    "evidence_limit": "2-4 short bullets, no long OCR copy",
+    "refusal": "included for missing-source questions",
+    "general_policy": "included for non-document policy-analysis behavior without exact eval prompt copying"
+  },
+  "overlap_audit": {
+    "train_vs_val": {
+      "doc_id": 0,
+      "chunk_id": 0,
+      "source_sha256": 0,
+      "text_sha256": 0,
+      "archive_id": 0,
+      "sheet_id": 0,
+      "archive_sha256": 0
+    },
+    "eval_vs_train": {
+      "doc_id": 0,
+      "chunk_id": 0,
+      "source_sha256": 0,
+      "text_sha256": 0,
+      "archive_id": 0,
+      "sheet_id": 0,
+      "archive_sha256": 0
+    },
+    "eval_vs_val": {
+      "doc_id": 0,
+      "chunk_id": 0,
+      "source_sha256": 0,
+      "text_sha256": 0,
+      "archive_id": 0,
+      "sheet_id": 0,
+      "archive_sha256": 0
+    },
+    "eval_vs_numeric_eval": {
+      "doc_id": 0,
+      "chunk_id": 0,
+      "source_sha256": 0,
+      "text_sha256": 0,
+      "archive_id": 0,
+      "sheet_id": 0,
+      "archive_sha256": 0
+    },
+    "numeric_eval_vs_train": {
+      "doc_id": 0,
+      "chunk_id": 0,
+      "source_sha256": 0,
+      "text_sha256": 0,
+      "archive_id": 0,
+      "sheet_id": 0,
+      "archive_sha256": 0
+    },
+    "numeric_eval_vs_val": {
+      "doc_id": 0,
+      "chunk_id": 0,
+      "source_sha256": 0,
+      "text_sha256": 0,
+      "archive_id": 0,
+      "sheet_id": 0,
+      "archive_sha256": 0
+    }
+  },
+  "paths": {
+    "sft_train": "data/05_datasets/sft/election_grounded_v0_0_3/train.jsonl",
+    "sft_val": "data/05_datasets/sft/election_grounded_v0_0_3/val.jsonl",
+    "eval": "data/05_datasets/eval/election_grounded_v0_0_3/eval.jsonl",
+    "numeric_eval": "data/05_datasets/eval/election_grounded_v0_0_3/numeric_eval.jsonl",
+    "eval_source": "data/05_datasets/eval/election_grounded_v0_0_3/heldout_eval_source.jsonl"
+  }
+}

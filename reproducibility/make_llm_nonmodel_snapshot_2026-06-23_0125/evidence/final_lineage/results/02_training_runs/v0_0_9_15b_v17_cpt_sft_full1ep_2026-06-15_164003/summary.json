@@ -1,0 +1,166 @@
+{
+  "run_id": "v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003",
+  "run_type": "v0_0_9_targeted_cpt_sft",
+  "device": "cuda:0",
+  "device_name": "NVIDIA RTX A6000",
+  "device_total_gib": 47.41253662109375,
+  "dtype": "torch.bfloat16",
+  "seed": 42,
+  "model_config": "/DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b_v0_0_9_80k.yaml",
+  "base_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/pretrain_1p2b_v0_0_9_targeted_clean_cpt_initweights_2026-06-15_160758/checkpoint_final",
+  "model_parameters": 1220921344,
+  "gradient_checkpointing": true,
+  "cuda_visible_devices": "0",
+  "cuda_device_order": "PCI_BUS_ID",
+  "pytorch_cuda_alloc_conf": "expandable_segments:True",
+  "tokenizer": "/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_vocab_size": 80000,
+  "train_jsonl": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_general_policy_sft_mega_v17_refusal_phrase_cleanup_2026-06-15_1630/sft/train.jsonl",
+  "eval_jsonl": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_general_policy_sft_mega_v17_refusal_phrase_cleanup_2026-06-15_1630/sft/val.jsonl",
+  "train_examples": 782892,
+  "eval_examples": 43605,
+  "seq_len": 1024,
+  "micro_batch_size": 4,
+  "gradient_accumulation_steps": 2,
+  "effective_batch_size": 8,
+  "max_eval_batches": 128,
+  "eval_every_steps": 5000,
+  "save_every_steps": 10000,
+  "max_checkpoints_to_keep": 4,
+  "best_checkpoint_name": "checkpoint_best_eval",
+  "best_min_delta": 0.003,
+  "steps": 97862,
+  "step_semantics": "optimizer_update_steps",
+  "micro_steps": 195724,
+  "examples_seen": 782896,
+  "epochs_seen": 1.0000051092615585,
+  "full_epochs_completed": 1,
+  "epoch_passes_started": 2,
+  "initial_eval_loss": 6.086956091225147,
+  "final_eval_loss": 0.7686757375486195,
+  "best_eval_loss": 0.7686757375486195,
+  "best_eval_step": 97862,
+  "best_eval_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00097862",
+  "best_eval_checkpoint_alias": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval",
+  "eval_history": [
+    {
+      "step": 0,
+      "eval_loss": 6.086956091225147
+    },
+    {
+      "step": 5000,
+      "eval_loss": 1.0479044439271092
+    },
+    {
+      "step": 10000,
+      "eval_loss": 0.9507675706408918
+    },
+    {
+      "step": 15000,
+      "eval_loss": 0.8906820989213884
+    },
+    {
+      "step": 20000,
+      "eval_loss": 0.8625693120993674
+    },
+    {
+      "step": 25000,
+      "eval_loss": 0.8299123249016702
+    },
+    {
+      "step": 30000,
+      "eval_loss": 0.8202683716081083
+    },
+    {
+      "step": 35000,
+      "eval_loss": 0.8080364912748337
+    },
+    {
+      "step": 40000,
+      "eval_loss": 0.8035878357477486
+    },
+    {
+      "step": 45000,
+      "eval_loss": 0.802748451475054
+    },
+    {
+      "step": 50000,
+      "eval_loss": 0.7943727029487491
+    },
+    {
+      "step": 55000,
+      "eval_loss": 0.7893706075847149
+    },
+    {
+      "step": 60000,
+      "eval_loss": 0.7856050687842071
+    },
+    {
+      "step": 65000,
+      "eval_loss": 0.7831691238097847
+    },
+    {
+      "step": 70000,
+      "eval_loss": 0.7832679795101285
+    },
+    {
+      "step": 75000,
+      "eval_loss": 0.7832419276237488
+    },
+    {
+      "step": 80000,
+      "eval_loss": 0.7771812379360199
+    },
+    {
+      "step": 85000,
+      "eval_loss": 0.7727553364820778
+    },
+    {
+      "step": 90000,
+      "eval_loss": 0.7743816422298551
+    },
+    {
+      "step": 95000,
+      "eval_loss": 0.7708553690463305
+    },
+    {
+      "step": 97862,
+      "eval_loss": 0.7686757375486195,
+      "final": true
+    }
+  ],
+  "first_train_loss": 4.809108018875122,
+  "last_train_loss": 0.24414211511611938,
+  "min_train_loss": 0.1490844115614891,
+  "max_train_loss": 5.546165227890015,
+  "peak_gpu_memory_mb": 11818.3564453125,
+  "checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_final",
+  "saved_checkpoints": [
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00000000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00005000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00010000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_step_00010000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00015000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00020000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_step_00020000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00025000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00030000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_step_00030000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00035000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00040000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_step_00040000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00050000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_step_00050000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00055000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00060000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_step_00060000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_step_00070000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00080000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_step_00080000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00085000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_step_00090000",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_best_eval_step_00097862",
+    "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b_v17_cpt_sft_full1ep_2026-06-15_164003/checkpoint_final"
+  ],
+  "skip_save": false
+}

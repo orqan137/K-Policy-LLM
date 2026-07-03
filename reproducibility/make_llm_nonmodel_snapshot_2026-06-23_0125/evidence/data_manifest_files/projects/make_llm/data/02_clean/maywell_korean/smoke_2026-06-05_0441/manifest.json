@@ -1,0 +1,127 @@
+{
+  "created_at_utc": "2026-06-05T04:41:09.321376+00:00",
+  "finished_at_utc": "2026-06-05T04:41:09.321422+00:00",
+  "elapsed_seconds": 77.833938,
+  "script": "scripts/prepare_maywell_korean_datasets.py",
+  "command": "scripts/prepare_maywell_korean_datasets.py --output-dir data/02_clean/maywell_korean/smoke_2026-06-05_0441 --max-examples-per-dataset 5",
+  "env_path": "/DATA/castle/envs/make_llm/.venv",
+  "output_dir": "data/02_clean/maywell_korean/smoke_2026-06-05_0441",
+  "snapshot_root": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/maywell_korean_collection",
+  "cache_dir": "/DATA/castle/projects/make_llm/data/cache/huggingface",
+  "download_snapshots": false,
+  "use_snapshots": false,
+  "snapshot_paths": {},
+  "include_mmlu_risk": false,
+  "max_examples_per_dataset": 5,
+  "val_ratio": 0.01,
+  "limits": {
+    "min_pretrain_chars": 80,
+    "min_prompt_chars": 2,
+    "min_completion_chars": 10
+  },
+  "datasets": {
+    "maywell/ko_youtube_transcription_sample": {
+      "license": "license_review_required",
+      "primary_use": "pretrain",
+      "format": "parquet",
+      "official_use": "candidate_after_license_review"
+    },
+    "maywell/koVast": {
+      "license": "mit",
+      "primary_use": "sft",
+      "format": "parquet",
+      "official_use": "sft_candidate"
+    },
+    "maywell/korean_textbooks": {
+      "license": "apache-2.0",
+      "primary_use": "pretrain",
+      "format": "parquet",
+      "official_use": "pretrain_candidate_with_eval_leakage_filter",
+      "default_configs": [
+        "claude_evol",
+        "code-alpaca",
+        "helpsteer",
+        "ko_wikidata",
+        "normal_instructions",
+        "tiny-textbooks"
+      ]
+    },
+    "maywell/ko_hh-rlhf-20k_filtered": {
+      "license": "license_review_required",
+      "primary_use": "preference",
+      "format": "parquet",
+      "official_use": "dpo_candidate_after_license_review"
+    },
+    "maywell/ko_wikidata_QA": {
+      "license": "license_review_required",
+      "primary_use": "sft",
+      "format": "csv",
+      "official_use": "sft_candidate_after_license_review"
+    },
+    "maywell/ko_Ultrafeedback_binarized": {
+      "license": "license_review_required",
+      "primary_use": "preference",
+      "format": "parquet",
+      "official_use": "dpo_candidate_after_license_review"
+    },
+    "maywell/gpt4_evol_1.3k": {
+      "license": "license_review_required",
+      "primary_use": "sft",
+      "format": "parquet",
+      "official_use": "sft_candidate_after_license_review"
+    },
+    "maywell/ko-gpt3_14k": {
+      "license": "license_review_required",
+      "primary_use": "sft",
+      "format": "json",
+      "official_use": "sft_candidate_after_license_review"
+    }
+  },
+  "outputs": {
+    "pretrain_train": "pretrain/train.jsonl",
+    "pretrain_val": "pretrain/val.jsonl",
+    "sft_train": "sft/train.jsonl",
+    "sft_val": "sft/val.jsonl",
+    "preference_train": "preference/train.jsonl",
+    "preference_val": "preference/val.jsonl",
+    "excluded": "excluded/configs.jsonl"
+  },
+  "counts": {
+    "seen:maywell/ko_youtube_transcription_sample": 5,
+    "seen_total": 40,
+    "pretrain_train": 9,
+    "pretrain:maywell/ko_youtube_transcription_sample": 5,
+    "stopped_after_max_examples:maywell/ko_youtube_transcription_sample": 1,
+    "seen:maywell/koVast": 5,
+    "sft_train": 35,
+    "sft:maywell/koVast": 20,
+    "stopped_after_max_examples:maywell/koVast": 1,
+    "excluded_config:public_eval_leakage_risk_mmlu_config": 36,
+    "seen:maywell/korean_textbooks": 5,
+    "pretrain:maywell/korean_textbooks": 4,
+    "drop_pretrain:maywell/korean_textbooks:too_short": 1,
+    "stopped_after_max_examples:maywell/korean_textbooks": 6,
+    "seen:maywell/ko_hh-rlhf-20k_filtered": 5,
+    "preference_train": 10,
+    "preference:maywell/ko_hh-rlhf-20k_filtered": 5,
+    "stopped_after_max_examples:maywell/ko_hh-rlhf-20k_filtered": 1,
+    "seen:maywell/ko_wikidata_QA": 5,
+    "sft:maywell/ko_wikidata_QA": 5,
+    "stopped_after_max_examples:maywell/ko_wikidata_QA": 1,
+    "seen:maywell/ko_Ultrafeedback_binarized": 5,
+    "preference:maywell/ko_Ultrafeedback_binarized": 5,
+    "stopped_after_max_examples:maywell/ko_Ultrafeedback_binarized": 1,
+    "seen:maywell/gpt4_evol_1.3k": 5,
+    "sft:maywell/gpt4_evol_1.3k": 5,
+    "stopped_after_max_examples:maywell/gpt4_evol_1.3k": 1,
+    "seen:maywell/ko-gpt3_14k": 5,
+    "sft:maywell/ko-gpt3_14k": 5,
+    "stopped_after_max_examples:maywell/ko-gpt3_14k": 1
+  },
+  "notes": [
+    "Maywell collection was staged by intended use: pretrain, sft, preference.",
+    "MMLU configs in maywell/korean_textbooks are excluded by default to reduce public-eval leakage risk.",
+    "Datasets without explicit license metadata are retained as candidates with license_review_required metadata.",
+    "This step does not mutate existing v0.0.7 packs or checkpoints."
+  ]
+}

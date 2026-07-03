@@ -1,0 +1,365 @@
+[2026-06-15T02:36:51Z] wrap mode start threshold_gib=96 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-15T02:36:51Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/evaluate_public_benchmarks.py --checkpoint-dir /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_base/checkpoint --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --benchmark kmmlu_pro --run-alias v0_0_9_base --checkpoint-alias checkpoint_step_00236925_imported --eval-tier full_public_eval_base_kmmlu_pro --device cuda:0 --max-length 4096 --dtype bf16 --pair-batch-size 16 
+[2026-06-15T02:36:51Z] launched child_pid=3546419 process_group=3546419
+[2026-06-15T02:36:51Z] mem_available_gib=197 threshold_gib=96
+[2026-06-15T02:37:01Z] mem_available_gib=196 threshold_gib=96
+`torch_dtype` is deprecated! Use `dtype` instead!
+[2026-06-15T02:37:11Z] mem_available_gib=195 threshold_gib=96
+[2026-06-15T02:37:21Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:37:31Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:37:42Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:37:52Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:38:02Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:38:12Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:38:22Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:38:32Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:38:42Z] mem_available_gib=194 threshold_gib=96
+[2026-06-15T02:38:52Z] mem_available_gib=194 threshold_gib=96
+[2026-06-15T02:39:02Z] mem_available_gib=194 threshold_gib=96
+[2026-06-15T02:39:12Z] mem_available_gib=195 threshold_gib=96
+[2026-06-15T02:39:22Z] mem_available_gib=195 threshold_gib=96
+[2026-06-15T02:39:32Z] mem_available_gib=195 threshold_gib=96
+[2026-06-15T02:39:42Z] mem_available_gib=195 threshold_gib=96
+[2026-06-15T02:39:52Z] mem_available_gib=195 threshold_gib=96
+[2026-06-15T02:40:02Z] mem_available_gib=195 threshold_gib=96
+[2026-06-15T02:40:12Z] mem_available_gib=195 threshold_gib=96
+[2026-06-15T02:40:22Z] mem_available_gib=195 threshold_gib=96
+{
+  "started_at_utc": "2026-06-15T02:36:56Z",
+  "script": "scripts/evaluate_public_benchmarks.py",
+  "checkpoint_dir": "results/02_training_runs/v0_0_9_base/checkpoint",
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "benchmarks": [
+    "kmmlu_pro"
+  ],
+  "benchmark_root": "data/05_datasets/eval/public_benchmarks/normalized",
+  "output_dir": "results/03_evals/public_benchmarks/v0_0_9_base/checkpoint_step_00236925_imported/full_public_eval_base_kmmlu_pro_2026-06-15_023656",
+  "run_alias": "v0_0_9_base",
+  "checkpoint_alias": "checkpoint_step_00236925_imported",
+  "eval_tier": "full_public_eval_base_kmmlu_pro",
+  "max_examples_per_benchmark": null,
+  "device": "cuda:0",
+  "max_length": 4096,
+  "dtype": "bf16",
+  "pair_batch_size": 16,
+  "ended_at_utc": "2026-06-15T02:40:27Z",
+  "elapsed_seconds": 211.6398468017578,
+  "device_resolved": "cuda:0",
+  "model_parameters": 1220921344,
+  "predictions_path": "results/03_evals/public_benchmarks/v0_0_9_base/checkpoint_step_00236925_imported/full_public_eval_base_kmmlu_pro_2026-06-15_023656/predictions.jsonl",
+  "benchmarks_summary": {
+    "kmmlu_pro": {
+      "examples": 2822,
+      "correct": 543,
+      "accuracy": 0.19241672572643514,
+      "category_accuracy": {
+        "가족관계의등록등에관한법률": {
+          "examples": 10,
+          "correct": 1,
+          "accuracy": 0.1
+        },
+        "감정평가관계법규": {
+          "examples": 40,
+          "correct": 6,
+          "accuracy": 0.15
+        },
+        "경영학": {
+          "examples": 40,
+          "correct": 10,
+          "accuracy": 0.25
+        },
+        "경영학개론": {
+          "examples": 40,
+          "correct": 4,
+          "accuracy": 0.1
+        },
+        "경제원론": {
+          "examples": 38,
+          "correct": 9,
+          "accuracy": 0.23684210526315788
+        },
+        "경제학원론": {
+          "examples": 78,
+          "correct": 14,
+          "accuracy": 0.1794871794871795
+        },
+        "공법": {
+          "examples": 40,
+          "correct": 7,
+          "accuracy": 0.175
+        },
+        "공탁법": {
+          "examples": 20,
+          "correct": 2,
+          "accuracy": 0.1
+        },
+        "관세법개론": {
+          "examples": 40,
+          "correct": 5,
+          "accuracy": 0.125
+        },
+        "구강악안면외과학": {
+          "examples": 29,
+          "correct": 8,
+          "accuracy": 0.27586206896551724
+        },
+        "내과학1": {
+          "examples": 70,
+          "correct": 16,
+          "accuracy": 0.22857142857142856
+        },
+        "내과학2": {
+          "examples": 32,
+          "correct": 8,
+          "accuracy": 0.25
+        },
+        "내국소비세법": {
+          "examples": 40,
+          "correct": 7,
+          "accuracy": 0.175
+        },
+        "노동법1": {
+          "examples": 40,
+          "correct": 5,
+          "accuracy": 0.125
+        },
+        "노동법2": {
+          "examples": 39,
+          "correct": 7,
+          "accuracy": 0.1794871794871795
+        },
+        "무역영어": {
+          "examples": 40,
+          "correct": 7,
+          "accuracy": 0.175
+        },
+        "민법": {
+          "examples": 160,
+          "correct": 28,
+          "accuracy": 0.175
+        },
+        "민법개론": {
+          "examples": 40,
+          "correct": 5,
+          "accuracy": 0.125
+        },
+        "민사법": {
+          "examples": 70,
+          "correct": 8,
+          "accuracy": 0.11428571428571428
+        },
+        "민사집행법": {
+          "examples": 35,
+          "correct": 10,
+          "accuracy": 0.2857142857142857
+        },
+        "보건의약관계법규": {
+          "examples": 109,
+          "correct": 15,
+          "accuracy": 0.13761467889908258
+        },
+        "보험계약법": {
+          "examples": 40,
+          "correct": 15,
+          "accuracy": 0.375
+        },
+        "보험업법": {
+          "examples": 40,
+          "correct": 13,
+          "accuracy": 0.325
+        },
+        "본초학": {
+          "examples": 12,
+          "correct": 3,
+          "accuracy": 0.25
+        },
+        "부동산등기법": {
+          "examples": 29,
+          "correct": 5,
+          "accuracy": 0.1724137931034483
+        },
+        "부동산학원론": {
+          "examples": 40,
+          "correct": 8,
+          "accuracy": 0.2
+        },
+        "부인과학": {
+          "examples": 30,
+          "correct": 8,
+          "accuracy": 0.26666666666666666
+        },
+        "사회보험법": {
+          "examples": 40,
+          "correct": 7,
+          "accuracy": 0.175
+        },
+        "산업약학": {
+          "examples": 60,
+          "correct": 11,
+          "accuracy": 0.18333333333333332
+        },
+        "산업재산권법": {
+          "examples": 39,
+          "correct": 11,
+          "accuracy": 0.28205128205128205
+        },
+        "상법": {
+          "examples": 108,
+          "correct": 24,
+          "accuracy": 0.2222222222222222
+        },
+        "상업등기법및비송사건절차법": {
+          "examples": 15,
+          "correct": 2,
+          "accuracy": 0.13333333333333333
+        },
+        "생명약학": {
+          "examples": 86,
+          "correct": 19,
+          "accuracy": 0.22093023255813954
+        },
+        "세법개론": {
+          "examples": 40,
+          "correct": 4,
+          "accuracy": 0.1
+        },
+        "세법학개론": {
+          "examples": 40,
+          "correct": 7,
+          "accuracy": 0.175
+        },
+        "소아과학": {
+          "examples": 22,
+          "correct": 5,
+          "accuracy": 0.22727272727272727
+        },
+        "소아치과학/치과교정학": {
+          "examples": 33,
+          "correct": 5,
+          "accuracy": 0.15151515151515152
+        },
+        "손해사정이론": {
+          "examples": 40,
+          "correct": 11,
+          "accuracy": 0.275
+        },
+        "신경정신과학": {
+          "examples": 14,
+          "correct": 3,
+          "accuracy": 0.21428571428571427
+        },
+        "안이비인후과학": {
+          "examples": 7,
+          "correct": 2,
+          "accuracy": 0.2857142857142857
+        },
+        "영상치의학/구강내과학/구강병리학": {
+          "examples": 20,
+          "correct": 5,
+          "accuracy": 0.25
+        },
+        "예방의학": {
+          "examples": 21,
+          "correct": 3,
+          "accuracy": 0.14285714285714285
+        },
+        "외과학": {
+          "examples": 4,
+          "correct": 1,
+          "accuracy": 0.25
+        },
+        "의학각론": {
+          "examples": 94,
+          "correct": 19,
+          "accuracy": 0.20212765957446807
+        },
+        "의학총론": {
+          "examples": 36,
+          "correct": 7,
+          "accuracy": 0.19444444444444445
+        },
+        "임상실무약학": {
+          "examples": 105,
+          "correct": 16,
+          "accuracy": 0.1523809523809524
+        },
+        "자연과학개론": {
+          "examples": 30,
+          "correct": 6,
+          "accuracy": 0.2
+        },
+        "재정학": {
+          "examples": 39,
+          "correct": 5,
+          "accuracy": 0.1282051282051282
+        },
+        "치과보존학": {
+          "examples": 31,
+          "correct": 7,
+          "accuracy": 0.22580645161290322
+        },
+        "치과보철학": {
+          "examples": 31,
+          "correct": 6,
+          "accuracy": 0.1935483870967742
+        },
+        "치과재료학/구강생물학": {
+          "examples": 52,
+          "correct": 10,
+          "accuracy": 0.19230769230769232
+        },
+        "치주과학/구강보건학": {
+          "examples": 36,
+          "correct": 6,
+          "accuracy": 0.16666666666666666
+        },
+        "침구학": {
+          "examples": 40,
+          "correct": 9,
+          "accuracy": 0.225
+        },
+        "한방생리학": {
+          "examples": 16,
+          "correct": 3,
+          "accuracy": 0.1875
+        },
+        "한약학 응용": {
+          "examples": 106,
+          "correct": 20,
+          "accuracy": 0.18867924528301888
+        },
+        "한약학기초": {
+          "examples": 109,
+          "correct": 21,
+          "accuracy": 0.1926605504587156
+        },
+        "행정소송법": {
+          "examples": 40,
+          "correct": 8,
+          "accuracy": 0.2
+        },
+        "헌법": {
+          "examples": 20,
+          "correct": 6,
+          "accuracy": 0.3
+        },
+        "형사법": {
+          "examples": 40,
+          "correct": 7,
+          "accuracy": 0.175
+        },
+        "회계학": {
+          "examples": 127,
+          "correct": 26,
+          "accuracy": 0.2047244094488189
+        },
+        "회계학개론": {
+          "examples": 40,
+          "correct": 7,
+          "accuracy": 0.175
+        }
+      }
+    }
+  }
+}
+[2026-06-15T02:40:32Z] wrap mode finished child_pid=3546419 exit_code=0

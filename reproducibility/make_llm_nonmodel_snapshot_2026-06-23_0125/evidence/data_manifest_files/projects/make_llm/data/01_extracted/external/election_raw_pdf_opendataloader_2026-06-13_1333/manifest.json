@@ -1,0 +1,428 @@
+{
+  "created_at_utc": "2026-06-13T13:33:55.936843+00:00",
+  "files": [
+    {
+      "elapsed_seconds": 11.0,
+      "index": 1,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/01_5회지선_당선자공약_본문_인쇄용.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/5회지선_당선자공약_본문_인쇄용.json",
+          "size_bytes": 8526273
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/5회지선_당선자공약_본문_인쇄용.md",
+          "size_bytes": 1564361
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/5회지선_당선자공약_본문_인쇄용.txt",
+          "size_bytes": 537484
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/5회지선_당선자공약_본문_인쇄용.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/5회지선_당선자공약_본문_인쇄용.pdf",
+      "source_size_bytes": 7496984
+    },
+    {
+      "elapsed_seconds": 50.026,
+      "index": 2,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/02_5회지선_정책정당 공약모음집.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/5회지선_정책정당 공약모음집.json",
+          "size_bytes": 10066532
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/5회지선_정책정당 공약모음집.md",
+          "size_bytes": 2060603
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/5회지선_정책정당 공약모음집.txt",
+          "size_bytes": 1361298
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/5회지선_정책정당 공약모음집.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/5회지선_정책정당 공약모음집.pdf",
+      "source_size_bytes": 18906337
+    },
+    {
+      "elapsed_seconds": 53.216,
+      "index": 3,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/03_[결과보고서] 제21대 국회의원선거 투표율 분석.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/[결과보고서] 제21대 국회의원선거 투표율 분석.json",
+          "size_bytes": 4631785
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/[결과보고서] 제21대 국회의원선거 투표율 분석.md",
+          "size_bytes": 1133997
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/[결과보고서] 제21대 국회의원선거 투표율 분석.txt",
+          "size_bytes": 381172
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/[결과보고서] 제21대 국회의원선거 투표율 분석.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/[결과보고서] 제21대 국회의원선거 투표율 분석.pdf",
+      "source_size_bytes": 24896220
+    },
+    {
+      "elapsed_seconds": 112.116,
+      "index": 4,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/04_[결과보고서]_제8회_전국동시지방선거_투표율_분석.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/[결과보고서]_제8회_전국동시지방선거_투표율_분석.json",
+          "size_bytes": 11196368
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/[결과보고서]_제8회_전국동시지방선거_투표율_분석.md",
+          "size_bytes": 2171535
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/[결과보고서]_제8회_전국동시지방선거_투표율_분석.txt",
+          "size_bytes": 1955364
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/[결과보고서]_제8회_전국동시지방선거_투표율_분석.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/[결과보고서]_제8회_전국동시지방선거_투표율_분석.pdf",
+      "source_size_bytes": 31328761
+    },
+    {
+      "elapsed_seconds": 39.139,
+      "index": 5,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/05_대통령선거__정당·후보자_정책공약_모음집(제15대~제21대).log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/대통령선거__정당·후보자_정책공약_모음집(제15대~제21대).json",
+          "size_bytes": 7045297
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/대통령선거__정당·후보자_정책공약_모음집(제15대~제21대).md",
+          "size_bytes": 1605042
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/대통령선거__정당·후보자_정책공약_모음집(제15대~제21대).txt",
+          "size_bytes": 857741
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/대통령선거__정당·후보자_정책공약_모음집(제15대~제21대).pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/대통령선거__정당·후보자_정책공약_모음집(제15대~제21대).pdf",
+      "source_size_bytes": 6036915
+    },
+    {
+      "elapsed_seconds": 9.646,
+      "index": 6,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/06_정당정책_모음집(지선).log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/정당정책_모음집(지선).json",
+          "size_bytes": 239854
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/정당정책_모음집(지선).md",
+          "size_bytes": 37685
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/정당정책_모음집(지선).txt",
+          "size_bytes": 1729
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/정당정책_모음집(지선).pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/정당정책_모음집(지선).pdf",
+      "source_size_bytes": 4918226
+    },
+    {
+      "elapsed_seconds": 9.646,
+      "index": 7,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/07_제21대_대통령선거_선거여론조사_백서_게시용.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제21대_대통령선거_선거여론조사_백서_게시용.json",
+          "size_bytes": 3847632
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제21대_대통령선거_선거여론조사_백서_게시용.md",
+          "size_bytes": 313065
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제21대_대통령선거_선거여론조사_백서_게시용.txt",
+          "size_bytes": 218536
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제21대_대통령선거_선거여론조사_백서_게시용.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제21대_대통령선거_선거여론조사_백서_게시용.pdf",
+      "source_size_bytes": 6115192
+    },
+    {
+      "elapsed_seconds": 33.503,
+      "index": 8,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/08_제21대_대통령선거_투표율_분석.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제21대_대통령선거_투표율_분석.json",
+          "size_bytes": 3505950
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제21대_대통령선거_투표율_분석.md",
+          "size_bytes": 679769
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제21대_대통령선거_투표율_분석.txt",
+          "size_bytes": 407702
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제21대_대통령선거_투표율_분석.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제21대_대통령선거_투표율_분석.pdf",
+      "source_size_bytes": 8379984
+    },
+    {
+      "elapsed_seconds": 24.644,
+      "index": 9,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/09_제22대_국회의원선거_정당정책_모음집.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제22대_국회의원선거_정당정책_모음집.json",
+          "size_bytes": 12448939
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제22대_국회의원선거_정당정책_모음집.md",
+          "size_bytes": 3832273
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제22대_국회의원선거_정당정책_모음집.txt",
+          "size_bytes": 544036
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제22대_국회의원선거_정당정책_모음집.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제22대_국회의원선거_정당정책_모음집.pdf",
+      "source_size_bytes": 6716830
+    },
+    {
+      "elapsed_seconds": 100.852,
+      "index": 10,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/10_제22대_국회의원선거_총람.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제22대_국회의원선거_총람.json",
+          "size_bytes": 267425769
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제22대_국회의원선거_총람.md",
+          "size_bytes": 4165731
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제22대_국회의원선거_총람.txt",
+          "size_bytes": 4203786
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제22대_국회의원선거_총람.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제22대_국회의원선거_총람.pdf",
+      "source_size_bytes": 50101814
+    },
+    {
+      "elapsed_seconds": 36.614,
+      "index": 11,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/11_제22대_국회의원선거_투표율_분석.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제22대_국회의원선거_투표율_분석.json",
+          "size_bytes": 3221937
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제22대_국회의원선거_투표율_분석.md",
+          "size_bytes": 678029
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제22대_국회의원선거_투표율_분석.txt",
+          "size_bytes": 410377
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제22대_국회의원선거_투표율_분석.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제22대_국회의원선거_투표율_분석.pdf",
+      "source_size_bytes": 8399329
+    },
+    {
+      "elapsed_seconds": 58.371,
+      "index": 12,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/12_제5회 지방선거 투표율분석.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제5회 지방선거 투표율분석.json",
+          "size_bytes": 1053624
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제5회 지방선거 투표율분석.md",
+          "size_bytes": 58500
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제5회 지방선거 투표율분석.txt",
+          "size_bytes": 88490
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제5회 지방선거 투표율분석.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제5회 지방선거 투표율분석.pdf",
+      "source_size_bytes": 25849052
+    },
+    {
+      "elapsed_seconds": 103.304,
+      "index": 13,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/13_제6회 전국동시지방선거투표율분석.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제6회 전국동시지방선거투표율분석.json",
+          "size_bytes": 5959303
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제6회 전국동시지방선거투표율분석.md",
+          "size_bytes": 1651641
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제6회 전국동시지방선거투표율분석.txt",
+          "size_bytes": 478683
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제6회 전국동시지방선거투표율분석.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제6회 전국동시지방선거투표율분석.pdf",
+      "source_size_bytes": 37819439
+    },
+    {
+      "elapsed_seconds": 35.383,
+      "index": 14,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/14_제6회 지방선거 당선인 선거공약 모음집(최종).log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제6회 지방선거 당선인 선거공약 모음집(최종).json",
+          "size_bytes": 8791651
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제6회 지방선거 당선인 선거공약 모음집(최종).md",
+          "size_bytes": 1852441
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제6회 지방선거 당선인 선거공약 모음집(최종).txt",
+          "size_bytes": 1571919
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제6회 지방선거 당선인 선거공약 모음집(최종).pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제6회 지방선거 당선인 선거공약 모음집(최종).pdf",
+      "source_size_bytes": 5814295
+    },
+    {
+      "elapsed_seconds": 29.145,
+      "index": 15,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/15_제6회 지선_정당_정책공약모음집_최종.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제6회 지선_정당_정책공약모음집_최종.json",
+          "size_bytes": 6697428
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제6회 지선_정당_정책공약모음집_최종.md",
+          "size_bytes": 1929486
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제6회 지선_정당_정책공약모음집_최종.txt",
+          "size_bytes": 798065
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제6회 지선_정당_정책공약모음집_최종.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제6회 지선_정당_정책공약모음집_최종.pdf",
+      "source_size_bytes": 7579506
+    },
+    {
+      "elapsed_seconds": 91.759,
+      "index": 16,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/16_제7회 전국동시지방선거 투표율 분석.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제7회 전국동시지방선거 투표율 분석.json",
+          "size_bytes": 6735456
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제7회 전국동시지방선거 투표율 분석.md",
+          "size_bytes": 1380531
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제7회 전국동시지방선거 투표율 분석.txt",
+          "size_bytes": 1389851
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제7회 전국동시지방선거 투표율 분석.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제7회 전국동시지방선거 투표율 분석.pdf",
+      "source_size_bytes": 19743040
+    },
+    {
+      "elapsed_seconds": 17.268,
+      "index": 17,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/17_제7회지선_당선인공약집_최종 파일.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제7회지선_당선인공약집_최종 파일.json",
+          "size_bytes": 11918879
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제7회지선_당선인공약집_최종 파일.md",
+          "size_bytes": 1701698
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제7회지선_당선인공약집_최종 파일.txt",
+          "size_bytes": 808841
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제7회지선_당선인공약집_최종 파일.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제7회지선_당선인공약집_최종 파일.pdf",
+      "source_size_bytes": 21536960
+    },
+    {
+      "elapsed_seconds": 43.056,
+      "index": 18,
+      "log": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/logs/18_제8회_전국동시지방선거_당선인공약집.log",
+      "outputs": [
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제8회_전국동시지방선거_당선인공약집.json",
+          "size_bytes": 14626994
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제8회_전국동시지방선거_당선인공약집.md",
+          "size_bytes": 3683758
+        },
+        {
+          "path": "projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333/제8회_전국동시지방선거_당선인공약집.txt",
+          "size_bytes": 1240885
+        }
+      ],
+      "returncode": 0,
+      "source": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf/제8회_전국동시지방선거_당선인공약집.pdf",
+      "source_rel": "projects/make_llm/data/00_raw_external/raw_pdf/제8회_전국동시지방선거_당선인공약집.pdf",
+      "source_size_bytes": 9436368
+    }
+  ],
+  "formats": "markdown,json,text",
+  "java_home": "/DATA/castle/common/cache/temurin_jdk21/extracted/jdk-21.0.10+7",
+  "output_dir": "/DATA/castle/projects/make_llm/data/01_extracted/external/election_raw_pdf_opendataloader_2026-06-13_1333",
+  "raw_dir": "/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf",
+  "table_method": "cluster",
+  "threads": 4,
+  "timeout_seconds": 1800,
+  "tool": "opendataloader-pdf",
+  "tool_version_probe": "opendataloader-pdf==2.4.7"
+}

@@ -1,0 +1,19 @@
+checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_stabilized_v2_cpt_sft_2026-06-15_094455/checkpoint_best_eval_step_00002600
+target_eval_dir=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_stabilized_posttrain_v2_2026-06-15_094110/target_eval_v2_disjoint
+output_dir=/DATA/castle/projects/make_llm/results/03_evals/target_posttrain_tasks/v009_stabilized_v2_sft_step2600_target_eval_v2_disjoint_2026-06-15_105901
+[2026-06-15T10:59:01Z] wrap mode start threshold_gib=32 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-15T10:59:01Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/evaluate_target_posttrain_tasks.py --target-eval-dir /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_stabilized_posttrain_v2_2026-06-15_094110/target_eval_v2_disjoint --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --checkpoint-dir /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_stabilized_v2_cpt_sft_2026-06-15_094455/checkpoint_best_eval_step_00002600 --output-dir /DATA/castle/projects/make_llm/results/03_evals/target_posttrain_tasks/v009_stabilized_v2_sft_step2600_target_eval_v2_disjoint_2026-06-15_105901 --device cuda:0 --dtype bf16 --max-input-tokens 4096 --max-new-tokens 260 --temperature 0.0 --repetition-penalty 1.05 
+[2026-06-15T10:59:01Z] launched child_pid=3593050 process_group=3593050
+[2026-06-15T10:59:01Z] mem_available_gib=195 threshold_gib=32
+[2026-06-15T10:59:06Z] mem_available_gib=195 threshold_gib=32
+[2026-06-15T10:59:11Z] mem_available_gib=194 threshold_gib=32
+[2026-06-15T10:59:16Z] mem_available_gib=194 threshold_gib=32
+[2026-06-15T10:59:21Z] mem_available_gib=194 threshold_gib=32
+[2026-06-15T10:59:26Z] mem_available_gib=194 threshold_gib=32
+[2026-06-15T10:59:31Z] mem_available_gib=194 threshold_gib=32
+[2026-06-15T10:59:36Z] mem_available_gib=194 threshold_gib=32
+[2026-06-15T10:59:41Z] mem_available_gib=194 threshold_gib=32
+[2026-06-15T10:59:46Z] mem_available_gib=194 threshold_gib=32
+[2026-06-15T10:59:51Z] mem_available_gib=194 threshold_gib=32
+[2026-06-15T10:59:56Z] wrap mode finished child_pid=3593050 exit_code=0
+log=/DATA/castle/projects/make_llm/results/run_logs/v009_stabilized_v2_sft_step2600_eval_105901.log

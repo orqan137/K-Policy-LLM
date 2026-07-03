@@ -1,0 +1,15 @@
+accelerate<2,>=1.0
+datasets<5,>=3
+evaluate<0.5,>=0.4
+numpy<3,>=2
+orjson<4,>=3
+pandas<3,>=2
+pyarrow<23,>=17
+pyyaml<7,>=6
+sentencepiece<0.3,>=0.2
+safetensors<0.7,>=0.4
+scikit-learn<2,>=1.5
+tokenizers<0.23,>=0.20
+transformers<5,>=4.45
+trl<1,>=0.12
+zstandard<0.24,>=0.23

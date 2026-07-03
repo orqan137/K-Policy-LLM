@@ -1,0 +1,21 @@
+model_type: llama
+architecture: decoder_only
+vocab_size: 64000
+hidden_size: 3072
+intermediate_size: 6144
+num_hidden_layers: 48
+num_attention_heads: 24
+num_key_value_heads: 12
+head_dim: 128
+max_position_embeddings: 4096
+rope_theta: 10000.0
+rms_norm_eps: 1.0e-5
+attention_dropout: 0.0
+hidden_dropout: 0.0
+initializer_range: 0.02
+tie_word_embeddings: true
+precision: bf16
+notes:
+  - Probe-only wider scale variant.
+  - Hidden 3072, GQA 24 query heads / 12 KV heads, 48 layers.
+  - A6000 high-end single-GPU memory stress test.

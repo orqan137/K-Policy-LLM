@@ -1,0 +1,74 @@
+[2026-06-15T02:36:55Z] wrap mode start threshold_gib=96 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-15T02:36:55Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/evaluate_public_benchmarks.py --checkpoint-dir /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_base/checkpoint --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --benchmark kobalt_700 --run-alias v0_0_9_base --checkpoint-alias checkpoint_step_00236925_imported --eval-tier full_public_eval_base_kobalt_700 --device cuda:0 --max-length 4096 --dtype bf16 --pair-batch-size 16 
+[2026-06-15T02:36:55Z] launched child_pid=3546525 process_group=3546525
+[2026-06-15T02:36:55Z] mem_available_gib=197 threshold_gib=96
+[2026-06-15T02:37:05Z] mem_available_gib=196 threshold_gib=96
+`torch_dtype` is deprecated! Use `dtype` instead!
+[2026-06-15T02:37:15Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:37:25Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:37:35Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:37:45Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:37:55Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:38:05Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:38:15Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:38:25Z] mem_available_gib=193 threshold_gib=96
+[2026-06-15T02:38:35Z] mem_available_gib=193 threshold_gib=96
+{
+  "started_at_utc": "2026-06-15T02:36:59Z",
+  "script": "scripts/evaluate_public_benchmarks.py",
+  "checkpoint_dir": "results/02_training_runs/v0_0_9_base/checkpoint",
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "benchmarks": [
+    "kobalt_700"
+  ],
+  "benchmark_root": "data/05_datasets/eval/public_benchmarks/normalized",
+  "output_dir": "results/03_evals/public_benchmarks/v0_0_9_base/checkpoint_step_00236925_imported/full_public_eval_base_kobalt_700_2026-06-15_023659",
+  "run_alias": "v0_0_9_base",
+  "checkpoint_alias": "checkpoint_step_00236925_imported",
+  "eval_tier": "full_public_eval_base_kobalt_700",
+  "max_examples_per_benchmark": null,
+  "device": "cuda:0",
+  "max_length": 4096,
+  "dtype": "bf16",
+  "pair_batch_size": 16,
+  "ended_at_utc": "2026-06-15T02:38:36Z",
+  "elapsed_seconds": 96.55451583862305,
+  "device_resolved": "cuda:0",
+  "model_parameters": 1220921344,
+  "predictions_path": "results/03_evals/public_benchmarks/v0_0_9_base/checkpoint_step_00236925_imported/full_public_eval_base_kobalt_700_2026-06-15_023659/predictions.jsonl",
+  "benchmarks_summary": {
+    "kobalt_700": {
+      "examples": 700,
+      "correct": 81,
+      "accuracy": 0.11571428571428571,
+      "category_accuracy": {
+        "Morphology": {
+          "examples": 42,
+          "correct": 8,
+          "accuracy": 0.19047619047619047
+        },
+        "Phonetics/Phonology": {
+          "examples": 62,
+          "correct": 8,
+          "accuracy": 0.12903225806451613
+        },
+        "Pragmatics": {
+          "examples": 81,
+          "correct": 9,
+          "accuracy": 0.1111111111111111
+        },
+        "Semantics": {
+          "examples": 215,
+          "correct": 25,
+          "accuracy": 0.11627906976744186
+        },
+        "Syntax": {
+          "examples": 300,
+          "correct": 31,
+          "accuracy": 0.10333333333333333
+        }
+      }
+    }
+  }
+}
+[2026-06-15T02:38:45Z] wrap mode finished child_pid=3546525 exit_code=0

@@ -1,0 +1,32 @@
+{
+  "created_at_utc": "2026-05-18T01:01:20Z",
+  "script": "scripts/build_phase1_tokenizer_corpus.py",
+  "command": "scripts/build_phase1_tokenizer_corpus.py --output-dir data/02_clean/tokenizer/phase1_streaming_dryrun --target-lines 80 --selection-mode hash --mix korea_policy_rss=1.0 --split-assignment-mode streaming",
+  "split_version": "make_llm_split_v1",
+  "output_dir": "data/02_clean/tokenizer/phase1_streaming_dryrun",
+  "train_txt": "data/02_clean/tokenizer/phase1_streaming_dryrun/train.txt",
+  "target_lines": 80,
+  "actual_lines": 80,
+  "max_line_chars": 8000,
+  "mix": {
+    "korea_policy_rss": 1.0
+  },
+  "source_stats": {
+    "korea_policy_rss": {
+      "target_lines": 80,
+      "written_lines": 80,
+      "docs_seen": 78,
+      "cycles": 1,
+      "split_counts_seen": {
+        "train": 81,
+        "eval": 1
+      }
+    }
+  },
+  "split_manifest": {
+    "split_version": "make_llm_streaming_split_v1",
+    "split_policy": "streaming_hash_threshold",
+    "reserved_eval_policy": "streaming group hash; assembly_date groups share one split across sources"
+  },
+  "reserved_eval_policy": "records with assigned_split != train are excluded from tokenizer corpus"
+}

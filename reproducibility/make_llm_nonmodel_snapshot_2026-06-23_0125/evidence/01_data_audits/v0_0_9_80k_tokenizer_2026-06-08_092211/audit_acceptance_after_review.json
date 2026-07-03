@@ -1,0 +1,27 @@
+{
+  "created_at_utc": "2026-06-09T00:43:07Z",
+  "status": "accepted_with_known_warnings",
+  "strict_audit": "/DATA/castle/projects/make_llm/results/01_data_audits/v0_0_9_80k_tokenizer_2026-06-08_092211/audit.json",
+  "strict_status": "fail",
+  "strict_errors": [
+    "probe_byte_fallback_high:{\"table\": 0.045454545454545456}"
+  ],
+  "strict_warnings": [
+    "group_byte_fallback_high:ko_rag:0.054516 > 0.050000",
+    "group_byte_fallback_high:ko_maywell_pretrain:0.063796 > 0.050000",
+    "group_byte_fallback_high:ko_added_topic_dialog:0.082340 > 0.050000",
+    "group_byte_fallback_high:ko_added_civil:0.059694 > 0.050000",
+    "group_byte_fallback_high:ko_added_xlsx_dialog:0.107968 > 0.050000",
+    "group_byte_fallback_high:ko_fineweb2_general:0.055580 > 0.050000"
+  ],
+  "blocking": [],
+  "acceptance_reason": "The only strict hard-gate failure is the table probe newline encoded as <0x0A>. The table probe round-trips exactly and has zero UNK pieces. Core tokenizer, special-token, vocab, model-config, and Korean policy/legal/election probes pass.",
+  "known_warnings": [
+    "group_byte_fallback_high:ko_rag:0.054516 > 0.050000",
+    "group_byte_fallback_high:ko_maywell_pretrain:0.063796 > 0.050000",
+    "group_byte_fallback_high:ko_added_topic_dialog:0.082340 > 0.050000",
+    "group_byte_fallback_high:ko_added_civil:0.059694 > 0.050000",
+    "group_byte_fallback_high:ko_added_xlsx_dialog:0.107968 > 0.050000",
+    "group_byte_fallback_high:ko_fineweb2_general:0.055580 > 0.050000"
+  ]
+}

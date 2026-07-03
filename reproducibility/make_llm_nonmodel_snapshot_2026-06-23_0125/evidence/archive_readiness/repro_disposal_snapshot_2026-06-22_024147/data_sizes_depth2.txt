@@ -1,0 +1,65 @@
+4.0K	/DATA/castle/projects/make_llm/data/06_checkpoints
+4.0K	/DATA/castle/projects/make_llm/data/cache/huggingface
+8.0K	/DATA/castle/projects/make_llm/data/00_raw_external/law_open_api_seed
+40K	/DATA/castle/projects/make_llm/data/manifests
+276K	/DATA/castle/projects/make_llm/data/04_tokenizer/test_v1
+564K	/DATA/castle/projects/make_llm/data/04_tokenizer/reasoning_test_v1
+564K	/DATA/castle/projects/make_llm/data/04_tokenizer/test_v2
+952K	/DATA/castle/projects/make_llm/data/02_clean/splits
+2.5M	/DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140
+2.6M	/DATA/castle/projects/make_llm/data/04_tokenizer/reasoning_64k_test_v1
+2.9M	/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211
+6.2M	/DATA/castle/projects/make_llm/data/00_raw_external/korea_policy_rss
+7.1M	/DATA/castle/projects/make_llm/data/08.한국어대화
+7.1M	/DATA/castle/projects/make_llm/data/08.한국어대화/01_dialog
+8.0M	/DATA/castle/projects/make_llm/data/02_clean/pretrain_text
+9.7M	/DATA/castle/projects/make_llm/data/04_tokenizer
+15M	/DATA/castle/projects/make_llm/data/07_exports/make_llm_test_v2_tiny_hf
+19M	/DATA/castle/projects/make_llm/data/05_datasets/dpo
+26M	/DATA/castle/projects/make_llm/data/02_clean/clean_records
+64M	/DATA/castle/projects/make_llm/data/05_datasets/eval
+91M	/DATA/castle/projects/make_llm/data/05_datasets/sft
+95M	/DATA/castle/projects/make_llm/data/cache
+95M	/DATA/castle/projects/make_llm/data/cache/easyocr
+107M	/DATA/castle/projects/make_llm/data/02_clean/election
+193M	/DATA/castle/projects/make_llm/data/24.공공 민원 상담 LLM 사전학습 및 Instruction Tuning 데이터
+193M	/DATA/castle/projects/make_llm/data/24.공공 민원 상담 LLM 사전학습 및 Instruction Tuning 데이터/3.개방데이터
+257M	/DATA/castle/projects/make_llm/data/020.주제별 텍스트 일상 대화 데이터
+257M	/DATA/castle/projects/make_llm/data/020.주제별 텍스트 일상 대화 데이터/01.데이터
+285M	/DATA/castle/projects/make_llm/data/02_clean/added_korean_v0_0_8
+295M	/DATA/castle/projects/make_llm/data/법전
+323M	/DATA/castle/projects/make_llm/data/00_raw_zips/023
+367M	/DATA/castle/projects/make_llm/data/00_raw_external/raw_pdf
+510M	/DATA/castle/projects/make_llm/data/00_raw_zips/022
+538M	/DATA/castle/projects/make_llm/data/05_datasets/cpt
+883M	/DATA/castle/projects/make_llm/data/01_extracted/023
+952M	/DATA/castle/projects/make_llm/data/Validation
+1.4G	/DATA/castle/projects/make_llm/data/03_reviewed
+1.4G	/DATA/castle/projects/make_llm/data/03_reviewed/election_tables_turnout_2026-05-25_1100
+1.7G	/DATA/castle/projects/make_llm/data/01_extracted/external
+1.7G	/DATA/castle/projects/make_llm/data/01_extracted/nikl_assembly_summary
+2.1G	/DATA/castle/projects/make_llm/data/01_extracted/022
+2.2G	/DATA/castle/projects/make_llm/data/01_extracted/nikl_kparlty_2021
+2.3G	/DATA/castle/projects/make_llm/data/07_exports
+2.3G	/DATA/castle/projects/make_llm/data/07_exports/make_llm_1p2b_heuristic_dpo_quick_v1_final_2026-05-22
+4.0G	/DATA/castle/projects/make_llm/data/02_clean/nemotron_personas_korea
+9.0G	/DATA/castle/projects/make_llm/data/00_raw_zips/030
+9.4G	/DATA/castle/projects/make_llm/data/02_clean/tokenizer
+13G	/DATA/castle/projects/make_llm/data/Training
+17G	/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터
+17G	/DATA/castle/projects/make_llm/data/029.대규모 구매도서 기반 한국어 말뭉치 데이터
+17G	/DATA/castle/projects/make_llm/data/029.대규모 구매도서 기반 한국어 말뭉치 데이터/01.데이터
+19G	/DATA/castle/projects/make_llm/data/00_raw_zips
+27G	/DATA/castle/projects/make_llm/data/02_clean/maywell_korean
+29G	/DATA/castle/projects/make_llm/data/02_clean/purchased_books_029
+32G	/DATA/castle/projects/make_llm/data/01_extracted/nikl_newspaper
+39G	/DATA/castle/projects/make_llm/data/01_extracted/030
+53G	/DATA/castle/projects/make_llm/data/02_clean/korean_llm_121
+60G	/DATA/castle/projects/make_llm/data/05_datasets/posttrain
+72G	/DATA/castle/projects/make_llm/data/00_raw_external/huggingface
+79G	/DATA/castle/projects/make_llm/data/01_extracted
+89G	/DATA/castle/projects/make_llm/data/00_raw_external
+122G	/DATA/castle/projects/make_llm/data/02_clean
+709G	/DATA/castle/projects/make_llm/data/05_datasets/pretrain
+769G	/DATA/castle/projects/make_llm/data/05_datasets
+1.1T	/DATA/castle/projects/make_llm/data

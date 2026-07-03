@@ -1,0 +1,208 @@
+{
+  "version": "v0.0.7",
+  "mode": "official_korean_focused",
+  "split": "train",
+  "created_at_utc": "2026-06-01T06:02:45Z",
+  "tokenizer_vocab_size": 64000,
+  "special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3
+  },
+  "seq_len": 4096,
+  "target_tokens": 1000000,
+  "target_mix_ratio": {
+    "phase1_core": 0.1,
+    "ko_policy": 0.02,
+    "ko_121": 0.5,
+    "ko_rag": 0.13,
+    "ko_synthetic": 0.1,
+    "en_external": 0.15
+  },
+  "source_caps": {
+    "phase1_core": 100000,
+    "ko_policy": 20000,
+    "ko_121": 500000,
+    "ko_rag": 130000,
+    "ko_synthetic": 100000,
+    "en_external": 150000
+  },
+  "near_duplicate_policy": "audit_only_no_near_duplicate_deletion",
+  "exact_dedup_policy": "sha256(remove_all_whitespace(text)) across all included pretrain sources in this pack run",
+  "repeated_tokens": 0,
+  "repeated_token_ratio": 0.0,
+  "counts": {
+    "records_in": 246311,
+    "records_after_filter": 828,
+    "raw_tokens_after_dedup": 1000000,
+    "stream_stopped_cap:phase1_core": 1,
+    "stream_stopped_cap:election_policy": 1,
+    "stream_stopped_cap:aihub_121_pretrain": 1,
+    "stream_stopped_cap:aihub_121_external": 1,
+    "stream_stopped_cap:nemotron_personas_korea": 1
+  },
+  "group_records": {
+    "phase1_core": 222,
+    "ko_policy": 23,
+    "ko_rag": 6,
+    "ko_121": 329,
+    "en_external": 78,
+    "ko_synthetic": 170
+  },
+  "source_records": {
+    "phase1:nikl_newspaper": 222,
+    "election_policy": 23,
+    "aihub_121": 413,
+    "nemotron_personas_korea": 170
+  },
+  "tokens_by_source_group": {
+    "phase1_core": 100000,
+    "ko_policy": 20000,
+    "ko_121": 500000,
+    "ko_rag": 130000,
+    "en_external": 150000,
+    "ko_synthetic": 100000
+  },
+  "tokens_by_source_name": {
+    "phase1:nikl_newspaper": 100000,
+    "election_policy": 20000,
+    "aihub_121": 780000,
+    "nemotron_personas_korea": 100000
+  },
+  "tokens_by_language": {
+    "en": 150000,
+    "ko": 850000
+  },
+  "actual_mix_ratio": {
+    "phase1_core": 0.1,
+    "ko_policy": 0.02,
+    "ko_121": 0.5,
+    "ko_rag": 0.13,
+    "en_external": 0.15,
+    "ko_synthetic": 0.1
+  },
+  "groups": {
+    "phase1_core": {
+      "language": "ko",
+      "source_type": "legacy_phase1_clean",
+      "license": "mixed"
+    },
+    "ko_policy": {
+      "language": "ko",
+      "source_type": "policy_only",
+      "license": "mixed"
+    },
+    "ko_121": {
+      "language": "ko",
+      "source_type": "aihub_121_korean",
+      "license": "mixed"
+    },
+    "ko_rag": {
+      "language": "ko",
+      "source_type": "aihub_121_rag_korean",
+      "license": "mixed"
+    },
+    "ko_synthetic": {
+      "language": "ko",
+      "source_type": "nemotron_persona_prose",
+      "license": "CC BY 4.0"
+    },
+    "en_external": {
+      "language": "en",
+      "source_type": "aihub_121_external_english",
+      "license": "mixed"
+    }
+  },
+  "group_counts": {
+    "phase1_core": {
+      "records_in": 222,
+      "records_after_filter": 222,
+      "tokens_after_dedup": 100000
+    },
+    "ko_policy": {
+      "records_in": 23,
+      "records_after_filter": 23,
+      "tokens_after_dedup": 20000
+    },
+    "ko_rag": {
+      "records_in": 245489,
+      "records_after_filter": 6,
+      "tokens_after_dedup": 130000,
+      "records_skipped_group_cap": 245483
+    },
+    "ko_121": {
+      "records_in": 329,
+      "records_after_filter": 329,
+      "tokens_after_dedup": 500000
+    },
+    "en_external": {
+      "records_in": 78,
+      "records_after_filter": 78,
+      "tokens_after_dedup": 150000
+    },
+    "ko_synthetic": {
+      "records_in": 170,
+      "records_after_filter": 170,
+      "tokens_after_dedup": 100000
+    }
+  },
+  "source_counts": {
+    "phase1:nikl_newspaper": {
+      "records_in": 222,
+      "records_after_filter": 222,
+      "tokens_after_dedup": 100000
+    },
+    "election_policy": {
+      "records_in": 23,
+      "records_after_filter": 23,
+      "tokens_after_dedup": 20000
+    },
+    "aihub_121": {
+      "records_in": 245896,
+      "records_after_filter": 413,
+      "tokens_after_dedup": 780000
+    },
+    "nemotron_personas_korea": {
+      "records_in": 170,
+      "records_after_filter": 170,
+      "tokens_after_dedup": 100000
+    }
+  },
+  "raw_tokens_after_dedup": 1000000,
+  "packed_tokens": 999424,
+  "dropped_tail_tokens": 576,
+  "num_shards": 1,
+  "validation_status": "pass",
+  "shards": [
+    {
+      "tokens": 999424,
+      "blocks": 244,
+      "shape": [
+        244,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 100000,
+        "ko_policy": 20000,
+        "ko_rag": 130000,
+        "ko_121": 500000,
+        "en_external": 150000,
+        "ko_synthetic": 99424
+      }
+    }
+  ],
+  "public_sanitized": true,
+  "excluded_fields": [
+    "absolute paths",
+    "command",
+    "env_path",
+    "progress_log_path",
+    "sample_decode_path",
+    "sample decode text",
+    "shard paths",
+    "shard sha256 values",
+    "tokenizer path/hash",
+    "source input paths"
+  ]
+}

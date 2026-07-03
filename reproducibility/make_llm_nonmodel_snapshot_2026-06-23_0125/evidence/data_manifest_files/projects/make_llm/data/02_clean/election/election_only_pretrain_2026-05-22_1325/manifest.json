@@ -1,0 +1,35 @@
+{
+  "schema_version": "election_only_pretrain_manifest_v1",
+  "created_at_utc": "2026-05-22T13:37:23Z",
+  "script": "scripts/build_election_only_pretrain_corpus.py",
+  "clean_dir": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed",
+  "xlsx_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1250_ocr_fixed/xlsx_sheets.jsonl",
+  "output_dir": "data/02_clean/election/election_only_pretrain_2026-05-22_1325",
+  "include_xlsx": true,
+  "min_chars": 160,
+  "records": 6901,
+  "source_counts": {
+    "pdf_chunks": 6209,
+    "xlsx_sheets": 692
+  },
+  "source_chars": {
+    "pdf_chunks": 13035355,
+    "xlsx_sheets": 12244287
+  },
+  "material_counts": {
+    "winner_pledge_collection": 971,
+    "party_policy_collection": 833,
+    "turnout_analysis": 3216,
+    "candidate_or_party_pledge_collection": 258,
+    "election_compendium": 931,
+    "turnout_table": 692
+  },
+  "paths": {
+    "train_jsonl": "data/02_clean/election/election_only_pretrain_2026-05-22_1325/train.jsonl"
+  },
+  "heldout_policy": [
+    "clean corpus split=val/eval is excluded",
+    "제22대 국회의원선거 turnout xlsx archive is excluded for numeric eval",
+    "existing phase1 corpus is not included"
+  ]
+}

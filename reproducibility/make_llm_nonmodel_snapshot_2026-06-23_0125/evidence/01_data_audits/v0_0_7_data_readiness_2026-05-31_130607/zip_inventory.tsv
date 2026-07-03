@@ -1,0 +1,117 @@
+rel_path	size_bytes	status	member_count	uncompressed_bytes	extensions	error
+data/00_raw_zips/022/sublabel/SbL.zip	380338868	listable	48849	1368079328	{'.json': 48849}	
+data/00_raw_zips/022/train/label/TL_그룹1.zip	19328847	listable	9701	78966365	{'.json': 9701}	
+data/00_raw_zips/022/train/label/TL_그룹2.zip	14904586	listable	7944	58896017	{'.json': 7944}	
+data/00_raw_zips/022/train/label/TL_그룹3.zip	19129305	listable	10904	76670683	{'.json': 10904}	
+data/00_raw_zips/022/train/label/TL_그룹4.zip	21659780	listable	11733	85117795	{'.json': 11733}	
+data/00_raw_zips/022/train/source/TS_그룹1.zip	15851251	listable	9701	38005514	{'.txt': 9701}	
+data/00_raw_zips/022/train/source/TS_그룹2.zip	12231584	listable	7944	28093113	{'.txt': 7944}	
+data/00_raw_zips/022/train/source/TS_그룹3.zip	15511558	listable	10904	35624600	{'.txt': 10904}	
+data/00_raw_zips/022/train/source/TS_그룹4.zip	17748958	listable	11733	40495473	{'.txt': 11733}	
+data/00_raw_zips/022/val/label/VL_그룹1.zip	2414489	listable	1213	9852977	{'.json': 1213}	
+data/00_raw_zips/022/val/label/VL_그룹2.zip	1859756	listable	993	7431251	{'.json': 993}	
+data/00_raw_zips/022/val/label/VL_그룹3.zip	2401586	listable	1363	9564067	{'.json': 1363}	
+data/00_raw_zips/022/val/label/VL_그룹4.zip	2729911	listable	1467	10746057	{'.json': 1467}	
+data/00_raw_zips/022/val/source/VS_그룹1.zip	1944728	listable	1213	4594426	{'.txt': 1213}	
+data/00_raw_zips/022/val/source/VS_그룹2.zip	1517807	listable	993	3484911	{'.txt': 993}	
+data/00_raw_zips/022/val/source/VS_그룹3.zip	1942097	listable	1363	4452935	{'.txt': 1363}	
+data/00_raw_zips/022/val/source/VS_그룹4.zip	2226197	listable	1467	5074110	{'.txt': 1467}	
+data/00_raw_zips/023/sublabel/SbL.zip	9088826	listable	11827	18930097	{'.json': 11827}	
+data/00_raw_zips/023/train/label/TL_국정감사.zip	55856299	listable	14344	153637442	{'.json': 14344}	
+data/00_raw_zips/023/train/label/TL_본회의.zip	6450406	listable	1118	18235605	{'.json': 1118}	
+data/00_raw_zips/023/train/label/TL_소위원회.zip	52655552	listable	14413	160258282	{'.json': 14413}	
+data/00_raw_zips/023/train/label/TL_예산결산특별위원회.zip	8343083	listable	1846	23126640	{'.json': 1846}	
+data/00_raw_zips/023/train/label/TL_특별위원회.zip	14361888	listable	3512	41429174	{'.json': 3512}	
+data/00_raw_zips/023/train/source/TS_국정감사.zip	63741442	listable	14344	69718168	{'.xlsx': 14344}	
+data/00_raw_zips/023/train/source/TS_본회의.zip	4958896	listable	1118	5466518	{'.xlsx': 1118}	
+data/00_raw_zips/023/train/source/TS_소위원회.zip	61475893	listable	14413	66762680	{'.xlsx': 14413}	
+data/00_raw_zips/023/train/source/TS_예산결산특별위원회.zip	8229982	listable	1846	8943245	{'.xlsx': 1846}	
+data/00_raw_zips/023/train/source/TS_특별위원회.zip	16120190	listable	3512	17424603	{'.xlsx': 3512}	
+data/00_raw_zips/023/val/label/VL_국정감사.zip	6883797	listable	1792	18889806	{'.json': 1792}	
+data/00_raw_zips/023/val/label/VL_본회의.zip	942346	listable	139	2734229	{'.json': 139}	
+data/00_raw_zips/023/val/label/VL_소위원회.zip	6590079	listable	1801	20090655	{'.json': 1801}	
+data/00_raw_zips/023/val/label/VL_예산결산특별위원회.zip	1030174	listable	230	2838760	{'.json': 230}	
+data/00_raw_zips/023/val/label/VL_특별위원회.zip	1783998	listable	438	5155441	{'.json': 438}	
+data/00_raw_zips/023/val/source/VS_국정감사.zip	7940660	listable	1792	8688372	{'.xlsx': 1792}	
+data/00_raw_zips/023/val/source/VS_본회의.zip	641571	listable	139	704599	{'.xlsx': 139}	
+data/00_raw_zips/023/val/source/VS_소위원회.zip	7681422	listable	1801	8343518	{'.xlsx': 1801}	
+data/00_raw_zips/023/val/source/VS_예산결산특별위원회.zip	1021445	listable	230	1110360	{'.xlsx': 230}	
+data/00_raw_zips/023/val/source/VS_특별위원회.zip	2000030	listable	438	2161982	{'.xlsx': 438}	
+data/00_raw_zips/030/train/label/TL1.zip	4600877963	listable	51830	24360196432	{'.json': 51830}	
+data/00_raw_zips/030/train/source/TS1.zip	3935274233	listable	51830	12032606739	{'.json': 51830}	
+data/00_raw_zips/030/val/label/VL1.zip	576935894	listable	7167	3045725564	{'.json': 7167}	
+data/00_raw_zips/030/val/source/VS1.zip	495284052	listable	7167	1538466596	{'.json': 7167}	
+data/00_raw_zips/NIKLNEWSPAPER_2022_v1.0_JSON.zip	939538071	listable	36	3433050412	{'.pdf': 2, '.json': 34}	
+data/00_raw_zips/NIKL_KParlty_2021_v1.1_JSON.zip	316531530	listable	5397	2259470799	{'.json': 5395, '.pdf': 2}	
+data/00_raw_zips/NIKL_NEWSPAPER_2020_v1.1_JSON.zip	614514721	listable	37	2379781076	{'.json': 35, '.pdf': 2}	
+data/00_raw_zips/NIKL_NEWSPAPER_2021_v1.0_JSON.zip	897518198	listable	37	3168647954	{'.pdf': 2, '.json': 35}	
+data/00_raw_zips/NIKL_NEWSPAPER_2023_JSON_v1.0.zip	1013591520	listable	30	3659077150	{'.json': 28, '.pdf': 2}	
+data/00_raw_zips/NIKL_NEWSPAPER_2024_v1.0.zip	1161669444	listable	26	4332898936	{'.pdf': 2, '.json': 24}	
+data/00_raw_zips/NIKL_NEWSPAPER_v2.0_JSON.zip	4458664875	listable	366	16792800696	{'.json': 364, '.pdf': 2}	
+data/00_raw_zips/NIKL_SBSC_2023_v1.0.zip	53298762	listable	301	739780844	{'.pdf': 1, '.json': 300}	
+data/00_raw_zips/NIKL_SC_v.1.0_JSON.zip	74476409	listable	502	1062383684	{'.json': 500, '.pdf': 2}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Other/Other.zip	9971957760	not_listable			{}	File is not a zip file
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL01.zip	232701543	listable	16	688603932	{'.json': 16}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL02.zip	300124168	listable	21	1027453842	{'.json': 21}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL03.zip	7787671	listable	1	36142253	{'.json': 1}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL04.zip	9298105	listable	8	30560037	{'.json': 8}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL05.zip	2505318	listable	1	8631667	{'.json': 1}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL06.zip	599869314	listable	36	2056253676	{'.json': 36}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL07.zip	34760820	listable	2	119687476	{'.json': 2}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL08.zip	41594193	listable	8	151359878	{'.json': 8}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL09.zip	416918504	listable	26	1378402690	{'.json': 26}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL10.zip	48186902	listable	3	172673255	{'.json': 3}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL11.zip	98185209	listable	7	353815009	{'.json': 7}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL12.zip	648632877	listable	46	2288186749	{'.json': 46}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL13.zip	44328551	listable	4	151494402	{'.json': 4}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_구어체_SL14.zip	68969570	listable	4	241207322	{'.json': 4}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL01.zip	504556707	listable	30	1500690167	{'.json': 30}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL02.zip	1027435838	listable	72	3276100596	{'.json': 72}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL03.zip	187122074	listable	11	626349623	{'.json': 11}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL04.zip	77097887	listable	13	271586140	{'.json': 13}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL05.zip	230720134	listable	14	765723494	{'.json': 14}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL06.zip	47361297	listable	8	163953732	{'.json': 8}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL07.zip	85440474	listable	11	286943214	{'.json': 11}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL08.zip	99198961	listable	7	353603595	{'.json': 7}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL09.zip	1081425992	listable	87	4375226700	{'.json': 87}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL11.zip	42628273	listable	11	181095835	{'.json': 11}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_01.한국어말뭉치데이터_문어체_WL12.zip	13863131	listable	7	59437010	{'.json': 7}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_02.RLHF데이터.zip	46680605	listable	3	213186024	{'.json': 3}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/02.라벨링데이터/TL_02.RLHF데이터.zip	50001412	listable	2	223875638	{'.json': 2}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL01.zip	38315240	listable	16	112563875	{'.json': 16}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL02.zip	36656891	listable	21	125848467	{'.json': 21}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL03.zip	971699	listable	1	4497392	{'.json': 1}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL04.zip	1209515	listable	8	3914349	{'.json': 8}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL05.zip	271003	listable	1	875488	{'.json': 1}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL06.zip	71815520	listable	36	246353991	{'.json': 36}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL07.zip	4589320	listable	2	15818005	{'.json': 2}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL08.zip	7620251	listable	8	27302482	{'.json': 8}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL09.zip	50206105	listable	26	165896952	{'.json': 26}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL10.zip	5548145	listable	3	19705724	{'.json': 3}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL11.zip	10822664	listable	7	39087632	{'.json': 7}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL12.zip	82251706	listable	46	290387038	{'.json': 46}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL13.zip	4495345	listable	4	15268307	{'.json': 4}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_구어체_SL14.zip	9129144	listable	4	31724420	{'.json': 4}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL01.zip	55877160	listable	30	168269078	{'.json': 30}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL02.zip	130234980	listable	72	413920297	{'.json': 72}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL03.zip	22778002	listable	11	77411130	{'.json': 11}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL04.zip	9822329	listable	13	32927021	{'.json': 13}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL05.zip	31042844	listable	14	102631896	{'.json': 14}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL06.zip	6022105	listable	8	20754263	{'.json': 8}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL07.zip	10739360	listable	11	35917571	{'.json': 11}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL08.zip	11490045	listable	7	40808675	{'.json': 7}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL09.zip	160168696	listable	87	621485943	{'.json': 87}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL11.zip	5173866	listable	11	21336132	{'.json': 11}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_01.한국어말뭉치데이터_문어체_WL12.zip	1607804	listable	7	6926227	{'.json': 7}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_02.RLHF데이터.zip	5829783	listable	3	26604803	{'.json': 3}	
+data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/02.라벨링데이터/VL.zip	6255134	listable	2	27973222	{'.json': 2}	
+data/00_raw_external/raw_pdf/(세부)통계자료-1(표본조사)(엑셀).zip	1481807	listable	39	6448640	{'.xls': 39}	
+data/00_raw_external/raw_pdf/5회지선읍면동별개표자료.zip	14500778	listable	2395	61260800	{'.xls': 2395}	
+data/00_raw_external/raw_pdf/[DATA] 제21대 국회의원선거 투표율 분석.zip	23106186	listable	76	35519400	{'.xlsx': 75, '.pdf': 1}	
+data/00_raw_external/raw_pdf/[DATA]_제21대_대통령선거_투표율_분석_통계자료.zip	3880895	listable	72	4082070	{'.xlsx': 72}	
+data/00_raw_external/raw_pdf/[DATA]_제22대_국회의원선거_투표율_분석_통계_자료.zip	5376347	listable	73	5652044	{'.xlsx': 73}	
+data/00_raw_external/raw_pdf/[DATA]제8회_전국동시지방선거_투표율_분석.zip	3355577	listable	65	3585923	{'.xlsx': 65}	
+data/00_raw_external/raw_pdf/제5회 지방선거 투표율분석(한글hwp).zip	4537580	listable	2	4788224	{'.hwp': 2}	
+data/00_raw_external/raw_pdf/제6회 전국동시지방선거 읍면동별 개표결과(총괄-시도별).zip	14044719	listable	17	14424031	{'.zip': 16, '.xlsx': 1}	
+data/00_raw_external/raw_pdf/제7회_전국동시지방선거_정당의_정책공약.zip	5446891	listable	15	6133609	{'.pdf': 15}	
+data/00_raw_external/raw_pdf/제8회_전국동시지방선거_읍면동별_개표결과-게시판게시.zip	7422753	listable	9	8059271	{'.xlsx': 9}	

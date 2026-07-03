@@ -1,0 +1,13 @@
+# Legacy phase1 tokenizer config. Do not use this as the v0.0.9 official tokenizer config.
+# v0.0.9 uses configs/01_tokenizer/tokenizer_v0_0_9_80k.yaml.
+tokenizer_type: sentencepiece_bpe
+vocab_size: 64000
+character_coverage: 0.9995
+byte_fallback: true
+special_tokens:
+  bos: <bos>
+  eos: <eos>
+  pad: <pad>
+  unk: <unk>
+input_root: /DATA/castle/projects/make_llm/data/03_reviewed
+output_root: /DATA/castle/projects/make_llm/data/04_tokenizer

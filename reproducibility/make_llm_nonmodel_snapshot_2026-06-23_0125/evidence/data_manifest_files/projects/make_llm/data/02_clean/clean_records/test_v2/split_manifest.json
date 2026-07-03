@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-05-14T07:25:45Z",
+  "script": "scripts/assign_splits.py",
+  "input": "data/02_clean/clean_records/test_v2/records.jsonl",
+  "output": "data/02_clean/clean_records/test_v2/records.split.jsonl",
+  "group_manifest": "data/02_clean/clean_records/test_v2/split_group_manifest_v1.jsonl",
+  "records": 600,
+  "groups": 595,
+  "split_counts": {
+    "022": {
+      "train": 180,
+      "eval": 10,
+      "val": 10
+    },
+    "023": {
+      "train": 179,
+      "val": 11,
+      "eval": 10
+    },
+    "030": {
+      "train": 196,
+      "val": 2,
+      "eval": 2
+    }
+  }
+}

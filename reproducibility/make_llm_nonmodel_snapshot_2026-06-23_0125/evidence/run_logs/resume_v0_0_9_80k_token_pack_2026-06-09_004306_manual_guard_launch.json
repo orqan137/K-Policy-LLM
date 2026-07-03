@@ -1,0 +1,13 @@
+{
+  "run_id": "resume_v0_0_9_80k_token_pack_2026-06-09_004306_manual_guard",
+  "created_at_utc": "2026-06-09T00:43:07Z",
+  "runner": "/DATA/castle/projects/make_llm/scripts/resume_v0_0_9_80k_token_pack_after_audit_review.sh",
+  "run_log": "/DATA/castle/projects/make_llm/results/run_logs/resume_v0_0_9_80k_token_pack_2026-06-09_004306_manual_guard.log",
+  "guard_log": "/DATA/castle/projects/make_llm/results/run_logs/resume_v0_0_9_80k_token_pack_2026-06-09_004306_manual_guard_manual_guard.log",
+  "pid_path": "/DATA/castle/projects/make_llm/results/run_logs/resume_v0_0_9_80k_token_pack_2026-06-09_004306_manual_guard.pid",
+  "child_pid_path": "/DATA/castle/projects/make_llm/results/run_logs/resume_v0_0_9_80k_token_pack_2026-06-09_004306_manual_guard_child.pid",
+  "min_mem_available_gib": 96,
+  "observed_mem_available_gib_at_launch": 191,
+  "guard_type": "manual_process_group_memory_guard",
+  "scope": "/DATA/castle/projects/make_llm"
+}

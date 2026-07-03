@@ -31,10 +31,12 @@
 
 원천 데이터의 라이선스, 개인정보 위험, 내부 생성 데이터의 공개 가능 범위를 확인한 뒤 공개 범위를 결정합니다. 이 저장소에는 공개 가능한 요약과 재현 가능한 처리 절차를 우선 정리합니다.
 
-## 추가할 내용
+## 재현 부록
+
+데이터를 다시 수집하거나 `make_llm` 작업공간 폐기 전 보존 우선순위를 확인해야 할 때는 [마이그레이션 재현 준비](reproducibility/migration_readiness.md), [데이터 재수집 seed](reproducibility/data_reacquisition_seeds.md), [시행착오 로그북](reproducibility/troubleshooting_logbook.md)을 함께 봅니다. 해당 문서에는 데이터 재다운로드 목록, 전처리와 패키징 방식, 최종 계보 manifest, 비모델 재현 스냅샷 위치, 원본 데이터 provider/dataset id/파일명 seed, 실패·우회·repair 로그 색인이 정리되어 있습니다.
+
+## 남은 확인
 
 - 데이터 출처별 라이선스 확인표
-- 전처리 규칙
-- 필터링 기준
 - 데이터 카드
 - 공개 가능한 샘플

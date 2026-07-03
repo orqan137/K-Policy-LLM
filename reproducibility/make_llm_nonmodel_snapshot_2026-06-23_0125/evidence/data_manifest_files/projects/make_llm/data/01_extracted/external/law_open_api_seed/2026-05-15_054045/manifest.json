@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-05-15T05:40:45Z",
+  "source_dataset": "law_open_api_seed",
+  "status": "skipped_missing_oc_key",
+  "required_env": [
+    "LAW_OPEN_API_OC",
+    "LAW_GO_KR_OC",
+    "LAW_API_OC"
+  ],
+  "raw_dir": "data/00_raw_external/law_open_api_seed/2026-05-15_054045",
+  "output_path": null,
+  "records": 0
+}

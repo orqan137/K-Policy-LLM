@@ -1,0 +1,42 @@
+{
+  "run_stamp_utc": "2026-05-14_0604",
+  "raw_zip_root": "/DATA/castle/projects/make_llm/data/00_raw_zips",
+  "extracted_raw_root": "/DATA/castle/projects/make_llm/data/01_extracted",
+  "datasets": {
+    "023": {
+      "dataset_name": "023",
+      "archives": 21,
+      "members": 91093,
+      "compressed_bytes": 337797979,
+      "uncompressed_bytes": 654650176,
+      "extract_root": "/DATA/castle/projects/make_llm/data/01_extracted/023",
+      "by_split_kind": {
+        "Sublabel::sublabel": {
+          "archives": 1,
+          "members": 11827,
+          "uncompressed_bytes": 18930097
+        },
+        "Training::label": {
+          "archives": 5,
+          "members": 35233,
+          "uncompressed_bytes": 396687143
+        },
+        "Training::source": {
+          "archives": 5,
+          "members": 35233,
+          "uncompressed_bytes": 168315214
+        },
+        "Validation::label": {
+          "archives": 5,
+          "members": 4400,
+          "uncompressed_bytes": 49708891
+        },
+        "Validation::source": {
+          "archives": 5,
+          "members": 4400,
+          "uncompressed_bytes": 21008831
+        }
+      }
+    }
+  }
+}

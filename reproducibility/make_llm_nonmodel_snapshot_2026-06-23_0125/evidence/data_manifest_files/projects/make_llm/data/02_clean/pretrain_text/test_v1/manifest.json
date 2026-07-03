@@ -1,0 +1,35 @@
+{
+  "created_at_utc": "2026-05-14T07:11:15Z",
+  "script": "scripts/export_training_corpus.py",
+  "input": "data/02_clean/clean_records/test_v1/records.split.jsonl",
+  "tokenizer_train": "data/02_clean/tokenizer/test_v1/train.txt",
+  "pretrain_jsonl": {
+    "train": "data/02_clean/pretrain_text/test_v1/train.jsonl",
+    "val": "data/02_clean/pretrain_text/test_v1/val.jsonl",
+    "eval": "data/02_clean/pretrain_text/test_v1/eval.jsonl"
+  },
+  "counts": {
+    "tokenizer_lines": 54,
+    "pretrain": {
+      "train": 54,
+      "eval": 3,
+      "val": 2
+    },
+    "source_type": {
+      "bill_review": 19,
+      "assembly_qa": 20,
+      "general_korean_web": 20
+    },
+    "tokenizer_source_dataset_chars": {
+      "022": 43333,
+      "023": 78817,
+      "030": 19264
+    },
+    "tokenizer_source_type_chars": {
+      "bill_review": 43333,
+      "assembly_qa": 78817,
+      "general_korean_web": 19264
+    },
+    "tokenizer_leakage_violations": 0
+  }
+}

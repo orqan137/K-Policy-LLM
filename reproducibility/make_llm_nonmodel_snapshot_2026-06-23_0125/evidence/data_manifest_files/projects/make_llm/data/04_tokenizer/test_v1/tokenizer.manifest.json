@@ -1,0 +1,31 @@
+{
+  "input": "data/02_clean/tokenizer/test_v1/train.txt",
+  "model": "data/04_tokenizer/test_v1/tokenizer.model",
+  "vocab": "data/04_tokenizer/test_v1/tokenizer.vocab",
+  "model_type": "bpe",
+  "vocab_size": 8192,
+  "character_coverage": 0.9995,
+  "byte_fallback": true,
+  "normalization_rule_name": "identity",
+  "add_dummy_prefix": false,
+  "hard_vocab_limit": false,
+  "user_defined_symbols": [
+    "<|system|>",
+    "<|user|>",
+    "<|assistant|>",
+    "<|end|>",
+    "<|context|>",
+    "<|question|>",
+    "<|answer|>",
+    "<|evidence|>",
+    "<|url|>",
+    "<|email|>",
+    "<|phone|>",
+    "<|rrn|>",
+    "<|address|>",
+    "<|person|>",
+    "<|org|>"
+  ],
+  "input_sentence_size": 200000,
+  "max_sentence_length": 131072
+}

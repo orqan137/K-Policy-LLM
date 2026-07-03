@@ -1,0 +1,29 @@
+run_type: pretrain_1p2b_v0_0_3_dapt_full_election_earlystop
+run_id_prefix: pretrain_1p2b_v0_0_3_dapt_full_election_earlystop
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_361m_election_full_v0_0_3_2026-05-27_103921
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 20000
+learning_rate: 3.0e-5
+weight_decay: 0.1
+warmup_steps: 100
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 2400
+eval_every_steps: 2400
+seed: 42
+notes:
+  - v0.0.3 domain-adaptive continued pretraining run from the phase1 1.2B checkpoint.
+  - The optimizer and scheduler are restarted; only model weights are initialized from phase1.
+  - Training data appends the full cleaned election packed corpus once to the phase1 350M-token base corpus.
+  - This avoids repeatedly oversampling the small policy-only set used in v0.0.2 while exposing turnout/table-derived election material at low total ratio.
+  - Save/eval interval is aligned to gradient_accumulation_steps=8 so checkpoints are written only after optimizer updates.
+  - Public benchmark light eval runs at each checkpoint; checkpoint_best_public is preserved separately.
+  - Monitor metric is supplied by runner as kr_avg = mean(kmmlu_pro, kobalt_700, click).

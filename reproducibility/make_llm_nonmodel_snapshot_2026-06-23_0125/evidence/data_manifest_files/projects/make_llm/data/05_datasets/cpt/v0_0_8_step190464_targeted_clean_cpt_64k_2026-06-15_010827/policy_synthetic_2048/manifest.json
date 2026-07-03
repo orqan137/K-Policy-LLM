@@ -1,0 +1,43 @@
+{
+  "created_at_utc": "2026-06-15T01:08:39Z",
+  "command": "scripts/pack_pretrain_dataset.py --input-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_8_adapted_targeted_posttrain_64k_2026-06-15_010611/cpt_policy_synthetic/train.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --output-dir /DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_8_step190464_targeted_clean_cpt_64k_2026-06-15_010827/policy_synthetic_2048 --seq-len 2048",
+  "input_jsonl": "data/05_datasets/posttrain/v0_0_8_adapted_targeted_posttrain_64k_2026-06-15_010611/cpt_policy_synthetic/train.jsonl",
+  "input_jsonl_sha256": "59f585f5cd42decdf233597cc744b7ee7a918b171497b0b40437d7042a023a83",
+  "tokenizer": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+  "tokenizer_vocab_size": 64000,
+  "special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3
+  },
+  "seq_len": 2048,
+  "max_docs": null,
+  "docs": 360,
+  "skipped_empty_docs": 0,
+  "tokens": 47104,
+  "raw_tokens_before_drop": 48687,
+  "dropped_tail_tokens": 1583,
+  "dropped_tail_ratio": 0.03251381272208187,
+  "blocks": 23,
+  "tensor_shape": [
+    23,
+    2048
+  ],
+  "tensor_dtype": "torch.int64",
+  "source_dataset_docs": {
+    "synthetic_policy_cpt_im_not_ai_style_2026-06-13": 360
+  },
+  "source_dataset_tokens": {
+    "synthetic_policy_cpt_im_not_ai_style_2026-06-13": 48687
+  },
+  "source_type_docs": {
+    "unknown": 360
+  },
+  "source_type_tokens": {
+    "unknown": 48687
+  },
+  "output": "data/05_datasets/cpt/v0_0_8_step190464_targeted_clean_cpt_64k_2026-06-15_010827/policy_synthetic_2048",
+  "input_ids_pt": "data/05_datasets/cpt/v0_0_8_step190464_targeted_clean_cpt_64k_2026-06-15_010827/policy_synthetic_2048/input_ids.pt"
+}

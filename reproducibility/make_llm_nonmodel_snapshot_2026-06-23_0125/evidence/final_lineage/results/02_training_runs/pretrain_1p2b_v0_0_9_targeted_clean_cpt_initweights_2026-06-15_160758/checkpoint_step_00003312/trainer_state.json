@@ -1,0 +1,13 @@
+{
+  "run_id": "pretrain_1p2b_v0_0_9_targeted_clean_cpt_initweights_2026-06-15_160758",
+  "checkpoint_name": "checkpoint_step_00003312",
+  "step": 3312,
+  "optimizer_steps": 414,
+  "tokens_seen": 6782976,
+  "resumed_tokens_seen": 0,
+  "final": false,
+  "data_iterator_state_saved": true,
+  "token_milestones": [],
+  "saved_token_milestones": [],
+  "created_at_utc": "2026-06-15T16:29:54Z"
+}

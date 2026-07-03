@@ -1,0 +1,245 @@
+{
+  "created_at_utc": "2026-06-06T14:21:58Z",
+  "purpose": "Estimate usable FineWeb2 Korean Hangul tokens for v0.0.8 pretraining ratio selection.",
+  "input_dir": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train",
+  "tokenizer": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "filters": {
+    "min_language_score": 0.9,
+    "min_hangul_ratio": 0.3,
+    "max_minhash_cluster_size": 200,
+    "min_chars": 200,
+    "max_chars": 100000,
+    "drop_patterns": [
+      "replacement_char",
+      "control_char",
+      "email_pattern",
+      "rrn_pattern",
+      "mojibake_suspect",
+      "boilerplate"
+    ]
+  },
+  "sampling": {
+    "row_group_stride": 300,
+    "max_row_groups_per_file": 10
+  },
+  "desired_fineweb2_tokens": 7500000000,
+  "files": [
+    {
+      "path": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "bytes": 4844133014,
+      "metadata_rows": 2783000,
+      "num_row_groups": 2783,
+      "sampled_row_groups": [
+        0,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800,
+        2100,
+        2400,
+        2700
+      ],
+      "sample_counts": {
+        "rows_seen": 10000,
+        "records_kept": 7869,
+        "drop:too_short": 290,
+        "drop:email_pattern": 1335,
+        "drop:large_minhash_cluster": 79,
+        "drop:mojibake_suspect": 105,
+        "drop:boilerplate": 276,
+        "drop:rrn_pattern": 14,
+        "drop:replacement_char": 3,
+        "drop:low_hangul_ratio": 20,
+        "drop:low_language_score": 9
+      },
+      "sample_tokens": 5739584,
+      "sample_chars": 13008484,
+      "estimated_tokens": 1597326227,
+      "estimated_records": 2189942,
+      "estimated_keep_rate": 0.7869
+    },
+    {
+      "path": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00001.parquet",
+      "bytes": 4844302261,
+      "metadata_rows": 2783000,
+      "num_row_groups": 2783,
+      "sampled_row_groups": [
+        0,
+        300,
+        600,
+        900,
+        1200,
+        1500,
+        1800,
+        2100,
+        2400,
+        2700
+      ],
+      "sample_counts": {
+        "rows_seen": 10000,
+        "drop:too_short": 274,
+        "records_kept": 7910,
+        "drop:boilerplate": 269,
+        "drop:large_minhash_cluster": 36,
+        "drop:mojibake_suspect": 96,
+        "drop:email_pattern": 1363,
+        "drop:low_hangul_ratio": 26,
+        "drop:low_language_score": 14,
+        "drop:rrn_pattern": 8,
+        "drop:too_long": 1,
+        "drop:replacement_char": 3
+      },
+      "sample_tokens": 5679490,
+      "sample_chars": 13009506,
+      "estimated_tokens": 1580602067,
+      "estimated_records": 2201353,
+      "estimated_keep_rate": 0.791
+    }
+  ],
+  "totals": {
+    "rows_seen": 20000,
+    "records_kept": 15779,
+    "drop:too_short": 564,
+    "drop:email_pattern": 2698,
+    "drop:large_minhash_cluster": 115,
+    "drop:mojibake_suspect": 201,
+    "drop:boilerplate": 545,
+    "drop:rrn_pattern": 22,
+    "drop:replacement_char": 6,
+    "drop:low_hangul_ratio": 46,
+    "drop:low_language_score": 23,
+    "sample_tokens": 11419074,
+    "sample_chars": 26017990,
+    "estimated_tokens": 3177928294,
+    "estimated_records": 4391295,
+    "bytes": 9688435275,
+    "metadata_rows": 5566000,
+    "drop:too_long": 1
+  },
+  "estimated_avg_tokens_per_file": 1588964147.0,
+  "estimated_files_for_goal": 4.720056153664744,
+  "previews": [
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:ad224e20-74af-4f43-8e94-81f2c15355dc>",
+      "url": "http://animal.memozee.com/view.php?tid=1&did=11586",
+      "tokens": 314,
+      "chars": 546,
+      "hangul_ratio": 0.3596,
+      "minhash_cluster_size": 3,
+      "preview": "White Fantail Pigeons 3 Fantail Pigeon Taken with Sony MVC-CD1000 at Kamsung Primary School, Korea. (Dec. 8, 2000) This image is released to the public domain. Feel free to distribute it. My photograph page at http://www.jinsuk.pe.kr filename=\"White_Fantail_Pigeon_JS003-by_Jinsuk_Kim.jpg\" 공작비둘기 Columba livia 비둘기과 집에서 기르는 비둘기 종류의 가금으로 오래 전부터 개량되어 왔으며 인도가 원산이다"
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:3e3acdeb-c5d4-4905-9cd0-4f384bd4575e>",
+      "url": "http://ko.wikipedia.org/wiki/%EA%B2%8C%EC%9E%84_%EC%98%A4%EB%B2%84",
+      "tokens": 127,
+      "chars": 300,
+      "hangul_ratio": 0.8428,
+      "minhash_cluster_size": 59,
+      "preview": "게임 오버 위키백과, 우리 모두의 백과사전. 게임 오버(Game Over, 게임 끝)는 비디오 게임을 진행하다가 스테이지를 모두 클리어 후 엔딩이 끝나거나 진행 도중 플레이어의 패배로 게임이 더 이상 진행되지 않는 경우에 쓰는 말이다. 이러한 것은 거의 모든 아케이드 게임에서 적용되어 왔다. 그리고 호러 게임같은 경우는 공포 분위기를 내기 위해서 '너는 죽었다(You Are Dead)'로 표현하는 경우도 있다. 게임 오버와 관련된 노래 [편집] |이 글은 게임에 관한 토막글입니다. 서로의 지식을 모아 알차게 문서를 완성해 갑시다.|"
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:a89caa33-f085-4804-b822-478a54d55001>",
+      "url": "http://star.fnnews.com/news/index.html?no=73434",
+      "tokens": 305,
+      "chars": 682,
+      "hangul_ratio": 0.9044,
+      "minhash_cluster_size": 19,
+      "preview": "영화 ‘가비’가 이번 주 개봉작 중 예매율 1위를 기록하며 단연 화제작다운 면모를 과시하고 있다. 15일 개봉한 영화 ‘가비’는 커피와 고종이라는 색다른 소재로 조선 최초의 바리스타와 그녀를 위해 이중스파이가 된 남자의 멜로, 액션, 미스터리 첩보를 그려년 작품으로 개봉 당일부터 심상치 않은 흥행 돌풍을 예고하고 있다. 개봉 당일인 15일 ‘가비’는 맥스무비에서 전체 영화 예매율 2위, 티켓링크 예매율 2위, 네이트 영화 예매율 2위를 차지하며 3월 둘째주 개봉영화 중 예매율 1위에 등극했다. 뿐만 아니라 영화진흥위원회 영화관입장권 통합전산망(이하 ‘영진위 통합전산망’)에서 집계하는 실시간 예매율에서도 2위에 이름을 올리며 이주 개봉작 "
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:06d063ab-0045-4abe-b907-46a9767e7e06>",
+      "url": "http://www.appleforum.com/283197-post15.html",
+      "tokens": 146,
+      "chars": 310,
+      "hangul_ratio": 0.7875,
+      "minhash_cluster_size": 11,
+      "preview": "썬이 주장하는 것은 조금 내용이 다릅니다. 지난 90년말경 썬에서 iPortal 을 런칭할 때 초대되어 간 적이 있었는데, 당시에 썬이 주장하는 것은 \"OS는 무료여야 한다\" 는 것입니다. 그 예로 전자시계, 혹은 다른 전자제품 사면서 그 안에 OS 가 무엇이 들었고, OS 업그레이드 비용을 계산하며 제품을 구입하는 사람은 없다는 주장을 했었습니다. 암튼 약간 삼천포로 빠졌지만... 요즘 애플사에서 출시되는 제품들을 보면, 컴퓨터 회사라고 부르기에는 아주 많이~ 부족해 보입니다. __________________ .Mac 의 유료화는 소비자 기만행위"
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:3d91c4a5-4ef0-4a99-96a5-1eb91593cfdf>",
+      "url": "http://www.cgsh.com/ko/about/alumni/",
+      "tokens": 376,
+      "chars": 938,
+      "hangul_ratio": 0.7779,
+      "minhash_cluster_size": 2,
+      "preview": "저희는 소속 변호사들 모두가 계속 저희와 함께 일할 것을 기대하기는 어렵다는 점을 알고 있습니다. 과거 저희 회사에서 일했던 우수한 변호사들과의 네트워크는 저희가 이룩한 가장 자랑스러운 것들 중 하나입니다. 이들은 다양한 영역에서 주요한 업무를 담당하고 있으며 이는 저희 회사가 제공하는 양질의 훈련과 저희의 세계적인 업무범위를 입증하고 있습니다. 저희는 이직을 결심한 변호사들이 새로운 일자리를 찾을 수 있도록 적극적으로 돕고 있습니다. 저희는 많은 변호사들이 이직한 이후에도 저희와 밀접한 관계를 유지하고 있다는 점에 대해 감사하게 생각하고 있으며, 이들 중 다수는 저희의 최고의 고객이기도 합니다. 저희 회사 출신 변호사들은 각 기업, 금"
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:31ca811f-3908-40f4-b91b-43e934f8b155>",
+      "url": "http://www.korean.hostelworld.com/hoseuterdeur/Savannah/migug",
+      "tokens": 178,
+      "chars": 351,
+      "hangul_ratio": 0.6466,
+      "minhash_cluster_size": 4,
+      "preview": "Georgia에서 저희가 선택한 을 확인해보세요. Georgia의 에 대한 고객 리뷰를 확인하고, Georgia지도에서 의 위치를 체크한 다음 무료 문자 확인 서비스를 즐겨보세요. - 분류 기준: - 호스텔 - 304 East Hall Street, Savannah - 번역 과거이 살아 있습니다 사바나에 오신 것을 환영합니다. 지금 북미에서 가장 큰 역사 지구입니다 남북 전쟁에서 겪었던 된 도시입니다. Pensione은 모두 사각형, 도시... 추가 정보 1 Result: 월요일 20 5월 2013 - 목요일 23 5월 2013 » 검색 변경 필터 결과: 통화 가격 범위 이용후기 등급 숙소 종류 객실 종류 시설 결제 방법"
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:deb163c4-2b10-4bf6-b294-4474a3523b05>",
+      "url": "http://www.sangumburi.net/bbs/bbs.php?table=freeboard&query=view&l=2563&p=1",
+      "tokens": 107,
+      "chars": 284,
+      "hangul_ratio": 0.6,
+      "minhash_cluster_size": 1,
+      "preview": "안녕하세요. 09:00 - 18:00 까지 입장하시면 관람가능합니다. 제주도는 날씨의 영향을 많이 받습니다. 산굼부리는 중산간에 위치에 있기때문에 비날씨와 안개가 간혹 나타나기 때문에 18:00까지이지만 조금 일찍 관람하시면 좋으실듯 합니다. 감사합니다. ------------------------------[원본 메세지]------------------------------------ >4월 중에 방문예정입니다. 관람시간이 9시부터 저녁 6시로 알고 있는데 몇시까지는 입장을 해야 들어갈 수 있는지요??"
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:1404c921-a7b6-4cdc-ae12-a4aafb28054a>",
+      "url": "http://www.tripadvisor.co.kr/Hotel_Review-g255340-d255809-Reviews-BEST_WESTERN_Applegum_Inn-Toowoomba_Queensland.html",
+      "tokens": 149,
+      "chars": 310,
+      "hangul_ratio": 0.7333,
+      "minhash_cluster_size": 1,
+      "preview": "지역: 오스트레일리아 > 퀸즐랜드 > 투움바 편의 시설: 바/라운지 간이 키친 음식점 룸서비스 수영장 13위 (43건의 투움바 소재 호텔 중에서) 가격대 (1박): 128,492 원 - 187,709 원 - 예약 옵션: - 트립어드바이저는 Hotel Club, Expedia 및 HotelsClick사와 제휴 관계를 맺고 있으므로, 회원님께서는 안심하고 베스트 웨스턴 애플검 인의 예약을 하실 수 있습니다. 트립어드바이저는 매월 수백만 명의 여행자들이 휴가 및 출장시에 이용할 완벽한 호텔을 찾을 수 있도록 최저가와 스페셜 오퍼 정보를 제공하고 있습니다."
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:2957d601-c41d-4eb6-bdcf-9286446eaba0>",
+      "url": "http://ko.wikipedia.org/wiki/%EB%A7%8C%EC%88%98%EB%A5%B4_%EB%B9%88_%EC%9E%90%EC%9D%B4%EB%93%9C_%EC%95%8C%EB%82%98%ED%95%98%EC%96%80",
+      "tokens": 435,
+      "chars": 993,
+      "hangul_ratio": 0.737,
+      "minhash_cluster_size": 5,
+      "preview": "위키백과, 우리 모두의 백과사전. 셰히크 만수르 빈 자이드 빈 술탄 알나하얀(Sheikh Mansour bin Zayed bin Sultan Al Nahyan, 1970년 ~ )은 아랍에미리트의 정치인이자 대통령인 할리파 빈 자이드 알나하얀의 동생으로, 프리미어리그의 맨체스터 시티 FC의 구단주이기도 하며 재산은 가족 재산들까지 포함해 약 150억 파운드로 추정된다. 일생과 경력 [편집] 아랍에미리트 (독립 이전에는 톨샤르 오만) 아부다비 출생으로 아부다비 대학 졸업 후 미국으로 떠나 1993년 국제 관계 외교에 관련한 학사 학위를 취득하였다. 1997년 아랍에미리트의 초대 대통령이던 아버지 자이드 빈 술탄 알나하얀에 의해 사무실의 회장"
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:6cd274f3-368c-4bba-8ee1-bc1b4c030377>",
+      "url": "http://ko.wikipedia.org/wiki/%EB%B0%94%ED%8B%B0%EC%B9%B8_%EB%9D%BC%EB%94%94%EC%98%A4",
+      "tokens": 167,
+      "chars": 341,
+      "hangul_ratio": 0.738,
+      "minhash_cluster_size": 31,
+      "preview": "바티칸 라디오 위키백과, 우리 모두의 백과사전. 바티칸 라디오(Statio Radiophonica Vaticana, Vatican Radio)는 바티칸 시국의 국제방송국이다. 주로 천주교 복음방송을 하고 있다. 중국어, 일본어, 이탈리아어, 베트남어, 에스페란토 등 47개 외국어로 방송하고 있다. 방송국 건물은 바티칸 시국 내에 있지만, 송신소는 바티칸 시국의 영토가 좁아 이탈리아에 위치해 있다. 1931년에 개국하였다. 연결 고리 [편집] 바깥 고리 [편집] - (이탈리아어/언어 오류) 바티칸 라디오 공식 홈페이지 |이 글은 방송에 관한 토막글입니다. 서로의 지식을 모아 알차게 문서를 완성해 갑시다.|"
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:f94b6970-9acb-4ff9-bb75-54ce0761e1cf>",
+      "url": "http://ko.wikipedia.org/wiki/%EC%95%84%EA%B6%81_%EC%82%B0",
+      "tokens": 101,
+      "chars": 222,
+      "hangul_ratio": 0.7557,
+      "minhash_cluster_size": 37,
+      "preview": "아궁 산(인도네시아어: Gunung Agung)은 인도네시아의 발리 섬에 있는 활화산으로, 성층 화산이다. 아피라고도 하며, 높이는 3,142m이다. 1808년 이후에 수차례에 걸쳐 분화를 했으며, 특히 1963년의 대분화는 2,000명의 사망자를 내었다. 그래서 지금도 아주 위험한 화산이다. 사람들에게 신성시 여겨지며, 집을 통해서도 이 화산을 볼 수 있게 된다. 정상에는 작은 분화구가 있다."
+    },
+    {
+      "file": "data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "id": "<urn:uuid:98e142a9-96ba-467e-9451-180424996336>",
+      "url": "http://ko.wikipedia.org/wiki/%EC%9A%B0_(%ED%95%98%EB%82%98%EB%9D%BC)",
+      "tokens": 549,
+      "chars": 1072,
+      "hangul_ratio": 0.8859,
+      "minhash_cluster_size": 2,
+      "preview": "우 (하나라) 우(禹, 기원전 2070년경)는 중국 고대의 전설적인 군주로 하나라의 창시자이다. 아버지는 곤이며 곤의 아버지는 오제의 하나인 전욱이다. 따라서 우는 전욱의 손자이다. 또 전욱은 황제의 손자이므로 우는 황제의 고손자가 된다. 도산씨의 딸에게 장가가 계라는 아들을 두었다. 우는 인덕을 가져 사람들에게 존경받는 인물이었다. 또 탁월한 정치 능력을 가지고 있었다. 그러나 그럼에도 불구하고 스스로를 자랑하지 않았다. 아마도 전설적인 인물이기 때문에 이러한 성인으로서 그려지는 것으로 보인다. 참고로 국내 이와 관련된 서적으로는 《中國 夏王朝에 대한 簡略한 理解》[1]등이 있다.   목차 우의 치수사업 [편집] 하 왕조 창시 [편집]"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "base_pack": "data/05_datasets/posttrain/v0_0_9_posttrain_clean_cpt_policy_raw_rescue_2026-06-13_132117",
+  "copied_files": [
+    "cpt_lawbook/train.jsonl",
+    "cpt_lawbook/val.jsonl",
+    "sft/train.jsonl",
+    "sft/val.jsonl",
+    "sft/eval.jsonl",
+    "dpo/train.jsonl",
+    "dpo/val.jsonl",
+    "grpo_numeric/train.jsonl",
+    "grpo_numeric/val.jsonl",
+    "grpo_numeric/eval.jsonl",
+    "ppo_grounded/train.jsonl",
+    "ppo_grounded/val.jsonl",
+    "ppo_grounded/eval.jsonl"
+  ],
+  "created_at": "2026-06-15T01:03:09Z",
+  "dataset_id": "v0_0_9_posttrain_targeted_improvement_2026-06-15_010034",
+  "final_counts": {
+    "cpt_lawbook": {
+      "train": 2550,
+      "val": 141
+    },
+    "cpt_policy_raw_clean": {
+      "train": 46,
+      "val": 5
+    },
+    "cpt_policy_synthetic": {
+      "train": 360,
+      "val": 40
+    },
+    "dpo": {
+      "train": 16602,
+      "val": 1477
+    },
+    "grpo_numeric": {
+      "eval": 870,
+      "train": 5563,
+      "val": 898
+    },
+    "ppo_grounded": {
+      "eval": 139,
+      "train": 2549,
+      "val": 141
+    },
+    "sft": {
+      "eval": 4279,
+      "train": 49834,
+      "val": 5418
+    },
+    "target_eval": {
+      "bill_review_explanation": 120,
+      "grounded_refusal": 120,
+      "meeting_minutes_structure": 160,
+      "numeric_table_interpretation": 120,
+      "policy_comparison": 80
+    }
+  },
+  "input_counts": {
+    "assembly_records_loaded": 18222,
+    "assembly_val_records_loaded": 4222,
+    "bill_records_loaded": 14000,
+    "election_eval_rows_loaded": 146,
+    "election_train_rows_loaded": 1052
+  },
+  "method_judgment": {
+    "core_training_order": "clean CPT -> targeted SFT -> targeted DPO",
+    "grpo_status": "numeric/table probe only; not a broad political/legal understanding claim",
+    "target_eval_required_before_claim": true
+  },
+  "output_dir": "data/05_datasets/posttrain/v0_0_9_posttrain_targeted_improvement_2026-06-15_010034",
+  "policy": {
+    "dapt_replacement": "cpt_policy_synthetic",
+    "dropped_noisy_dapt_bucket": true,
+    "grpo_ppo_status": "probe_candidates",
+    "official_core_posttrain": "CPT(lawbook + policy synthetic + policy raw clean) -> SFT -> DPO",
+    "old_dapt_recovered_bucket": "cpt_policy_raw_clean",
+    "old_dapt_restored_as_is": false,
+    "rescued_policy_raw_clean": true,
+    "synthetic_rows_are_not_factual_sources": true
+  },
+  "rescue_report": "policy_raw_rescue_report.json",
+  "source_inputs": {
+    "assembly_023_train_label": "data/01_extracted/023/train/label",
+    "assembly_023_val_label": "data/01_extracted/023/val/label",
+    "bill_sublabel_dir": "data/01_extracted/022/sublabel/SbL",
+    "election_heldout": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/heldout_eval_source.jsonl",
+    "election_rag": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/rag_chunks.jsonl"
+  },
+  "stage": "posttrain_targeted_improvement",
+  "synthetic_counts": {
+    "cpt_policy_synthetic/train.jsonl": 360,
+    "cpt_policy_synthetic/val.jsonl": 40
+  },
+  "targeted_added_counts": {
+    "dpo/train": 2800,
+    "dpo/val": 360,
+    "grpo_numeric/eval": 120,
+    "grpo_numeric/train": 900,
+    "grpo_numeric/val": 120,
+    "sft/eval": 517,
+    "sft/train": 4586,
+    "sft/val": 529,
+    "target_eval/bill_review_explanation": 120,
+    "target_eval/grounded_refusal": 120,
+    "target_eval/meeting_minutes_structure": 160,
+    "target_eval/numeric_table_interpretation": 120,
+    "target_eval/policy_comparison": 80
+  },
+  "targeted_generation_counts": {
+    "bill_drop_no_evidence": 78,
+    "drop_duplicate_content": 18,
+    "kept:dpo/train": 2800,
+    "kept:dpo/val": 360,
+    "kept:sft/eval": 517,
+    "kept:sft/train": 4586,
+    "kept:sft/val": 529,
+    "numeric:eval": 120,
+    "numeric:train": 900,
+    "numeric:val": 120,
+    "target_eval:bill_review_explanation": 120,
+    "target_eval:grounded_refusal": 120,
+    "target_eval:meeting_minutes_structure": 160,
+    "target_eval:numeric_table_interpretation": 120,
+    "target_eval:policy_comparison": 80
+  },
+  "targeted_validation_report": "targeted_improvement_validation_report.json",
+  "targeted_validation_status": "pass",
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+  "tokenizer_vocab_size": 80000,
+  "trainable_files": {
+    "cpt_lawbook/train.jsonl": true,
+    "cpt_lawbook/val.jsonl": false,
+    "cpt_policy_raw_clean/train.jsonl": true,
+    "cpt_policy_raw_clean/val.jsonl": false,
+    "cpt_policy_synthetic/train.jsonl": true,
+    "cpt_policy_synthetic/val.jsonl": false,
+    "dpo/train.jsonl": true,
+    "dpo/val.jsonl": false,
+    "grpo_numeric/eval.jsonl": false,
+    "grpo_numeric/train.jsonl": true,
+    "grpo_numeric/val.jsonl": false,
+    "ppo_grounded/eval.jsonl": false,
+    "ppo_grounded/train.jsonl": true,
+    "ppo_grounded/val.jsonl": false,
+    "sft/eval.jsonl": false,
+    "sft/train.jsonl": true,
+    "sft/val.jsonl": false,
+    "target_eval/bill_review_explanation.jsonl": false,
+    "target_eval/grounded_refusal.jsonl": false,
+    "target_eval/meeting_minutes_structure.jsonl": false,
+    "target_eval/numeric_table_interpretation.jsonl": false,
+    "target_eval/policy_comparison.jsonl": false
+  },
+  "validation_report": "clean_cpt_validation_report.json",
+  "validation_status": "pass"
+}

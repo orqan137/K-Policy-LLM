@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-05-14T07:21:48Z",
+  "model_config": "configs/02_model/make_llm_1.2b.yaml",
+  "params": 1188153344,
+  "params_b": 1.188153344,
+  "batch_size": 1,
+  "seq_len": 512,
+  "vocab_size": 64000,
+  "dtype": "bf16",
+  "device": "cuda:0",
+  "backward": true,
+  "optimizer": "none",
+  "gradient_checkpointing": true,
+  "loss": 11.466702461242676,
+  "init_seconds": 15.490774869918823,
+  "step_seconds": 0.5284852981567383,
+  "tokens_per_second": 968.8065151211661,
+  "memory_gib": {
+    "peak_after_init": 2.2131123542785645,
+    "peak_total": 4.991899013519287
+  }
+}

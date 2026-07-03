@@ -1,0 +1,26 @@
+{
+  "created_at_utc": "2026-05-14T08:15:27Z",
+  "model_config": "configs/02_model/make_llm_3.59b_3072h_40l_probe.yaml",
+  "params": 3594243072,
+  "params_b": 3.594243072,
+  "batch_size": 1,
+  "seq_len": 4096,
+  "vocab_size": 64000,
+  "dtype": "bf16",
+  "device": "cuda:0",
+  "device_name": "NVIDIA RTX A6000",
+  "device_total_gib": 47.41253662109375,
+  "cuda_visible_devices": "0",
+  "cuda_device_order": "PCI_BUS_ID",
+  "backward": true,
+  "optimizer": "adamw",
+  "gradient_checkpointing": true,
+  "loss": 11.664677619934082,
+  "init_seconds": 38.231645584106445,
+  "step_seconds": 4.1361470222473145,
+  "tokens_per_second": 990.293618183451,
+  "memory_gib": {
+    "peak_after_init": 6.694830417633057,
+    "peak_total": 33.995787620544434
+  }
+}

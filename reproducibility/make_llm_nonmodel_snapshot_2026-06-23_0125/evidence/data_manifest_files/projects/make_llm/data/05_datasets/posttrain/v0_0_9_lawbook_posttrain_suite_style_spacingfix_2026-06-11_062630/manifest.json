@@ -1,0 +1,431 @@
+{
+  "base_posttrain_pack": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134",
+  "base_sanitize_audit": {
+    "dapt/train.jsonl": {
+      "counts": {
+        "drop_safety_issue": 2,
+        "rows_in": 313,
+        "rows_out": 311
+      },
+      "dropped_samples": [
+        {
+          "example_id": "dapt:election_policy_holdin:election_pdf_8442b587973f:c00030",
+          "reason": "safety_issue",
+          "source_group": "dapt_election_policy_holdin"
+        },
+        {
+          "example_id": "dapt:election_policy_holdin:election_pdf_832a71e904f5:c00199",
+          "reason": "safety_issue",
+          "source_group": "dapt_election_policy_holdin"
+        }
+      ]
+    },
+    "dapt/val.jsonl": {
+      "counts": {
+        "rows_in": 34,
+        "rows_out": 34
+      },
+      "dropped_samples": []
+    },
+    "dpo/train.jsonl": {
+      "counts": {
+        "rows_in": 5122,
+        "rows_out": 5122
+      },
+      "dropped_samples": []
+    },
+    "dpo/val.jsonl": {
+      "counts": {
+        "rows_in": 278,
+        "rows_out": 278
+      },
+      "dropped_samples": []
+    },
+    "grpo_numeric/eval.jsonl": {
+      "counts": {
+        "rows_in": 750,
+        "rows_out": 750
+      },
+      "dropped_samples": []
+    },
+    "grpo_numeric/train.jsonl": {
+      "counts": {
+        "rows_in": 4665,
+        "rows_out": 4665
+      },
+      "dropped_samples": []
+    },
+    "grpo_numeric/val.jsonl": {
+      "counts": {
+        "rows_in": 778,
+        "rows_out": 778
+      },
+      "dropped_samples": []
+    },
+    "sft/eval.jsonl": {
+      "counts": {
+        "rows_in": 1784,
+        "rows_out": 1784
+      },
+      "dropped_samples": []
+    },
+    "sft/train.jsonl": {
+      "counts": {
+        "rows_in": 20436,
+        "rows_out": 20436
+      },
+      "dropped_samples": []
+    },
+    "sft/val.jsonl": {
+      "counts": {
+        "rows_in": 2781,
+        "rows_out": 2781
+      },
+      "dropped_samples": []
+    }
+  },
+  "counts": {
+    "cpt_lawbook": {
+      "train": 2544,
+      "val": 159
+    },
+    "dapt": {
+      "train": 311,
+      "val": 34
+    },
+    "dpo": {
+      "train": 7665,
+      "val": 437
+    },
+    "grpo_numeric": {
+      "eval": 750,
+      "train": 4665,
+      "val": 778
+    },
+    "ppo_grounded": {
+      "eval": 132,
+      "train": 2543,
+      "val": 159
+    },
+    "sft": {
+      "eval": 2180,
+      "train": 28063,
+      "val": 3258
+    }
+  },
+  "created_at": "2026-06-11T06:29:12Z",
+  "dataset_id": "v0_0_9_lawbook_posttrain_suite_style_spacingfix_2026-06-11_062630",
+  "known_risks": [
+    "PDF extraction preserves lawbook text but does not guarantee perfect article-level structure recovery.",
+    "Synthetic SFT/DPO/PPO rows are grounded in excerpts; they should improve answer control and grounding, not replace base knowledge.",
+    "Lawbooks can be duplicated across PDFs; exact chunk duplicates are removed, but paraphrase-level duplicates are not fully removed.",
+    "PPO/GRPO execution still requires trainer and reward smoke before official training."
+  ],
+  "lawbook_dir": "data/법전",
+  "new_generation_audit": {
+    "counts": {
+      "drop_synthetic_insufficient_snippets": 1,
+      "new_dpo_train": 2543,
+      "new_dpo_val": 159,
+      "new_ppo_grounded_eval": 132,
+      "new_ppo_grounded_train": 2543,
+      "new_ppo_grounded_val": 159,
+      "new_sft_article_eval": 132,
+      "new_sft_article_train": 2541,
+      "new_sft_article_val": 159,
+      "new_sft_eval": 132,
+      "new_sft_refusal_eval": 132,
+      "new_sft_refusal_train": 2543,
+      "new_sft_refusal_val": 159,
+      "new_sft_train": 2543,
+      "new_sft_val": 159
+    },
+    "unique_chunks_seen": 2835
+  },
+  "output_dir": "data/05_datasets/posttrain/v0_0_9_lawbook_posttrain_suite_style_spacingfix_2026-06-11_062630",
+  "pdf_audit": {
+    "data/법전/경기 광주시의회 의사운영_정책지원 등 법령집.pdf": {
+      "counts": {
+        "chunks_out": 162,
+        "drop_safety_page": 23,
+        "drop_short_page": 44,
+        "pages_considered": 890,
+        "pages_total": 890
+      },
+      "file_name": "경기 광주시의회 의사운영_정책지원 등 법령집.pdf",
+      "kept_unique_chunks": 162,
+      "path": "data/법전/경기 광주시의회 의사운영_정책지원 등 법령집.pdf",
+      "sha256": "a9676914a20aacd649df935a4ddef140be4b9908d8d19a916c09d729b9da0915",
+      "size_bytes": 4265104,
+      "source_group": "lawbook_local_council"
+    },
+    "data/법전/대한민국 헌법전.pdf": {
+      "counts": {
+        "chunks_out": 28,
+        "drop_short_page": 10,
+        "pages_considered": 192,
+        "pages_total": 192
+      },
+      "file_name": "대한민국 헌법전.pdf",
+      "kept_unique_chunks": 28,
+      "path": "data/법전/대한민국 헌법전.pdf",
+      "sha256": "662729a4f987ce06d3d6c46e00013351705320ba88d858b6cc382c6718a42e17",
+      "size_bytes": 570602,
+      "source_group": "lawbook_constitution"
+    },
+    "data/법전/변호사시험_법전 (1).pdf": {
+      "counts": {
+        "chunks_out": 145,
+        "drop_safety_page": 22,
+        "drop_short_page": 46,
+        "pages_considered": 781,
+        "pages_total": 781
+      },
+      "file_name": "변호사시험_법전 (1).pdf",
+      "kept_unique_chunks": 145,
+      "path": "data/법전/변호사시험_법전 (1).pdf",
+      "sha256": "5fe4837ab5da777851fbd3f17efedff4fb5fa713cad41ddee61cacbc24ef9b16",
+      "size_bytes": 4517875,
+      "source_group": "lawbook_general_law_code"
+    },
+    "data/법전/변호사시험_법전 (2).pdf": {
+      "counts": {
+        "chunks_out": 549,
+        "drop_exact_duplicate_chunk_across_pdfs": 7,
+        "drop_safety_page": 48,
+        "drop_short_page": 82,
+        "pages_considered": 2407,
+        "pages_total": 2407
+      },
+      "file_name": "변호사시험_법전 (2).pdf",
+      "kept_unique_chunks": 542,
+      "path": "data/법전/변호사시험_법전 (2).pdf",
+      "sha256": "f63c72f3a294dbde4ec304674bc6118bf30c0117ee47dbec640abba7194b3d66",
+      "size_bytes": 10196043,
+      "source_group": "lawbook_general_law_code"
+    },
+    "data/법전/변호사시험_법전 (3).pdf": {
+      "counts": {
+        "chunks_out": 7,
+        "drop_safety_page": 1,
+        "drop_short_page": 3,
+        "pages_considered": 55,
+        "pages_total": 55
+      },
+      "file_name": "변호사시험_법전 (3).pdf",
+      "kept_unique_chunks": 7,
+      "path": "data/법전/변호사시험_법전 (3).pdf",
+      "sha256": "bd37a67cca09538f1ab11c3db4892cefa9a9619fdef82a121740127c69155864",
+      "size_bytes": 116142,
+      "source_group": "lawbook_general_law_code"
+    },
+    "data/법전/변호사시험_법전 (4).pdf": {
+      "counts": {
+        "chunks_out": 98,
+        "drop_safety_page": 10,
+        "drop_short_page": 18,
+        "pages_considered": 491,
+        "pages_total": 491
+      },
+      "file_name": "변호사시험_법전 (4).pdf",
+      "kept_unique_chunks": 98,
+      "path": "data/법전/변호사시험_법전 (4).pdf",
+      "sha256": "85e4d1e4fc3b19dc8ba3ece7e28b62ecf48a3ce1359e543e7ddaa68970b368da",
+      "size_bytes": 1957433,
+      "source_group": "lawbook_general_law_code"
+    },
+    "data/법전/변호사시험_법전 (5).pdf": {
+      "counts": {
+        "chunks_out": 167,
+        "drop_safety_page": 16,
+        "drop_short_page": 235,
+        "pages_considered": 1023,
+        "pages_total": 1023
+      },
+      "file_name": "변호사시험_법전 (5).pdf",
+      "kept_unique_chunks": 167,
+      "path": "data/법전/변호사시험_법전 (5).pdf",
+      "sha256": "aba950aa3cc281bba28f9d155487513ff75fc61a4d553a54477adeaf22cccf60",
+      "size_bytes": 17230408,
+      "source_group": "lawbook_general_law_code"
+    },
+    "data/법전/변호사시험_법전 (6).pdf": {
+      "counts": {
+        "chunks_out": 343,
+        "drop_safety_page": 8,
+        "drop_short_page": 105,
+        "pages_considered": 1632,
+        "pages_total": 1632
+      },
+      "file_name": "변호사시험_법전 (6).pdf",
+      "kept_unique_chunks": 343,
+      "path": "data/법전/변호사시험_법전 (6).pdf",
+      "sha256": "50e67c0d5f0f1a564f47025bc4ced1a9911d8dbb8f56c61c605a383353aed020",
+      "size_bytes": 12024072,
+      "source_group": "lawbook_general_law_code"
+    },
+    "data/법전/변호사시험_법전 (7).pdf": {
+      "counts": {
+        "chunks_out": 343,
+        "drop_exact_duplicate_chunk_across_pdfs": 343,
+        "drop_safety_page": 8,
+        "drop_short_page": 105,
+        "pages_considered": 1632,
+        "pages_total": 1632
+      },
+      "file_name": "변호사시험_법전 (7).pdf",
+      "kept_unique_chunks": 0,
+      "path": "data/법전/변호사시험_법전 (7).pdf",
+      "sha256": "50e67c0d5f0f1a564f47025bc4ced1a9911d8dbb8f56c61c605a383353aed020",
+      "size_bytes": 12024072,
+      "source_group": "lawbook_general_law_code"
+    },
+    "data/법전/변호사시험_법전 (8).pdf": {
+      "counts": {
+        "chunks_out": 80,
+        "drop_safety_page": 12,
+        "drop_short_page": 64,
+        "pages_considered": 470,
+        "pages_total": 470
+      },
+      "file_name": "변호사시험_법전 (8).pdf",
+      "kept_unique_chunks": 80,
+      "path": "data/법전/변호사시험_법전 (8).pdf",
+      "sha256": "daa0e27871776811dae92ab34798c54224f97f18606d99f0891aec806789a70d",
+      "size_bytes": 4904585,
+      "source_group": "lawbook_general_law_code"
+    },
+    "data/법전/변호사시험_법전 (9).pdf": {
+      "counts": {
+        "chunks_out": 85,
+        "drop_exact_duplicate_chunk_across_pdfs": 13,
+        "drop_safety_page": 18,
+        "drop_short_page": 105,
+        "pages_considered": 548,
+        "pages_total": 548
+      },
+      "file_name": "변호사시험_법전 (9).pdf",
+      "kept_unique_chunks": 72,
+      "path": "data/법전/변호사시험_법전 (9).pdf",
+      "sha256": "02b5712afe795641e9961bb1ff426f3a8f4b6881ad801948442fd03d0d1dbbce",
+      "size_bytes": 6540326,
+      "source_group": "lawbook_general_law_code"
+    },
+    "data/법전/변호사시험_법전.pdf": {
+      "counts": {
+        "chunks_out": 172,
+        "drop_safety_page": 29,
+        "drop_short_page": 5,
+        "pages_considered": 921,
+        "pages_total": 921
+      },
+      "file_name": "변호사시험_법전.pdf",
+      "kept_unique_chunks": 172,
+      "path": "data/법전/변호사시험_법전.pdf",
+      "sha256": "8ca1c714801e18722e8bc720f0b44c8197ed72e98fcb281cc7d6a9e0c1a61347",
+      "size_bytes": 2608215,
+      "source_group": "lawbook_general_law_code"
+    },
+    "data/법전/읍면동 행정복지센터 주요 업무별 관련 법령 목록.pdf": {
+      "counts": {
+        "chunks_out": 970,
+        "drop_exact_duplicate_chunk_across_pdfs": 68,
+        "drop_safety_page": 113,
+        "drop_short_page": 4384,
+        "pages_considered": 9106,
+        "pages_total": 9106
+      },
+      "file_name": "읍면동 행정복지센터 주요 업무별 관련 법령 목록.pdf",
+      "kept_unique_chunks": 902,
+      "path": "data/법전/읍면동 행정복지센터 주요 업무별 관련 법령 목록.pdf",
+      "sha256": "1bb27232cddf55ed5f4ef3906fa0e0c2d890d171cc3225a1f3ec27e3156d3027",
+      "size_bytes": 223793390,
+      "source_group": "lawbook_local_admin_welfare"
+    },
+    "data/법전/정치관계법규집(위탁선거법포함).pdf": {
+      "counts": {
+        "chunks_out": 107,
+        "drop_safety_page": 1,
+        "drop_short_page": 237,
+        "pages_considered": 721,
+        "pages_total": 721
+      },
+      "file_name": "정치관계법규집(위탁선거법포함).pdf",
+      "kept_unique_chunks": 107,
+      "path": "data/법전/정치관계법규집(위탁선거법포함).pdf",
+      "sha256": "febaef2872a73e61bc376366183b82cc9901bcb4bd425bc8d1d890bf343ea4f6",
+      "size_bytes": 4430069,
+      "source_group": "lawbook_political_law"
+    },
+    "data/법전/지방보조금 관련 법.pdf": {
+      "counts": {
+        "chunks_out": 10,
+        "drop_empty_page": 1,
+        "drop_safety_page": 4,
+        "drop_short_page": 64,
+        "pages_considered": 123,
+        "pages_total": 123
+      },
+      "file_name": "지방보조금 관련 법.pdf",
+      "kept_unique_chunks": 10,
+      "path": "data/법전/지방보조금 관련 법.pdf",
+      "sha256": "ef51df35999ebf49af1d92102b95d6790e75a89b00d97b1ca3e657edb4b47f98",
+      "size_bytes": 3682127,
+      "source_group": "lawbook_local_subsidy"
+    }
+  },
+  "sample_review": "sample_review.md",
+  "split_policy": {
+    "cpt_lawbook_eval_chunks_not_trained": true,
+    "eval_pct": 5,
+    "policy": "chunk_hash_split",
+    "train_pct": 90,
+    "val_pct": 5
+  },
+  "stage_order": [
+    "base_gate",
+    "cpt_lawbook",
+    "sft",
+    "dpo",
+    "ppo_grounded",
+    "grpo_numeric"
+  ],
+  "status": "pass",
+  "synthetic_policy": {
+    "allowed": "source-grounded synthetic only",
+    "forbidden": "unsupported legal conclusions, invented current political facts, invented party positions",
+    "summary": "SFT/DPO/PPO rows are generated from visible PDF excerpts and include evidence limits."
+  },
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+  "tokenizer_vocab_size": 80000,
+  "training_glob_policy": {
+    "cpt_lawbook": [
+      "cpt_lawbook/train.jsonl"
+    ],
+    "dpo": [
+      "dpo/train.jsonl"
+    ],
+    "grpo_numeric": [
+      "grpo_numeric/train.jsonl"
+    ],
+    "never_train": [
+      "cpt_lawbook/val.jsonl",
+      "sft/val.jsonl",
+      "sft/eval.jsonl",
+      "dpo/val.jsonl",
+      "ppo_grounded/val.jsonl",
+      "ppo_grounded/eval.jsonl",
+      "grpo_numeric/val.jsonl",
+      "grpo_numeric/eval.jsonl"
+    ],
+    "policy": "train explicit train files only; recursive train over the whole suite is forbidden",
+    "ppo_grounded": [
+      "ppo_grounded/train.jsonl"
+    ],
+    "sft": [
+      "sft/train.jsonl"
+    ]
+  },
+  "validation_report": "validation_report.json"
+}

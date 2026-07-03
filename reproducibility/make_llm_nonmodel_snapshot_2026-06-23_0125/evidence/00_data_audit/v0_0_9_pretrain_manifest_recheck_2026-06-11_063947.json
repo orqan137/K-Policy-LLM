@@ -1,0 +1,29 @@
+{
+  "created_at_utc": "2026-06-11T06:39:47Z",
+  "manifest": "data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25/manifest.json",
+  "status": "pass",
+  "tokens_field": "packed_tokens",
+  "token_value": 31209664512,
+  "min_tokens": 24000000000,
+  "tokenizer_path": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_vocab_size": 80000,
+  "expected_tokenizer_vocab_size": 80000,
+  "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+  "english_tokens": 1974387009,
+  "english_ratio": 0.06326203308179058,
+  "max_english_ratio": 0.12,
+  "korean_tokens": 29235280351,
+  "korean_ratio": 0.9367379669182094,
+  "min_korean_ratio": 0.85,
+  "domain_ratio": 0.1239699566602494,
+  "min_domain_ratio": 0.08,
+  "fineweb2_policy_core_ratio": 0.11863842655835342,
+  "official_primary_domain_ratio": 0.005861234882447014,
+  "min_official_primary_domain_ratio_warn": 0.02,
+  "synthetic_or_weakly_reviewed_ratio": 0.02843670160795972,
+  "max_synthetic_ratio": 0.05,
+  "errors": [],
+  "warnings": [
+    "official_primary_domain_ratio_low:0.005861 < 0.020000; report as source-volume limitation and rely on DAPT/post-training/eval for behavior."
+  ]
+}

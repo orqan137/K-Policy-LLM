@@ -1,0 +1,18 @@
+[2026-06-12T08:07:18Z] wrap mode start threshold_gib=64 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-12T08:07:18Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/train_tiny_reasoning_sft.py --train-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_8_adapted_sft_repair_curriculum_64k_seq2048_2026-06-12_0801/sft/train.jsonl --eval-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_8_adapted_sft_repair_curriculum_64k_seq2048_2026-06-12_0801/sft/val.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --model-config /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml --base-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/pretrain_1p2b_v0_0_8_step190464_cpt_law_policy_rtx_initweights_2026-06-12_051709/checkpoint_final --output-root /DATA/castle/projects/make_llm/results/02_training_runs --device cuda:0 --seq-len 2048 --micro-batch-size 1 --gradient-accumulation-steps 8 --learning-rate 1e-5 --weight-decay 0.01 --max-steps 6000 --max-eval-batches 64 --eval-every-steps 500 --save-every-steps 1000 --max-checkpoints-to-keep 4 --best-checkpoint-name checkpoint_best_eval --best-min-delta 0.003 --gradient-checkpointing --run-id-prefix v0_0_8_step190464_cpt_sft_repair64k_adapted --run-type v0_0_8_cpt_sft_repair64k_adapted --seed 42 
+[2026-06-12T08:07:18Z] launched child_pid=3427297 process_group=3427297
+[2026-06-12T08:07:18Z] mem_available_gib=191 threshold_gib=64
+[2026-06-12T08:07:28Z] mem_available_gib=190 threshold_gib=64
+[2026-06-12T08:07:38Z] mem_available_gib=190 threshold_gib=64
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"step": 1, "micro_step": 8, "epoch": 0, "loss": 4.425026297569275, "ppl": 83.51500343475188}
+{"step": 2, "micro_step": 16, "epoch": 0, "loss": 4.1124619245529175, "ppl": 61.09694864293047}
+{"step": 3, "micro_step": 24, "epoch": 0, "loss": 3.5590626001358032, "ppl": 35.13025061332783}
+{"step": 4, "micro_step": 32, "epoch": 0, "loss": 3.9418030381202698, "ppl": 51.51139462857777}
+{"step": 5, "micro_step": 40, "epoch": 0, "loss": 4.261053368449211, "ppl": 70.88461175538482}
+{"step": 6, "micro_step": 48, "epoch": 0, "loss": 3.5142245292663574, "ppl": 33.58986986057212}
+{"step": 7, "micro_step": 56, "epoch": 0, "loss": 3.332897901535034, "ppl": 28.019421690713365}
+{"step": 8, "micro_step": 64, "epoch": 0, "loss": 3.7043144404888153, "ppl": 40.62218884072333}
+{"step": 9, "micro_step": 72, "epoch": 0, "loss": 2.9893621802330017, "ppl": 19.87300305421909}
+{"step": 10, "micro_step": 80, "epoch": 0, "loss": 3.1763928830623627, "ppl": 23.960170351775716}
+{"step": 11, "micro_step": 88, "epoch": 0, "loss": 3.6166219115257263, "ppl": 37.211651013338106}

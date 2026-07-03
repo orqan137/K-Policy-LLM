@@ -1,0 +1,171 @@
+{
+  "dataset": "HuggingFaceFW/fineweb-2",
+  "subset": "kor_Hang",
+  "split": "train",
+  "purpose": "v0.0.8 FineWeb2 Korean partial probe before selecting 9.5B-10.5B token sample",
+  "started_at_utc": "2026-06-08T08:38:17Z",
+  "completed_at_utc": "2026-06-08T08:45:27Z",
+  "local_dir": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset",
+  "snapshot_download_result": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset",
+  "selected_train_shards": [
+    {
+      "path": "data/kor_Hang/train/000_00000.parquet",
+      "size": 4844133014
+    },
+    {
+      "path": "data/kor_Hang/train/000_00001.parquet",
+      "size": 4844302261
+    },
+    {
+      "path": "data/kor_Hang/train/000_00002.parquet",
+      "size": 4844365166
+    },
+    {
+      "path": "data/kor_Hang/train/000_00003.parquet",
+      "size": 4844335737
+    },
+    {
+      "path": "data/kor_Hang/train/000_00004.parquet",
+      "size": 4844239793
+    },
+    {
+      "path": "data/kor_Hang/train/001_00000.parquet",
+      "size": 4843491459
+    },
+    {
+      "path": "data/kor_Hang/train/001_00001.parquet",
+      "size": 4844971361
+    },
+    {
+      "path": "data/kor_Hang/train/001_00002.parquet",
+      "size": 4843629244
+    },
+    {
+      "path": "data/kor_Hang/train/001_00003.parquet",
+      "size": 4844087654
+    },
+    {
+      "path": "data/kor_Hang/train/001_00004.parquet",
+      "size": 4844096536
+    },
+    {
+      "path": "data/kor_Hang/train/002_00000.parquet",
+      "size": 4844498750
+    },
+    {
+      "path": "data/kor_Hang/train/002_00001.parquet",
+      "size": 4845309698
+    },
+    {
+      "path": "data/kor_Hang/train/002_00002.parquet",
+      "size": 4843928570
+    },
+    {
+      "path": "data/kor_Hang/train/002_00003.parquet",
+      "size": 4844849008
+    },
+    {
+      "path": "data/kor_Hang/train/002_00004.parquet",
+      "size": 4845256992
+    }
+  ],
+  "selected_bytes": 72665495243,
+  "downloaded_files": [
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "expected_size": 4844133014,
+      "exists": true,
+      "actual_size": 4844133014
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00001.parquet",
+      "expected_size": 4844302261,
+      "exists": true,
+      "actual_size": 4844302261
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00002.parquet",
+      "expected_size": 4844365166,
+      "exists": true,
+      "actual_size": 4844365166
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00003.parquet",
+      "expected_size": 4844335737,
+      "exists": true,
+      "actual_size": 4844335737
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00004.parquet",
+      "expected_size": 4844239793,
+      "exists": true,
+      "actual_size": 4844239793
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/001_00000.parquet",
+      "expected_size": 4843491459,
+      "exists": true,
+      "actual_size": 4843491459
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/001_00001.parquet",
+      "expected_size": 4844971361,
+      "exists": true,
+      "actual_size": 4844971361
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/001_00002.parquet",
+      "expected_size": 4843629244,
+      "exists": true,
+      "actual_size": 4843629244
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/001_00003.parquet",
+      "expected_size": 4844087654,
+      "exists": true,
+      "actual_size": 4844087654
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/001_00004.parquet",
+      "expected_size": 4844096536,
+      "exists": true,
+      "actual_size": 4844096536
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/002_00000.parquet",
+      "expected_size": 4844498750,
+      "exists": true,
+      "actual_size": 4844498750
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/002_00001.parquet",
+      "expected_size": 4845309698,
+      "exists": true,
+      "actual_size": 4845309698
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/002_00002.parquet",
+      "expected_size": 4843928570,
+      "exists": true,
+      "actual_size": 4843928570
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/002_00003.parquet",
+      "expected_size": 4844849008,
+      "exists": true,
+      "actual_size": 4844849008
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/002_00004.parquet",
+      "expected_size": 4845256992,
+      "exists": true,
+      "actual_size": 4845256992
+    }
+  ],
+  "max_workers": 1,
+  "notes": [
+    "Only selected train parquet shards are downloaded.",
+    "The test split is intentionally excluded from pretraining download.",
+    "Token count must be estimated locally with the project tokenizer before deciding final shard count."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "created_at_utc": "2026-06-15T01:08:41Z",
+  "command": "scripts/pack_pretrain_dataset.py --input-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_8_adapted_targeted_posttrain_64k_2026-06-15_010611/cpt_policy_raw_clean/train.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --output-dir /DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_8_step190464_targeted_clean_cpt_64k_2026-06-15_010827/policy_raw_clean_2048 --seq-len 2048",
+  "input_jsonl": "data/05_datasets/posttrain/v0_0_8_adapted_targeted_posttrain_64k_2026-06-15_010611/cpt_policy_raw_clean/train.jsonl",
+  "input_jsonl_sha256": "614da28ce9d3cee39b0f36fc07433c76493fa1a6bb5ea1895fa00561e40d169f",
+  "tokenizer": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+  "tokenizer_vocab_size": 64000,
+  "special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3
+  },
+  "seq_len": 2048,
+  "max_docs": null,
+  "docs": 46,
+  "skipped_empty_docs": 0,
+  "tokens": 40960,
+  "raw_tokens_before_drop": 41534,
+  "dropped_tail_tokens": 574,
+  "dropped_tail_ratio": 0.01382000288919921,
+  "blocks": 20,
+  "tensor_shape": [
+    20,
+    2048
+  ],
+  "tensor_dtype": "torch.int64",
+  "source_dataset_docs": {
+    "election_raw_pdf": 46
+  },
+  "source_dataset_tokens": {
+    "election_raw_pdf": 41534
+  },
+  "source_type_docs": {
+    "unknown": 46
+  },
+  "source_type_tokens": {
+    "unknown": 41534
+  },
+  "output": "data/05_datasets/cpt/v0_0_8_step190464_targeted_clean_cpt_64k_2026-06-15_010827/policy_raw_clean_2048",
+  "input_ids_pt": "data/05_datasets/cpt/v0_0_8_step190464_targeted_clean_cpt_64k_2026-06-15_010827/policy_raw_clean_2048/input_ids.pt"
+}

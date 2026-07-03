@@ -1,0 +1,83 @@
+[2026-06-05T04:53:43Z] wrap mode start threshold_gib=96 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-05T04:53:43Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/prepare_maywell_korean_datasets.py --output-dir data/02_clean/maywell_korean/full_2026-06-05_0454 --download-snapshots 
+[2026-06-05T04:53:43Z] launched child_pid=2552023 process_group=2552023
+[2026-06-05T04:53:43Z] mem_available_gib=195 threshold_gib=96
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files: 100%|██████████| 3/3 [00:00<00:00, 460.90it/s]
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 534.36it/s]
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s][2026-06-05T04:53:48Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:53:53Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:53:58Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:54:03Z] mem_available_gib=195 threshold_gib=96
+Fetching 14 files:  64%|██████▍   | 9/14 [00:19<00:10,  2.13s/it][2026-06-05T04:54:08Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:54:13Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:54:18Z] mem_available_gib=195 threshold_gib=96
+Fetching 14 files:  71%|███████▏  | 10/14 [00:37<00:17,  4.36s/it][2026-06-05T04:54:23Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:54:28Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:54:33Z] mem_available_gib=195 threshold_gib=96
+Fetching 14 files:  79%|███████▊  | 11/14 [00:53<00:18,  6.26s/it][2026-06-05T04:54:38Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:54:43Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:54:48Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:54:53Z] mem_available_gib=195 threshold_gib=96
+Fetching 14 files:  86%|████████▌ | 12/14 [01:09<00:16,  8.12s/it][2026-06-05T04:54:58Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:55:03Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:55:08Z] mem_available_gib=195 threshold_gib=96
+Fetching 14 files:  93%|█████████▎| 13/14 [01:25<00:09,  9.73s/it][2026-06-05T04:55:13Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:55:18Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:55:23Z] mem_available_gib=195 threshold_gib=96
+Fetching 14 files: 100%|██████████| 14/14 [01:41<00:00, 11.20s/it]Fetching 14 files: 100%|██████████| 14/14 [01:41<00:00,  7.24s/it]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:00<00:01,  1.49it/s]Fetching 3 files:  67%|██████▋   | 2/3 [00:01<00:00,  1.95it/s][2026-06-05T04:55:28Z] mem_available_gib=195 threshold_gib=96
+Fetching 3 files: 100%|██████████| 3/3 [00:05<00:00,  2.21s/it]Fetching 3 files: 100%|██████████| 3/3 [00:05<00:00,  1.77s/it]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:00<00:01,  1.46it/s]Fetching 3 files:  67%|██████▋   | 2/3 [00:00<00:00,  2.41it/s][2026-06-05T04:55:33Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:55:38Z] mem_available_gib=195 threshold_gib=96
+Fetching 3 files: 100%|██████████| 3/3 [00:10<00:00,  4.57s/it]Fetching 3 files: 100%|██████████| 3/3 [00:10<00:00,  3.48s/it]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:00<00:01,  1.55it/s]Fetching 3 files:  67%|██████▋   | 2/3 [00:00<00:00,  2.48it/s][2026-06-05T04:55:43Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:55:48Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:55:53Z] mem_available_gib=194 threshold_gib=96
+Fetching 3 files: 100%|██████████| 3/3 [00:12<00:00,  5.69s/it]Fetching 3 files: 100%|██████████| 3/3 [00:12<00:00,  4.29s/it]
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:00<00:01,  1.24it/s]Fetching 3 files:  67%|██████▋   | 2/3 [00:01<00:00,  2.14it/s][2026-06-05T04:55:58Z] mem_available_gib=195 threshold_gib=96
+Fetching 3 files: 100%|██████████| 3/3 [00:03<00:00,  1.50s/it]Fetching 3 files: 100%|██████████| 3/3 [00:03<00:00,  1.25s/it]
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:00<00:00,  1.30it/s]Fetching 2 files: 100%|██████████| 2/2 [00:02<00:00,  1.04s/it]Fetching 2 files: 100%|██████████| 2/2 [00:02<00:00,  1.00s/it]
+[2026-06-05T04:56:03Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:08Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:13Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:18Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:23Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:28Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:33Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:38Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:43Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:48Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:54Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:56:59Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:57:04Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:57:09Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:57:14Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:57:19Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:57:24Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:57:29Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:57:34Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:57:39Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:57:45Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:57:50Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:57:55Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:00Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:05Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:10Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:15Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:20Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:25Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:30Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:35Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:40Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:45Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:50Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:58:55Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:59:00Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:59:05Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:59:10Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:59:15Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:59:20Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:59:25Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:59:30Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:59:35Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T04:59:40Z] wrap mode finished child_pid=2552023 exit_code=143

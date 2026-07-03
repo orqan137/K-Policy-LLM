@@ -1,0 +1,8 @@
+[v0.0.9] strict tokenizer audit review start
+{"status": "accepted_with_known_warnings", "blocking": []}
+{"event":"tokenizer_audit_reviewed","finished_at_utc":"2026-06-09T00:43:07Z","acceptance_json":"/DATA/castle/projects/make_llm/results/01_data_audits/v0_0_9_80k_tokenizer_2026-06-08_092211/audit_acceptance_after_review.json"}
+[v0.0.9] tokenizer pack-gate audit start
+{"status": "pass", "errors": [], "warnings": ["group_byte_fallback_high:ko_rag:0.054516 > 0.050000", "group_byte_fallback_high:ko_maywell_pretrain:0.063796 > 0.050000", "group_byte_fallback_high:ko_added_topic_dialog:0.082340 > 0.050000", "group_byte_fallback_high:ko_added_civil:0.059694 > 0.050000", "group_byte_fallback_high:ko_added_xlsx_dialog:0.107968 > 0.050000", "group_byte_fallback_high:ko_fineweb2_general:0.055580 > 0.050000"], "vocab_size": 80000}
+{"event":"tokenizer_pack_gate_audit_done","finished_at_utc":"2026-06-09T00:43:08Z","audit_json":"/DATA/castle/projects/make_llm/results/01_data_audits/v0_0_9_80k_tokenizer_2026-06-08_092211/audit_pack_gate.json"}
+[v0.0.9] token pack build start: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_9_80k_single_ratio_fineweb2_15shards_2026-06-08_092211
+Terminated

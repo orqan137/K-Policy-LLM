@@ -1,0 +1,128 @@
+run_stamp=v009_regen_14b_2026-06-15_0612
+cuda_visible_devices=0
+base_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_14b/checkpoint
+posttrain_pack=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_regen_posttrain_20260615_0615
+cpt_dataset=/DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_9_targeted_clean_cpt_80k_2026-06-15_0134/combined_2048_shuffle
+target_eval_dir=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_regen_posttrain_20260615_0615/target_eval
+pipe_log=/DATA/castle/projects/make_llm/results/run_logs/v009_regen_posttrain_v009_regen_14b_2026-06-15_0612.log
+guard_log=/DATA/castle/projects/make_llm/results/run_logs/v009_regen_posttrain_v009_regen_14b_2026-06-15_0612.memory_guard.log
+
+== free -h ==
+               total        used        free      shared  buff/cache   available
+Mem:           235Gi        36Gi       6.3Gi       5.0Mi       193Gi       197Gi
+Swap:             0B          0B          0B
+
+== nvidia-smi ==
+0, NVIDIA RTX A6000, 0 MiB, 49140 MiB, 2 %
+1, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+2, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+3, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+4, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+
+selected_gpu=0 gpu_free_mib=48551 min_gpu_free_mib=43008
+
+== df -h /DATA/castle ==
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        17T  9.8T  5.8T  63% /DATA
+
+stage=cpt status=started
+[2026-06-15T06:12:43Z] wrap mode start threshold_gib=64 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-15T06:12:43Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/train_tiny_pretrain.py --train-config /DATA/castle/projects/make_llm/configs/03_train/pretrain_1p2b_v0_0_9_targeted_clean_cpt.yaml --dataset /DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_9_targeted_clean_cpt_80k_2026-06-15_0134/combined_2048_shuffle --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --model-config /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b_v0_0_9_80k.yaml --resume-from /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_14b/checkpoint --resume-model-only --device cuda:0 --max-steps 4408 --save-every-steps 1104 --max-checkpoints-to-keep 4 
+[2026-06-15T06:12:43Z] launched child_pid=3566108 process_group=3566108
+[2026-06-15T06:12:43Z] mem_available_gib=198 threshold_gib=64
+[2026-06-15T06:12:53Z] mem_available_gib=197 threshold_gib=64
+[2026-06-15T06:13:03Z] mem_available_gib=197 threshold_gib=64
+[2026-06-15T06:13:13Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:13:23Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:13:33Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:13:43Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:13:53Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:14:04Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:14:14Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:14:24Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:14:34Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:14:44Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:14:54Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:15:04Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:15:14Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:15:24Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:15:34Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:15:44Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:15:54Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:16:04Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:16:14Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:16:24Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:16:34Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:16:44Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:16:54Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:17:04Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:17:14Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:17:24Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:17:34Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:17:44Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:17:54Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:18:04Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:18:14Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:18:24Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:18:34Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:18:44Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:18:54Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:19:04Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:19:14Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:19:24Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:19:34Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:19:44Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:19:54Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:20:04Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:20:14Z] mem_available_gib=194 threshold_gib=64
+[2026-06-15T06:20:24Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:20:34Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:20:44Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:20:54Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:21:04Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:21:14Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:21:24Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:21:34Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:21:45Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:21:55Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:22:05Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:22:15Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:22:25Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:22:35Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:22:45Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:22:55Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:23:05Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:23:15Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:23:25Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:23:35Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:23:45Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:23:55Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:24:05Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:24:15Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:24:25Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T06:24:35Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:24:45Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:24:55Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:25:05Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:25:15Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:25:25Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:25:35Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:25:45Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:25:55Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:26:05Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:26:15Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:26:25Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:26:35Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:26:45Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:26:55Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:27:05Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:27:15Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:27:25Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:27:35Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:27:45Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:27:55Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:28:05Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:28:15Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:28:25Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:28:35Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T06:28:45Z] mem_available_gib=195 threshold_gib=64

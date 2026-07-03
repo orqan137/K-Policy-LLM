@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-05-22T01:44:31Z",
+  "checkpoint_dir": "results/02_training_runs/phase1_1p2b_reasoning_dpo_quick_v1_2026-05-21_075342/checkpoint_final",
+  "tokenizer_dir": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140",
+  "output_dir": "data/07_exports/make_llm_1p2b_heuristic_dpo_quick_v1_final_2026-05-22",
+  "format": "hf_transformers_with_sentencepiece",
+  "files": [
+    {
+      "source": "results/02_training_runs/phase1_1p2b_reasoning_dpo_quick_v1_2026-05-21_075342/checkpoint_final/config.json",
+      "target": "data/07_exports/make_llm_1p2b_heuristic_dpo_quick_v1_final_2026-05-22/config.json",
+      "sha256": "50c83a23b62e2942de821318cb20b7ee10417a7094c69a7cfb26e468484df4dc",
+      "bytes": 712
+    },
+    {
+      "source": "results/02_training_runs/phase1_1p2b_reasoning_dpo_quick_v1_2026-05-21_075342/checkpoint_final/generation_config.json",
+      "target": "data/07_exports/make_llm_1p2b_heuristic_dpo_quick_v1_final_2026-05-22/generation_config.json",
+      "sha256": "5301c4fc9337dc8b6f762ccb2424948b2bf526387a709d73d36f3c2814ec40d8",
+      "bytes": 132
+    },
+    {
+      "source": "results/02_training_runs/phase1_1p2b_reasoning_dpo_quick_v1_2026-05-21_075342/checkpoint_final/model.safetensors",
+      "target": "data/07_exports/make_llm_1p2b_heuristic_dpo_quick_v1_final_2026-05-22/model.safetensors",
+      "sha256": "8349b992affd1d6a28261eefd27a3779ea09e7a99a3cf7e3730e9877bf9ee9cf",
+      "bytes": 2376336000
+    },
+    {
+      "source": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+      "target": "data/07_exports/make_llm_1p2b_heuristic_dpo_quick_v1_final_2026-05-22/tokenizer.model",
+      "sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+      "bytes": 1302839
+    },
+    {
+      "source": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.vocab",
+      "target": "data/07_exports/make_llm_1p2b_heuristic_dpo_quick_v1_final_2026-05-22/tokenizer.vocab",
+      "sha256": "b962ea2a7ec243a181b225dd8ce553bc015580f5ed57ee7a1bdd8db40c585f13",
+      "bytes": 1225227
+    },
+    {
+      "source": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.manifest.json",
+      "target": "data/07_exports/make_llm_1p2b_heuristic_dpo_quick_v1_final_2026-05-22/tokenizer.manifest.json",
+      "sha256": "70fe64f18b83cce4d4d9d75cfbd97bbe44a2c6a1c54d8b7b1d916ffb583b9ac5",
+      "bytes": 991
+    },
+    {
+      "source": "results/02_training_runs/phase1_1p2b_reasoning_dpo_quick_v1_2026-05-21_075342/dataset_manifest.json",
+      "target": "data/07_exports/make_llm_1p2b_heuristic_dpo_quick_v1_final_2026-05-22/dataset_manifest.json",
+      "sha256": "1141910f3778d2146f5996e801f6971d8780c86e7333cadae397b722021fa676",
+      "bytes": 936
+    },
+    {
+      "source": "results/00_data_audit/tokenizer_phase1_1p2b_64k_2026-05-22_0145/audit.json",
+      "target": "data/07_exports/make_llm_1p2b_heuristic_dpo_quick_v1_final_2026-05-22/tokenizer_audit.json",
+      "sha256": "391437ec4edd181154abfc64de7eca0c56daf4ae2110d630142970eb17b0b900",
+      "bytes": 4682
+    }
+  ]
+}

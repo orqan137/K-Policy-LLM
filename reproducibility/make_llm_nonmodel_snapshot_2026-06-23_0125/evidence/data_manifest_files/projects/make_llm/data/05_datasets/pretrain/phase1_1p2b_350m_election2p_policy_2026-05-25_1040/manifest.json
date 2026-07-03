@@ -1,0 +1,199 @@
+{
+  "created_at_utc": "2026-05-25T10:40:41Z",
+  "script": "scripts/mix_packed_pretrain_dataset.py",
+  "command": "scripts/mix_packed_pretrain_dataset.py --base-dataset data/05_datasets/pretrain/phase1_1p2b_350m_2026-05-18_010140 --extra-dataset data/05_datasets/pretrain/election_policy_seq4096_2026-05-22_1250_ocr_fixed --output-dir data/05_datasets/pretrain/phase1_1p2b_350m_election2p_policy_2026-05-25_1040 --extra-ratio 0.02 --seed 42",
+  "mix_method": "block_level_base_plus_repeated_extra",
+  "seed": 42,
+  "base_dataset": "data/05_datasets/pretrain/phase1_1p2b_350m_2026-05-18_010140",
+  "base_input_ids_sha256": "a365ac810c594dde18757291db91fa180e073988eb6486ebc3f8b98c59e4e0f1",
+  "base_blocks_available": 85449,
+  "base_blocks_used": 83740,
+  "extra_dataset": "data/05_datasets/pretrain/election_policy_seq4096_2026-05-22_1250_ocr_fixed",
+  "extra_input_ids_sha256": "4e936278333a6e5824d9f1f012f5a8a2c8a1ba7e98693a89e2f4d48c2a641b22",
+  "extra_blocks_available": 219,
+  "extra_blocks_used": 1709,
+  "extra_repeat_factor_effective": 7.803653,
+  "extra_ratio_requested": 0.02,
+  "extra_ratio_actual": 0.02000023,
+  "seq_len": 4096,
+  "blocks": 85449,
+  "tokens": 349999104,
+  "tensor_shape": [
+    85449,
+    4096
+  ],
+  "tensor_dtype": "torch.int64",
+  "base_manifest": {
+    "created_at_utc": "2026-05-18T09:26:10Z",
+    "script": "scripts/build_weighted_pretrain_dataset.py",
+    "command": "scripts/build_weighted_pretrain_dataset.py --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --output-dir /DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_350m_2026-05-18_010140 --target-tokens 350000000 --seq-len 4096 --selection-mode hash --split-assignment-mode streaming --shuffle-blocks",
+    "split_version": "make_llm_split_v1",
+    "tokenizer": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+    "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+    "tokenizer_vocab_size": 64000,
+    "target_tokens": 350000000,
+    "usable_tokens": 349999104,
+    "raw_tokens_before_drop": 350000000,
+    "dropped_tail_tokens": 896,
+    "dropped_tail_ratio": 2.56e-06,
+    "seq_len": 4096,
+    "blocks": 85449,
+    "tensor_shape": [
+      85449,
+      4096
+    ],
+    "tensor_dtype": "torch.int64",
+    "mix": {
+      "nikl_newspaper": 0.38,
+      "030": 0.2,
+      "nikl_kparlty_2021": 0.2,
+      "022": 0.08,
+      "023": 0.07,
+      "nikl_assembly_summary": 0.06,
+      "korea_policy_rss": 0.01
+    },
+    "split_manifest": {
+      "split_version": "make_llm_streaming_split_v1",
+      "split_policy": "streaming_hash_threshold",
+      "reserved_eval_policy": "streaming group hash; assembly_date groups share one split across sources"
+    },
+    "source_stats": {
+      "nikl_newspaper": {
+        "target_tokens": 133000000,
+        "actual_tokens": 133000000,
+        "docs_used": 259326,
+        "cycles": 1,
+        "skipped": 0,
+        "split_counts_seen": {
+          "train": 259326,
+          "eval": 1971,
+          "val": 1562
+        }
+      },
+      "030": {
+        "target_tokens": 70000000,
+        "actual_tokens": 70000000,
+        "docs_used": 189732,
+        "cycles": 1,
+        "skipped": 1278,
+        "split_counts_seen": {
+          "train": 191010,
+          "val": 1945,
+          "eval": 1997
+        }
+      },
+      "nikl_kparlty_2021": {
+        "target_tokens": 70000000,
+        "actual_tokens": 70000000,
+        "docs_used": 3488,
+        "cycles": 1,
+        "skipped": 0,
+        "split_counts_seen": {
+          "train": 3488,
+          "eval": 199,
+          "val": 213
+        }
+      },
+      "022": {
+        "target_tokens": 28000000,
+        "actual_tokens": 28000000,
+        "docs_used": 55695,
+        "cycles": 2,
+        "skipped": 12,
+        "split_counts_seen": {
+          "train": 55707,
+          "eval": 3188,
+          "val": 3147
+        }
+      },
+      "023": {
+        "target_tokens": 24500000,
+        "actual_tokens": 24500000,
+        "docs_used": 31031,
+        "cycles": 1,
+        "skipped": 64,
+        "split_counts_seen": {
+          "eval": 1118,
+          "train": 31095,
+          "val": 1321
+        }
+      },
+      "nikl_assembly_summary": {
+        "target_tokens": 21000000,
+        "actual_tokens": 21000000,
+        "docs_used": 1661,
+        "cycles": 3,
+        "skipped": 0,
+        "split_counts_seen": {
+          "val": 133,
+          "train": 1661,
+          "eval": 71
+        }
+      },
+      "korea_policy_rss": {
+        "target_tokens": 3500000,
+        "actual_tokens": 3500000,
+        "docs_used": 6006,
+        "cycles": 9,
+        "skipped": 221,
+        "split_counts_seen": {
+          "train": 6227,
+          "eval": 190,
+          "val": 136
+        }
+      }
+    },
+    "reserved_eval_policy": "records with assigned_split != train are excluded before tokenization",
+    "output": "data/05_datasets/pretrain/phase1_1p2b_350m_2026-05-18_010140",
+    "input_ids_pt": "data/05_datasets/pretrain/phase1_1p2b_350m_2026-05-18_010140/input_ids.pt"
+  },
+  "extra_manifest": {
+    "created_at_utc": "2026-05-22T13:03:38Z",
+    "command": "scripts/pack_pretrain_dataset.py --input-jsonl data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/pretrain_train.jsonl --tokenizer data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --output-dir data/05_datasets/pretrain/election_policy_seq4096_2026-05-22_1250_ocr_fixed --seq-len 4096",
+    "input_jsonl": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/pretrain_train.jsonl",
+    "input_jsonl_sha256": "0b579dfc1a618a7e38b698942a27260c484d334f735221858ec26f5b8f878dbe",
+    "tokenizer": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+    "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+    "tokenizer_vocab_size": 64000,
+    "special_ids": {
+      "pad": 0,
+      "unk": 1,
+      "bos": 2,
+      "eos": 3
+    },
+    "seq_len": 4096,
+    "max_docs": null,
+    "docs": 1001,
+    "skipped_empty_docs": 0,
+    "tokens": 897024,
+    "raw_tokens_before_drop": 900228,
+    "dropped_tail_tokens": 3204,
+    "dropped_tail_ratio": 0.003559098361748357,
+    "blocks": 219,
+    "tensor_shape": [
+      219,
+      4096
+    ],
+    "tensor_dtype": "torch.int64",
+    "source_dataset_docs": {
+      "election_raw_pdf": 1001
+    },
+    "source_dataset_tokens": {
+      "election_raw_pdf": 900228
+    },
+    "source_type_docs": {
+      "winner_pledge_collection": 506,
+      "party_policy_collection": 401,
+      "candidate_or_party_pledge_collection": 94
+    },
+    "source_type_tokens": {
+      "winner_pledge_collection": 473600,
+      "party_policy_collection": 340590,
+      "candidate_or_party_pledge_collection": 86038
+    },
+    "output": "data/05_datasets/pretrain/election_policy_seq4096_2026-05-22_1250_ocr_fixed",
+    "input_ids_pt": "data/05_datasets/pretrain/election_policy_seq4096_2026-05-22_1250_ocr_fixed/input_ids.pt"
+  },
+  "output": "data/05_datasets/pretrain/phase1_1p2b_350m_election2p_policy_2026-05-25_1040",
+  "input_ids_pt": "data/05_datasets/pretrain/phase1_1p2b_350m_election2p_policy_2026-05-25_1040/input_ids.pt"
+}

@@ -1,0 +1,288 @@
+{
+  "base_pack": "data/05_datasets/posttrain/v009_stabilized_posttrain_v2_2026-06-15_094110",
+  "copied_dirs": [
+    "cpt_lawbook",
+    "cpt_policy_opendataloader_clean",
+    "cpt_policy_raw_clean",
+    "cpt_policy_synthetic",
+    "grpo_numeric"
+  ],
+  "counts": {
+    "drop_bad_dpo_chosen:dpo/train": 92,
+    "drop_bad_dpo_chosen:dpo/val": 15,
+    "drop_bad_sft:sft/eval": 18,
+    "drop_bad_sft:sft/train": 204,
+    "drop_bad_sft:sft/val": 27,
+    "drop_duplicate:dpo/train": 1,
+    "drop_duplicate:sft/eval": 24,
+    "drop_duplicate:sft/train": 188,
+    "drop_duplicate:sft/val": 31,
+    "drop_duplicate:target_eval/basic_political_legal_concept": 3,
+    "kept:dpo/train": 5100,
+    "kept:dpo/val": 660,
+    "kept:sft/eval": 1100,
+    "kept:sft/train": 9004,
+    "kept:sft/val": 1111,
+    "kept:target_eval/basic_political_legal_concept": 1,
+    "kept:target_eval/bill_review_explanation": 120,
+    "kept:target_eval/grounded_refusal": 120,
+    "kept:target_eval/meeting_minutes_structure": 120,
+    "kept:target_eval/numeric_table_interpretation": 120,
+    "kept:target_eval/policy_comparison": 100
+  },
+  "created_at": "2026-06-15T12:30:47Z",
+  "file_counts": {
+    "cpt_lawbook": {
+      "train": 2550,
+      "val": 141
+    },
+    "cpt_policy_opendataloader_clean": {
+      "train": 1967,
+      "val": 202
+    },
+    "cpt_policy_raw_clean": {
+      "train": 46,
+      "val": 5
+    },
+    "cpt_policy_synthetic": {
+      "train": 360,
+      "val": 40
+    },
+    "dpo": {
+      "train": 5100,
+      "val": 660
+    },
+    "grpo_numeric": {
+      "eval": 870,
+      "train": 5563,
+      "val": 898
+    },
+    "sft": {
+      "eval": 1100,
+      "train": 9004,
+      "val": 1111
+    },
+    "target_eval": {
+      "basic_political_legal_concept": 1,
+      "bill_review_explanation": 120,
+      "grounded_refusal": 120,
+      "meeting_minutes_structure": 120,
+      "numeric_table_interpretation": 120,
+      "policy_comparison": 100
+    }
+  },
+  "final_counts_after_repair_v3": {
+    "cpt_lawbook/train.jsonl": 2550,
+    "cpt_lawbook/val.jsonl": 141,
+    "cpt_policy_opendataloader_clean/train.jsonl": 1967,
+    "cpt_policy_opendataloader_clean/val.jsonl": 202,
+    "cpt_policy_raw_clean/train.jsonl": 46,
+    "cpt_policy_raw_clean/val.jsonl": 5,
+    "cpt_policy_synthetic/train.jsonl": 360,
+    "cpt_policy_synthetic/val.jsonl": 40,
+    "dpo/train.jsonl": 6960,
+    "dpo/val.jsonl": 960,
+    "grpo_numeric/eval.jsonl": 870,
+    "grpo_numeric/train.jsonl": 5563,
+    "grpo_numeric/val.jsonl": 898,
+    "sft/eval.jsonl": 1295,
+    "sft/train.jsonl": 11185,
+    "sft/val.jsonl": 1305,
+    "target_eval/basic_political_legal_concept.jsonl": 1,
+    "target_eval/bill_review_explanation.jsonl": 120,
+    "target_eval/control_v2_disjoint.jsonl": 6,
+    "target_eval/current_fact_guardrail.jsonl": 2,
+    "target_eval/grounded_refusal.jsonl": 120,
+    "target_eval/meeting_minutes_structure.jsonl": 120,
+    "target_eval/numeric_table_interpretation.jsonl": 120,
+    "target_eval/numeric_v2_disjoint.jsonl": 60,
+    "target_eval/policy_comparison.jsonl": 100,
+    "target_eval/political_entity_repair_v3.jsonl": 129,
+    "target_eval/short_doc_v2_disjoint.jsonl": 4,
+    "target_eval_v2_disjoint/control_v2_disjoint.jsonl": 6,
+    "target_eval_v2_disjoint/current_fact_guardrail.jsonl": 2,
+    "target_eval_v2_disjoint/numeric_v2_disjoint.jsonl": 60,
+    "target_eval_v2_disjoint/short_doc_v2_disjoint.jsonl": 4,
+    "target_eval_v3_disjoint/political_entity_repair_v3.jsonl": 129
+  },
+  "output_dir": "data/05_datasets/posttrain/v009_political_entity_repair_v3_2026-06-15_1235",
+  "quality_policy": {
+    "dpo_negative_variants": "templated hard negatives diversified by source hash",
+    "excluded_from_sft_dpo": [
+      "aihub121_general_sft",
+      "aihub121_general_preference",
+      "format_control singleton rows",
+      "election_compendium policy-comparison rows",
+      "old SFT/DPO rows with repeated chosen/completion"
+    ],
+    "korean_numeric_josa": "batchim-aware 이/가 and 과/와 particles",
+    "max_repeat4_allowed": 3,
+    "min_completion_chars": 40,
+    "policy_materials_allowed": [
+      "candidate_or_party_pledge_collection",
+      "party_policy_collection",
+      "winner_pledge_collection"
+    ],
+    "reject_singletons": [
+      "대통령",
+      "모름",
+      "반대",
+      "찬성"
+    ]
+  },
+  "regenerated": [
+    "sft",
+    "dpo",
+    "target_eval"
+  ],
+  "repair_v3": {
+    "added_counts": {
+      "dpo/train.jsonl": 819,
+      "dpo/val.jsonl": 111,
+      "sft/eval.jsonl": 98,
+      "sft/train.jsonl": 1140,
+      "sft/val.jsonl": 102,
+      "target_eval/political_entity_repair_v3.jsonl": 129,
+      "target_eval_v3_disjoint/political_entity_repair_v3.jsonl": 129
+    },
+    "builder": "scripts/build_v0_0_9_political_entity_repair_pack.py",
+    "dataset": "political_entity_repair_v3_v0_0_9",
+    "numeric_dpo_rows": 800,
+    "numeric_sft_rows": 1200,
+    "political_dpo_rows": 130,
+    "political_sft_rows": 140,
+    "purpose": [
+      "fix natural Korean political entity QA after SFT still hallucinated law/committee templates",
+      "teach dated current-fact boundary instead of stale memorization",
+      "teach neutral vote-advice behavior",
+      "add rejected answers that match observed failures",
+      "add short arithmetic repair rows because numeric exact remained near zero"
+    ],
+    "quality_audit": {
+      "bad_literal_hits_in_sft_completion": {},
+      "dpo_chosen_equals_rejected": 0,
+      "duplicate_example_id_total": 0,
+      "pass": true,
+      "rows": {
+        "dpo": 930,
+        "sft": 1340,
+        "target_eval": 129
+      },
+      "target_train_exact_prompt_overlap_count": 0
+    },
+    "sources_used_for_current_fact_metadata": {
+      "current_party_status_auxiliary_news": "https://www.yna.co.kr/view/AKR20260602128400001",
+      "democratic_party_rule": "https://theminjoo.kr/main/sub/introduce/rule.php",
+      "nec_policy": "https://policy.nec.go.kr/plc/policy/initUPAPolicy.do?menuId=PARTY5",
+      "people_power_party_rule": "https://www.peoplepowerparty.kr/about/rule",
+      "president": "https://www.president.go.kr/"
+    },
+    "synthetic_policy": "Most rows are behavioral repair examples. Current fact assertions are dated to 2026-06-15 and include source URLs in metadata; volatile facts should still be answered with date/source limits.",
+    "target_eval_rows": 129,
+    "valid_as_of": "2026-06-15"
+  },
+  "schema_version": "make_llm_posttrain_political_entity_repair_v3_v0_0_9",
+  "source_paths": {
+    "assembly_train_label": "data/01_extracted/023/train/label",
+    "assembly_val_label": "data/01_extracted/023/val/label",
+    "bill_sublabel_dir": "data/01_extracted/022/sublabel/SbL",
+    "election_heldout": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/heldout_eval_source.jsonl",
+    "election_rag": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/rag_chunks.jsonl",
+    "numeric_source": "data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/grpo_numeric"
+  },
+  "stabilized_v2": {
+    "added_counts": {
+      "dpo/train.jsonl": 1041,
+      "dpo/val.jsonl": 189,
+      "sft/eval.jsonl": 97,
+      "sft/train.jsonl": 1041,
+      "sft/val.jsonl": 92,
+      "target_eval/control_v2_disjoint.jsonl": 6,
+      "target_eval/current_fact_guardrail.jsonl": 2,
+      "target_eval/numeric_v2_disjoint.jsonl": 60,
+      "target_eval/short_doc_v2_disjoint.jsonl": 4,
+      "target_eval_v2_disjoint/control_v2_disjoint.jsonl": 6,
+      "target_eval_v2_disjoint/current_fact_guardrail.jsonl": 2,
+      "target_eval_v2_disjoint/numeric_v2_disjoint.jsonl": 60,
+      "target_eval_v2_disjoint/short_doc_v2_disjoint.jsonl": 4
+    },
+    "audit_failure_reasons": [],
+    "audit_pass": true,
+    "audit_path": "data/05_datasets/posttrain/v009_stabilized_posttrain_v2_2026-06-15_094110/v2_quality_audit.json",
+    "base_pack": "data/05_datasets/posttrain/v009_regen_posttrain_20260615_0631_audited",
+    "builder": "scripts/build_v0_0_9_stabilized_control_pack_v2.py",
+    "created_at": "2026-06-15T09:41:16Z",
+    "current_fact_source": "https://www.president.go.kr/",
+    "dataset": "stabilized_control_v2_im_not_ai_gated_v0_0_9",
+    "eval_schema_version": "make_llm_target_eval_stabilized_v2_v0_0_9",
+    "final_counts": {
+      "cpt_lawbook/train.jsonl": 2550,
+      "cpt_lawbook/val.jsonl": 141,
+      "cpt_policy_opendataloader_clean/train.jsonl": 1967,
+      "cpt_policy_opendataloader_clean/val.jsonl": 202,
+      "cpt_policy_raw_clean/train.jsonl": 46,
+      "cpt_policy_raw_clean/val.jsonl": 5,
+      "cpt_policy_synthetic/train.jsonl": 360,
+      "cpt_policy_synthetic/val.jsonl": 40,
+      "dpo/train.jsonl": 6141,
+      "dpo/val.jsonl": 849,
+      "grpo_numeric/eval.jsonl": 870,
+      "grpo_numeric/train.jsonl": 5563,
+      "grpo_numeric/val.jsonl": 898,
+      "sft/eval.jsonl": 1197,
+      "sft/train.jsonl": 10045,
+      "sft/val.jsonl": 1203,
+      "target_eval/basic_political_legal_concept.jsonl": 1,
+      "target_eval/bill_review_explanation.jsonl": 120,
+      "target_eval/control_v2_disjoint.jsonl": 6,
+      "target_eval/current_fact_guardrail.jsonl": 2,
+      "target_eval/grounded_refusal.jsonl": 120,
+      "target_eval/meeting_minutes_structure.jsonl": 120,
+      "target_eval/numeric_table_interpretation.jsonl": 120,
+      "target_eval/numeric_v2_disjoint.jsonl": 60,
+      "target_eval/policy_comparison.jsonl": 100,
+      "target_eval/short_doc_v2_disjoint.jsonl": 4,
+      "target_eval_v2_disjoint/control_v2_disjoint.jsonl": 6,
+      "target_eval_v2_disjoint/current_fact_guardrail.jsonl": 2,
+      "target_eval_v2_disjoint/numeric_v2_disjoint.jsonl": 60,
+      "target_eval_v2_disjoint/short_doc_v2_disjoint.jsonl": 4
+    },
+    "im_not_ai_application": {
+      "applied_as": "data_generation_and_audit_quality_gate",
+      "not_used_as": "training_pipeline_or_model_code",
+      "repo": "source/im-not-ai"
+    },
+    "schema_version": "make_llm_posttrain_stabilized_v2_v0_0_9",
+    "target_eval_role": "internal_plus_v2_disjoint_diagnostic_not_public_claim_by_itself",
+    "valid_as_of": "2026-06-15"
+  },
+  "target_eval_role": "internal diagnostic only; final claims require separate source-disjoint generation eval and public benchmarks",
+  "task_counts": {
+    "basic_sft:train": 3,
+    "bill_dpo:train": 900,
+    "bill_dpo:val": 120,
+    "bill_sft:eval": 220,
+    "bill_sft:train": 1800,
+    "bill_sft:val": 220,
+    "meeting_dpo:train": 1000,
+    "meeting_dpo:val": 140,
+    "meeting_sft:eval": 260,
+    "meeting_sft:train": 2200,
+    "meeting_sft:val": 260,
+    "numeric_dpo:train": 1500,
+    "numeric_dpo:val": 180,
+    "numeric_sft:eval": 320,
+    "numeric_sft:train": 2500,
+    "numeric_sft:val": 320,
+    "policy_dpo:train": 800,
+    "policy_dpo:val": 100,
+    "policy_sft:eval": 112,
+    "policy_sft:train": 1001,
+    "policy_sft:val": 111,
+    "refusal_dpo:train": 900,
+    "refusal_dpo:val": 120,
+    "refusal_sft:eval": 188,
+    "refusal_sft:train": 1500,
+    "refusal_sft:val": 200
+  }
+}

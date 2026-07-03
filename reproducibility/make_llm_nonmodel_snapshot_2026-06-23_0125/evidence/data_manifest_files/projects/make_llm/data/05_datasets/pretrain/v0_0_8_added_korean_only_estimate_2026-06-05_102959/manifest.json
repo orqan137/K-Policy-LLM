@@ -1,0 +1,257 @@
+{
+  "version": "v0.0.8",
+  "mode": "full_unique",
+  "split": "train",
+  "created_at_utc": "2026-06-05T10:30:55Z",
+  "script": "scripts/build_v0_0_7_streaming_pretrain_pack.py",
+  "command": "scripts/build_v0_0_7_streaming_pretrain_pack.py --manifest-version v0.0.8 --mode full_unique --split train --output-dir data/05_datasets/pretrain/v0_0_8_added_korean_only_estimate_2026-06-05_102959 --target-tokens 0 --no-include-phase1 --no-include-election-policy --no-include-121 --no-include-121-external --no-include-nemotron --no-include-029 --no-include-maywell-pretrain --include-added-korean --drop-safety-patterns --drop-mojibake-suspect --sample-decodes 0 --estimate-only",
+  "env_path": "/DATA/castle/envs/make_llm/.venv",
+  "tokenizer_path": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+  "tokenizer_vocab_size": 64000,
+  "special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3
+  },
+  "seq_len": 4096,
+  "target_tokens": null,
+  "target_mix_ratio": {
+    "ko_legacy_news": 0.032,
+    "ko_legacy_web": 0.073,
+    "ko_legacy_law": 0.018,
+    "ko_legacy_assembly": 0.018,
+    "ko_legacy_parliament_minutes": 0.018,
+    "ko_legacy_assembly_summary": 0.014,
+    "ko_policy_rss": 0.005,
+    "ko_election_policy": 0.005,
+    "ko_121": 0.218,
+    "ko_rag": 0.045,
+    "ko_029_books": 0.045,
+    "ko_added_expert": 0.045,
+    "ko_added_topic_dialog": 0.01,
+    "ko_added_civil": 0.015,
+    "ko_added_xlsx_dialog": 0.005,
+    "ko_synthetic": 0.045,
+    "ko_maywell_pretrain": 0.045,
+    "en_external": 0.344
+  },
+  "source_caps": {
+    "ko_legacy_news": null,
+    "ko_legacy_web": null,
+    "ko_legacy_law": null,
+    "ko_legacy_assembly": null,
+    "ko_legacy_parliament_minutes": null,
+    "ko_legacy_assembly_summary": null,
+    "ko_policy_rss": null,
+    "ko_election_policy": null,
+    "ko_121": null,
+    "ko_rag": null,
+    "ko_029_books": null,
+    "ko_added_expert": null,
+    "ko_added_topic_dialog": null,
+    "ko_added_civil": null,
+    "ko_added_xlsx_dialog": null,
+    "ko_synthetic": null,
+    "ko_maywell_pretrain": null,
+    "en_external": null
+  },
+  "near_duplicate_policy": "audit_only_no_near_duplicate_deletion",
+  "exact_dedup_policy": "sha256(remove_all_whitespace(text)) across all included pretrain sources in this pack run",
+  "safety_filter_policy": {
+    "drop_safety_patterns": true,
+    "drop_mojibake_suspect": true,
+    "dropped_patterns": [
+      "replacement_char",
+      "control_char",
+      "email_pattern",
+      "rrn_pattern",
+      "mojibake_suspect"
+    ]
+  },
+  "repeated_tokens": 0,
+  "repeated_token_ratio": 0.0,
+  "counts": {
+    "records_in": 127012,
+    "records_after_filter": 126565,
+    "raw_tokens_after_dedup": 43633539,
+    "records_skipped_safety_pattern": 57,
+    "records_skipped_safety_pattern:mojibake_suspect": 57,
+    "exact_duplicates_removed": 390
+  },
+  "group_records": {
+    "ko_added_expert": 30064,
+    "ko_added_topic_dialog": 87284,
+    "ko_added_civil": 8084,
+    "ko_added_xlsx_dialog": 1133
+  },
+  "source_records": {
+    "added_korean_v0_0_8": 126565
+  },
+  "tokens_by_source_group": {
+    "ko_added_expert": 21540309,
+    "ko_added_topic_dialog": 17629130,
+    "ko_added_civil": 3496211,
+    "ko_added_xlsx_dialog": 967889
+  },
+  "tokens_by_source_name": {
+    "added_korean_v0_0_8": 43633539
+  },
+  "tokens_by_language": {
+    "ko": 43633539
+  },
+  "actual_mix_ratio": {
+    "ko_added_expert": 0.4936640367401782,
+    "ko_added_topic_dialog": 0.4040270490092495,
+    "ko_added_civil": 0.08012668878405668,
+    "ko_added_xlsx_dialog": 0.022182225466515562
+  },
+  "groups": {
+    "ko_legacy_news": {
+      "language": "ko",
+      "source_type": "legacy_phase1_nikl_news",
+      "license": "mixed"
+    },
+    "ko_legacy_web": {
+      "language": "ko",
+      "source_type": "legacy_phase1_aihub_030_web",
+      "license": "mixed"
+    },
+    "ko_legacy_law": {
+      "language": "ko",
+      "source_type": "legacy_phase1_aihub_022_law",
+      "license": "mixed"
+    },
+    "ko_legacy_assembly": {
+      "language": "ko",
+      "source_type": "legacy_phase1_aihub_023_assembly",
+      "license": "mixed"
+    },
+    "ko_legacy_parliament_minutes": {
+      "language": "ko",
+      "source_type": "legacy_phase1_nikl_kparlty",
+      "license": "mixed"
+    },
+    "ko_legacy_assembly_summary": {
+      "language": "ko",
+      "source_type": "legacy_phase1_nikl_assembly_summary",
+      "license": "mixed"
+    },
+    "ko_policy_rss": {
+      "language": "ko",
+      "source_type": "legacy_phase1_korea_policy_rss",
+      "license": "mixed"
+    },
+    "ko_election_policy": {
+      "language": "ko",
+      "source_type": "policy_only",
+      "license": "mixed"
+    },
+    "ko_121": {
+      "language": "ko",
+      "source_type": "aihub_121_korean",
+      "license": "mixed"
+    },
+    "ko_rag": {
+      "language": "ko",
+      "source_type": "aihub_121_rag_korean",
+      "license": "mixed"
+    },
+    "ko_029_books": {
+      "language": "ko",
+      "source_type": "aihub_029_purchased_books",
+      "license": "license_review_required"
+    },
+    "ko_added_expert": {
+      "language": "ko",
+      "source_type": "added_expert_domain_source",
+      "license": "license_review_required"
+    },
+    "ko_added_topic_dialog": {
+      "language": "ko",
+      "source_type": "added_topic_dialog_source",
+      "license": "license_review_required"
+    },
+    "ko_added_civil": {
+      "language": "ko",
+      "source_type": "added_civil_consulting_source",
+      "license": "license_review_required"
+    },
+    "ko_added_xlsx_dialog": {
+      "language": "ko",
+      "source_type": "added_xlsx_dialog_source",
+      "license": "license_review_required"
+    },
+    "ko_synthetic": {
+      "language": "ko",
+      "source_type": "nemotron_persona_prose",
+      "license": "CC BY 4.0"
+    },
+    "ko_maywell_pretrain": {
+      "language": "ko",
+      "source_type": "maywell_filtered_pretrain",
+      "license": "license_review_required"
+    },
+    "en_external": {
+      "language": "en",
+      "source_type": "aihub_121_external_english",
+      "license": "mixed"
+    }
+  },
+  "source_input_paths": {
+    "added_korean_v0_0_8": [
+      "data/02_clean/added_korean_v0_0_8/latest/pretrain/train.jsonl"
+    ]
+  },
+  "group_counts": {
+    "ko_added_expert": {
+      "records_in": 30121,
+      "records_after_filter": 30064,
+      "tokens_after_dedup": 21540309,
+      "records_skipped_safety_pattern": 57,
+      "records_skipped_safety_pattern:mojibake_suspect": 57
+    },
+    "ko_added_topic_dialog": {
+      "records_in": 87674,
+      "records_after_filter": 87284,
+      "tokens_after_dedup": 17629130,
+      "exact_duplicates_removed": 390
+    },
+    "ko_added_civil": {
+      "records_in": 8084,
+      "records_after_filter": 8084,
+      "tokens_after_dedup": 3496211
+    },
+    "ko_added_xlsx_dialog": {
+      "records_in": 1133,
+      "records_after_filter": 1133,
+      "tokens_after_dedup": 967889
+    }
+  },
+  "source_counts": {
+    "added_korean_v0_0_8": {
+      "records_in": 127012,
+      "records_after_filter": 126565,
+      "tokens_after_dedup": 43633539,
+      "records_skipped_safety_pattern": 57,
+      "records_skipped_safety_pattern:mojibake_suspect": 57,
+      "exact_duplicates_removed": 390
+    }
+  },
+  "estimate_only": true,
+  "raw_tokens_after_dedup": 43633539,
+  "packed_tokens": 0,
+  "dropped_tail_tokens": 0,
+  "num_shards": 0,
+  "shards": [],
+  "compat_single_pt": null,
+  "compat_single_pt_sha256": null,
+  "sample_decode_path": null,
+  "progress_log_path": "data/05_datasets/pretrain/v0_0_8_added_korean_only_estimate_2026-06-05_102959/train_pack_progress.jsonl",
+  "elapsed_seconds": 53.223,
+  "expected_host_ram_gib": 8,
+  "observed_peak_rss_gib": null,
+  "disk_usage_gib": null,
+  "validation_status": "created_not_yet_validated"
+}

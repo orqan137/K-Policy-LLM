@@ -1,0 +1,7 @@
+[2026-06-05T04:46:00Z] wrap mode start threshold_gib=96 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-05T04:46:00Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -c import\ time\;\ print\(\"bg-ok\"\)\;\ time.sleep\(10\) 
+[2026-06-05T04:46:00Z] launched child_pid=2550788 process_group=2550788
+[2026-06-05T04:46:00Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:46:05Z] mem_available_gib=195 threshold_gib=96
+bg-ok
+[2026-06-05T04:46:10Z] wrap mode finished child_pid=2550788 exit_code=0

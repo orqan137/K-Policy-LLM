@@ -1,0 +1,15 @@
+official_accelerated_controller_started_at_utc=2026-06-15T04:42:30Z
+log_path=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_official_accelerated_after_sft_2026-06-15_official_accel_after_sft_v4_dpo_mb2.log
+waiting_for_sft_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_final
+dpo_train_examples=16602
+dpo_micro_batch_size=2
+dpo_gradient_accumulation_steps=4
+dpo_effective_batch_size=8
+dpo_max_steps=8301
+sft_checkpoint_ready=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_final
+killing_original_inner_wrapper pid=3546369
+killing_original_inner_wrapper pid=3546379
+killing_original_outer_wrapper pid=3546326
+killing_original_blocking_target_eval pid=3562979
+killing_original_blocking_target_eval pid=3562992
+target_eval_async stage=sft checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_final gpu=1 out_dir=/DATA/castle/projects/make_llm/results/03_evals/target_posttrain_tasks/v0_0_9_sft_target_eval_2026-06-15_official_accel_after_sft_v4_dpo_mb2

@@ -1,0 +1,13 @@
+{
+  "created_at_utc": "2026-05-15T09:25:15+00:00",
+  "launcher_pid": 1849997,
+  "run_log": "/DATA/castle/projects/make_llm/results/02_training_runs/logs/phase1_1p2b_monday_launcher_2026-05-15_092515.log",
+  "memory_guard_log": "/DATA/castle/projects/make_llm/results/02_training_runs/logs/phase1_1p2b_monday_memory_guard_2026-05-15_092515.log",
+  "pid_file": "/DATA/castle/projects/make_llm/results/02_training_runs/pids/phase1_1p2b_monday_2026-05-15_092515.pid",
+  "command": "/DATA/castle/projects/workspace/scripts/memory_guard.sh wrap -- /DATA/castle/projects/make_llm/scripts/run_phase1_1p2b_monday.sh",
+  "project": "/DATA/castle/projects/make_llm",
+  "min_mem_available_gib": 64,
+  "poll_seconds": 30,
+  "breach_count": 2,
+  "term_grace_seconds": 60
+}

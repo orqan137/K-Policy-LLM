@@ -1,0 +1,158 @@
+{
+  "dataset_id": "v0_0_9_sft_stabilization_patch_2026-06-15_0541",
+  "created_at": "2026-06-15T05:45:05Z",
+  "stage": "sft_stabilization_patch",
+  "source_pack": "data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130",
+  "output_dir": "data/05_datasets/posttrain/v0_0_9_sft_stabilization_patch_2026-06-15_0541",
+  "seed": 909,
+  "final_counts": {
+    "sft": {
+      "train": 8579,
+      "val": 1048,
+      "eval": 1036
+    }
+  },
+  "task_counts": {
+    "train": {
+      "numeric_table_interpretation_stabilized": 1800,
+      "grounded_refusal_stabilized": 1700,
+      "bill_review_explanation_stabilized": 1200,
+      "policy_comparison_stabilized": 886,
+      "calculation_exact_short": 1400,
+      "meeting_minutes_structure_stabilized": 1593
+    },
+    "val": {
+      "numeric_table_interpretation_stabilized": 220,
+      "grounded_refusal_stabilized": 240,
+      "bill_review_explanation_stabilized": 140,
+      "meeting_minutes_structure_stabilized": 179,
+      "calculation_exact_short": 180,
+      "policy_comparison_stabilized": 89
+    },
+    "eval": {
+      "meeting_minutes_structure_stabilized": 179,
+      "grounded_refusal_stabilized": 240,
+      "numeric_table_interpretation_stabilized": 220,
+      "calculation_exact_short": 180,
+      "bill_review_explanation_stabilized": 140,
+      "policy_comparison_stabilized": 77
+    }
+  },
+  "source_counts": {
+    "train": {
+      "sft_stabilize_numeric_table": 1800,
+      "sft_stabilize_grounded_refusal_long": 900,
+      "sft_stabilize_grounded_refusal_short": 800,
+      "sft_stabilize_bill_review": 1200,
+      "sft_stabilize_policy_comparison": 886,
+      "sft_stabilize_arithmetic": 1400,
+      "sft_stabilize_meeting_structure": 1593
+    },
+    "val": {
+      "sft_stabilize_numeric_table": 220,
+      "sft_stabilize_grounded_refusal_short": 120,
+      "sft_stabilize_bill_review": 140,
+      "sft_stabilize_meeting_structure": 179,
+      "sft_stabilize_arithmetic": 180,
+      "sft_stabilize_grounded_refusal_long": 120,
+      "sft_stabilize_policy_comparison": 89
+    },
+    "eval": {
+      "sft_stabilize_meeting_structure": 179,
+      "sft_stabilize_grounded_refusal_long": 120,
+      "sft_stabilize_numeric_table": 220,
+      "sft_stabilize_arithmetic": 180,
+      "sft_stabilize_bill_review": 140,
+      "sft_stabilize_grounded_refusal_short": 120,
+      "sft_stabilize_policy_comparison": 77
+    }
+  },
+  "counts": {
+    "train:kept": 8579,
+    "train:task:grounded_refusal_stabilized": 1700,
+    "train:source:sft_stabilize_grounded_refusal_short": 800,
+    "train:task:meeting_minutes_structure_stabilized": 1593,
+    "train:source:sft_stabilize_meeting_structure": 1593,
+    "train:duplicate_drop": 365,
+    "train:task:bill_review_explanation_stabilized": 1200,
+    "train:source:sft_stabilize_bill_review": 1200,
+    "train:task:policy_comparison_stabilized": 886,
+    "train:source:sft_stabilize_policy_comparison": 886,
+    "train:source:sft_stabilize_grounded_refusal_long": 900,
+    "train:task:calculation_exact_short": 1400,
+    "train:source:sft_stabilize_arithmetic": 1400,
+    "train:taken": 5386,
+    "train:taken:short_refusal": 800,
+    "train:taken:meeting": 1600,
+    "train:taken:bill": 1200,
+    "train:taken:policy": 886,
+    "train:taken:long_refusal": 900,
+    "train:task:numeric_table_interpretation_stabilized": 1800,
+    "train:source:sft_stabilize_numeric_table": 1800,
+    "val:kept": 1048,
+    "val:task:grounded_refusal_stabilized": 240,
+    "val:source:sft_stabilize_grounded_refusal_short": 120,
+    "val:task:meeting_minutes_structure_stabilized": 179,
+    "val:source:sft_stabilize_meeting_structure": 179,
+    "val:duplicate_drop": 97,
+    "val:task:bill_review_explanation_stabilized": 140,
+    "val:source:sft_stabilize_bill_review": 140,
+    "val:task:policy_comparison_stabilized": 89,
+    "val:source:sft_stabilize_policy_comparison": 89,
+    "val:source:sft_stabilize_grounded_refusal_long": 120,
+    "val:task:calculation_exact_short": 180,
+    "val:source:sft_stabilize_arithmetic": 180,
+    "val:taken": 649,
+    "val:taken:short_refusal": 120,
+    "val:taken:meeting": 180,
+    "val:taken:bill": 140,
+    "val:taken:policy": 89,
+    "val:taken:long_refusal": 120,
+    "val:task:numeric_table_interpretation_stabilized": 220,
+    "val:source:sft_stabilize_numeric_table": 220,
+    "eval:kept": 1036,
+    "eval:task:grounded_refusal_stabilized": 240,
+    "eval:source:sft_stabilize_grounded_refusal_short": 120,
+    "eval:task:meeting_minutes_structure_stabilized": 179,
+    "eval:source:sft_stabilize_meeting_structure": 179,
+    "eval:duplicate_drop": 92,
+    "eval:task:bill_review_explanation_stabilized": 140,
+    "eval:source:sft_stabilize_bill_review": 140,
+    "eval:task:policy_comparison_stabilized": 77,
+    "eval:source:sft_stabilize_policy_comparison": 77,
+    "eval:source:sft_stabilize_grounded_refusal_long": 120,
+    "eval:task:calculation_exact_short": 180,
+    "eval:source:sft_stabilize_arithmetic": 180,
+    "eval:taken": 637,
+    "eval:taken:short_refusal": 120,
+    "eval:taken:meeting": 180,
+    "eval:taken:bill": 140,
+    "eval:taken:policy": 77,
+    "eval:taken:long_refusal": 120,
+    "eval:task:numeric_table_interpretation_stabilized": 220,
+    "eval:source:sft_stabilize_numeric_table": 220
+  },
+  "policy": {
+    "purpose": "late-stage SFT stabilization before DPO",
+    "use_after": "main targeted SFT checkpoint",
+    "does_not_replace_main_sft": true,
+    "target_eval_rows_used_for_training": false,
+    "focus": [
+      "short sectioned answers",
+      "grounded refusal",
+      "exact numeric copy and difference calculation",
+      "simple arithmetic guardrail",
+      "anti-repetition completion shape"
+    ]
+  },
+  "recommended_training": {
+    "learning_rate": 5e-06,
+    "seq_len": 4096,
+    "micro_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "effective_batch_size": 8,
+    "max_steps_one_epoch_train_split": 1072,
+    "eval_every_steps": 250,
+    "save_every_steps": 500
+  }
+}

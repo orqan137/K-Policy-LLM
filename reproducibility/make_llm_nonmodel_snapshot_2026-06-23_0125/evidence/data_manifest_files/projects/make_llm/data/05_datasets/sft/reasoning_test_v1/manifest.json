@@ -1,0 +1,37 @@
+{
+  "created_at_utc": "2026-05-14T09:44:22Z",
+  "script": "scripts/export_reasoning_sft.py",
+  "input": "data/02_clean/clean_records/test_v2/records.split.jsonl",
+  "output_dir": "data/05_datasets/sft/reasoning_test_v1",
+  "schema_version": "reasoning_sft_v1",
+  "splits": {
+    "train": 160,
+    "eval": 20,
+    "val": 21
+  },
+  "split_source_counts": {
+    "train:022": 80,
+    "eval:022": 10,
+    "val:022": 10,
+    "train:023": 80,
+    "val:023": 11,
+    "eval:023": 10
+  },
+  "task_counts": {
+    "bill_review_reasoning": 100,
+    "assembly_qa_reasoning": 101
+  },
+  "source_dataset_counts": {
+    "022": 100,
+    "023": 101
+  },
+  "skipped": {
+    "not_sft_eligible": 4
+  },
+  "max_records_per_split": 160,
+  "max_records_per_split_source": 80,
+  "notes": [
+    "This is a smoke-test SFT export.",
+    "Reasoning traces are heuristic/template traces from available labels, not teacher-verified CoT."
+  ]
+}

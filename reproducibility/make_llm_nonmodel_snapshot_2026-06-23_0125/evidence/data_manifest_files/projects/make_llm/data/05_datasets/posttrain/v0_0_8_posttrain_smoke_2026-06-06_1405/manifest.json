@@ -1,0 +1,175 @@
+{
+  "base_gate_required": true,
+  "builder": "scripts/build_v0_0_8_posttrain_packs.py",
+  "counts": {
+    "dpo": {
+      "train": 2580,
+      "val": 369
+    },
+    "grpo_numeric": {
+      "eval": 4,
+      "train": 10,
+      "val": 4
+    },
+    "sft": {
+      "eval": 215,
+      "train": 2740,
+      "val": 394
+    }
+  },
+  "created_at": "2026-06-06T13:54:35Z",
+  "dataset_id": "v0_0_8_posttrain_smoke_2026-06-06_1405",
+  "dpo_train_by_source_group": {
+    "aihub121_general_preference": 10,
+    "domain_election_preference": 2570
+  },
+  "grpo_numeric_table_family_overlap": {
+    "train_eval_overlap": 0,
+    "train_val_overlap": 0,
+    "val_eval_overlap": 0
+  },
+  "known_risks": [
+    "SFT must not start for official candidate until base generation gate passes.",
+    "Domain grounded SFT remains small; report this limitation rather than hiding it with blind duplication.",
+    "Maywell SFT quality varies and is capped.",
+    "Maywell preference is excluded by default because sample audit found label inversions.",
+    "GRPO numeric reward requires a trainer smoke before official use."
+  ],
+  "outputs": {
+    "dpo_train": "data/05_datasets/posttrain/v0_0_8_posttrain_smoke_2026-06-06_1405/dpo/train.jsonl",
+    "dpo_val": "data/05_datasets/posttrain/v0_0_8_posttrain_smoke_2026-06-06_1405/dpo/val.jsonl",
+    "grpo_numeric_eval": "data/05_datasets/posttrain/v0_0_8_posttrain_smoke_2026-06-06_1405/grpo_numeric/eval.jsonl",
+    "grpo_numeric_train": "data/05_datasets/posttrain/v0_0_8_posttrain_smoke_2026-06-06_1405/grpo_numeric/train.jsonl",
+    "grpo_numeric_val": "data/05_datasets/posttrain/v0_0_8_posttrain_smoke_2026-06-06_1405/grpo_numeric/val.jsonl",
+    "sft_eval": "data/05_datasets/posttrain/v0_0_8_posttrain_smoke_2026-06-06_1405/sft/eval.jsonl",
+    "sft_train": "data/05_datasets/posttrain/v0_0_8_posttrain_smoke_2026-06-06_1405/sft/train.jsonl",
+    "sft_val": "data/05_datasets/posttrain/v0_0_8_posttrain_smoke_2026-06-06_1405/sft/val.jsonl"
+  },
+  "purpose": "v0.0.8 post-training candidate pack for Korean political/legal/policy chatbot LLM",
+  "sft_train_by_source_group": {
+    "aihub121_general_sft": 10,
+    "domain_election_grounded": 2720,
+    "domain_numeric_turnout": 10
+  },
+  "source_decisions": [
+    {
+      "decision": "use_after_schema_quality_check",
+      "reason": "domain grounded core",
+      "rows_in": 2720,
+      "rows_out": 2720,
+      "source": "data/05_datasets/sft/election_grounded_v0_0_3/train.jsonl",
+      "target": "sft/train"
+    },
+    {
+      "decision": "use_after_schema_quality_check",
+      "reason": "domain grounded core",
+      "rows_in": 386,
+      "rows_out": 386,
+      "source": "data/05_datasets/sft/election_grounded_v0_0_3/val.jsonl",
+      "target": "sft/val"
+    },
+    {
+      "decision": "use_after_schema_quality_check",
+      "reason": "held-out grounded eval",
+      "rows_in": 211,
+      "rows_out": 211,
+      "source": "data/05_datasets/eval/election_grounded_v0_0_3/eval.jsonl",
+      "target": "sft/eval"
+    },
+    {
+      "caps": {
+        "eval": 4,
+        "train": 10,
+        "val": 4
+      },
+      "decision": "use_family_hash_split",
+      "raw_rows": 36365,
+      "reason": "same source_table_id must not cross train/val/eval",
+      "source": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/turnout_numeric_qa_review.jsonl",
+      "target": "sft + grpo_numeric"
+    },
+    {
+      "cap": 10,
+      "decision": "cap_use_after_schema_quality_check",
+      "reason": "general Korean instruction support",
+      "rows_in": 10,
+      "rows_out": 10,
+      "source": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/train.jsonl",
+      "target": "sft/train"
+    },
+    {
+      "cap": 4,
+      "decision": "cap_use_after_schema_quality_check",
+      "reason": "general Korean instruction support",
+      "rows_in": 4,
+      "rows_out": 4,
+      "source": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/val.jsonl",
+      "target": "sft/val"
+    },
+    {
+      "cap": 0,
+      "decision": "exclude_by_cap",
+      "reason": "chat diversity support; capped to avoid dominating domain objective",
+      "rows_in": 0,
+      "rows_out": 0,
+      "source": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/train.jsonl",
+      "target": "sft/train"
+    },
+    {
+      "cap": 0,
+      "decision": "exclude_by_cap",
+      "reason": "chat diversity support; capped to avoid dominating domain objective",
+      "rows_in": 0,
+      "rows_out": 0,
+      "source": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/val.jsonl",
+      "target": "sft/val"
+    },
+    {
+      "decision": "use_after_preference_schema_quality_check",
+      "reason": "domain grounded preference core",
+      "rows_in": 2720,
+      "rows_out": 2570,
+      "source": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146/train.jsonl",
+      "target": "dpo/train"
+    },
+    {
+      "decision": "use_after_preference_schema_quality_check",
+      "reason": "domain grounded preference core",
+      "rows_in": 386,
+      "rows_out": 365,
+      "source": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146/val.jsonl",
+      "target": "dpo/val"
+    },
+    {
+      "cap": 10,
+      "decision": "quality_cap_use",
+      "reason": "general preference support after coarse quality filter",
+      "rows_in": 11,
+      "rows_out": 10,
+      "source": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/train.jsonl",
+      "target": "dpo/train"
+    },
+    {
+      "cap": 4,
+      "decision": "quality_cap_use",
+      "reason": "general preference support after coarse quality filter",
+      "rows_in": 4,
+      "rows_out": 4,
+      "source": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/val.jsonl",
+      "target": "dpo/val"
+    },
+    {
+      "decision": "exclude_by_default",
+      "reason": "sample audit found chosen/rejected quality inversions; requires relabel/review before DPO",
+      "source": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference/train.jsonl",
+      "target": "dpo/train"
+    }
+  ],
+  "split_policy": {
+    "domain_grounded": "reuse existing v0.0.3 train/val/eval family split",
+    "dpo": "domain DPO all plus coarse-filtered AIHub121 preference; Maywell preference excluded by default",
+    "general_sft": "source-provided train/val split with caps",
+    "maywell_sft": "deterministic reservoir cap to avoid source-order bias",
+    "numeric": "source_table_id family hash; same table family cannot cross train/val/eval"
+  }
+}

@@ -1,0 +1,840 @@
+{
+  "version": "v0.0.7",
+  "mode": "official_korean_focused",
+  "split": "train",
+  "created_at_utc": "2026-06-01T06:27:14Z",
+  "script": "scripts/build_v0_0_7_streaming_pretrain_pack.py",
+  "command": "scripts/build_v0_0_7_streaming_pretrain_pack.py --mode official_korean_focused --split train --output-dir data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610 --target-tokens 50000000 --shard-tokens 1048576 --seq-len 4096 --compat-single-pt --sample-decodes 24",
+  "env_path": "/DATA/castle/envs/make_llm/.venv",
+  "tokenizer_path": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+  "tokenizer_vocab_size": 64000,
+  "special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3
+  },
+  "seq_len": 4096,
+  "target_tokens": 50000000,
+  "target_mix_ratio": {
+    "phase1_core": 0.1,
+    "ko_policy": 0.02,
+    "ko_121": 0.5,
+    "ko_rag": 0.13,
+    "ko_synthetic": 0.1,
+    "en_external": 0.15
+  },
+  "source_caps": {
+    "phase1_core": 5000000,
+    "ko_policy": 1000000,
+    "ko_121": 25000000,
+    "ko_rag": 6500000,
+    "ko_synthetic": 5000000,
+    "en_external": 7500000
+  },
+  "near_duplicate_policy": "audit_only_no_near_duplicate_deletion",
+  "exact_dedup_policy": "sha256(remove_all_whitespace(text)) across all included pretrain sources in this pack run",
+  "repeated_tokens": 0,
+  "repeated_token_ratio": 0.0,
+  "counts": {
+    "records_in": 289939,
+    "records_after_filter": 44739,
+    "raw_tokens_after_dedup": 49900228,
+    "stream_stopped_cap:phase1_core": 1,
+    "exact_duplicates_removed": 34,
+    "stream_stopped_cap:aihub_121_pretrain": 1,
+    "stream_stopped_cap:aihub_121_external": 1,
+    "stream_stopped_cap:nemotron_personas_korea": 1
+  },
+  "group_records": {
+    "phase1_core": 11711,
+    "ko_policy": 1001,
+    "ko_rag": 323,
+    "ko_121": 20074,
+    "en_external": 3209,
+    "ko_synthetic": 8421
+  },
+  "source_records": {
+    "phase1:nikl_newspaper": 11711,
+    "election_policy": 1001,
+    "aihub_121": 23606,
+    "nemotron_personas_korea": 8421
+  },
+  "tokens_by_source_group": {
+    "phase1_core": 5000000,
+    "ko_policy": 900228,
+    "ko_rag": 6500000,
+    "ko_121": 25000000,
+    "en_external": 7500000,
+    "ko_synthetic": 5000000
+  },
+  "tokens_by_source_name": {
+    "phase1:nikl_newspaper": 5000000,
+    "election_policy": 900228,
+    "aihub_121": 39000000,
+    "nemotron_personas_korea": 5000000
+  },
+  "tokens_by_language": {
+    "en": 7500000,
+    "ko": 42400228
+  },
+  "actual_mix_ratio": {
+    "phase1_core": 0.10019994297420845,
+    "ko_policy": 0.018040558852757144,
+    "ko_rag": 0.130259925866471,
+    "ko_121": 0.5009997148710422,
+    "en_external": 0.1502999144613127,
+    "ko_synthetic": 0.10019994297420845
+  },
+  "groups": {
+    "phase1_core": {
+      "language": "ko",
+      "source_type": "legacy_phase1_clean",
+      "license": "mixed"
+    },
+    "ko_policy": {
+      "language": "ko",
+      "source_type": "policy_only",
+      "license": "mixed"
+    },
+    "ko_121": {
+      "language": "ko",
+      "source_type": "aihub_121_korean",
+      "license": "mixed"
+    },
+    "ko_rag": {
+      "language": "ko",
+      "source_type": "aihub_121_rag_korean",
+      "license": "mixed"
+    },
+    "ko_synthetic": {
+      "language": "ko",
+      "source_type": "nemotron_persona_prose",
+      "license": "CC BY 4.0"
+    },
+    "en_external": {
+      "language": "en",
+      "source_type": "aihub_121_external_english",
+      "license": "mixed"
+    }
+  },
+  "source_input_paths": {
+    "phase1:nikl_newspaper": [
+      "data/01_extracted/nikl_newspaper/NIKL_NEWSPAPER_2023_JSON_v1.0/NIKL_NEWSPAPER_2023_v1.0/NWRW2300000002.json"
+    ],
+    "election_policy": [
+      "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/pretrain_train.jsonl"
+    ],
+    "aihub_121": [
+      "data/02_clean/korean_llm_121/full_2026-06-01_english_included/pretrain/train.jsonl",
+      "data/02_clean/korean_llm_121/full_2026-06-01_english_included/pretrain_external/train.jsonl"
+    ],
+    "nemotron_personas_korea": [
+      "data/02_clean/nemotron_personas_korea/full_2026-06-01/pretrain_train.jsonl"
+    ]
+  },
+  "group_counts": {
+    "phase1_core": {
+      "records_in": 11711,
+      "records_after_filter": 11711,
+      "tokens_after_dedup": 5000000
+    },
+    "ko_policy": {
+      "records_in": 1001,
+      "records_after_filter": 1001,
+      "tokens_after_dedup": 900228
+    },
+    "ko_rag": {
+      "records_in": 245489,
+      "records_after_filter": 323,
+      "tokens_after_dedup": 6500000,
+      "records_skipped_group_cap": 245166
+    },
+    "ko_121": {
+      "records_in": 20108,
+      "records_after_filter": 20074,
+      "tokens_after_dedup": 25000000,
+      "exact_duplicates_removed": 34
+    },
+    "en_external": {
+      "records_in": 3209,
+      "records_after_filter": 3209,
+      "tokens_after_dedup": 7500000
+    },
+    "ko_synthetic": {
+      "records_in": 8421,
+      "records_after_filter": 8421,
+      "tokens_after_dedup": 5000000
+    }
+  },
+  "source_counts": {
+    "phase1:nikl_newspaper": {
+      "records_in": 11711,
+      "records_after_filter": 11711,
+      "tokens_after_dedup": 5000000
+    },
+    "election_policy": {
+      "records_in": 1001,
+      "records_after_filter": 1001,
+      "tokens_after_dedup": 900228
+    },
+    "aihub_121": {
+      "records_in": 268806,
+      "records_after_filter": 23606,
+      "tokens_after_dedup": 39000000,
+      "exact_duplicates_removed": 34
+    },
+    "nemotron_personas_korea": {
+      "records_in": 8421,
+      "records_after_filter": 8421,
+      "tokens_after_dedup": 5000000
+    }
+  },
+  "estimate_only": false,
+  "raw_tokens_after_dedup": 49900228,
+  "packed_tokens": 49897472,
+  "dropped_tail_tokens": 2756,
+  "num_shards": 48,
+  "shards": [
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00000.pt",
+      "sha256": "75dbaa24dd8bfeb2458ec7d29f4920466e673e1b06162caea06d4af6935aea77",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00001.pt",
+      "sha256": "139cf8ea0a4af240dbdb9adffe9990943af9940f8a986c7dafee66c3b62f6ddf",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00002.pt",
+      "sha256": "81d9c98dfa5307157feab9657056f82edd146aceaf419c5c4180825fd20b1cad",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00003.pt",
+      "sha256": "fdefcddc4e9bf2e45c205f71a0620d10f1da328d4a2a07e124290d916d0cbc1e",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00004.pt",
+      "sha256": "88889c669fb3d4935c4ec9e76c2f91621fc01a158f8d5cb8e28aebdb0d90eb8c",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "phase1_core": 805696,
+        "ko_policy": 242880
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00005.pt",
+      "sha256": "0f1af534203d9eaf665a41d7d8e7d547e54295af589b1e3f5706256077c64b8c",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_policy": 657348,
+        "ko_rag": 391228
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00006.pt",
+      "sha256": "4ba149743374f61199e0429b5857629d3ab7e2ef549cffb7f954b83f189faeef",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00007.pt",
+      "sha256": "c0a0f55c33d37ae04c903e74a6e598a123d1e48b86719669ab25f8b1fa08ac33",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00008.pt",
+      "sha256": "4fc0b19db90f5d29da7b36152ce243047138df3cbb02eeb7ebfac03a106301e3",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00009.pt",
+      "sha256": "7f7738de932b50cf59d305c69ef927e728709ee7c4e4d7de62b8bea2fc952814",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00010.pt",
+      "sha256": "1c1a7c3ad3a3b56cfceb5b3743ac15f87b7980fb38ca6f85589025d26d84272c",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00011.pt",
+      "sha256": "45d56be1e9a86953abaadd9c541ec0014bc541388a5d37a3a923282eb9913705",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_rag": 865892,
+        "ko_121": 182684
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00012.pt",
+      "sha256": "dc9f4ac9303c564c22f41c0f87c093f62e7a48bf1544a823b25c61c95bf9d7a9",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00013.pt",
+      "sha256": "56c587e63fc7ab22b3b42338595701b6a9dcac296fe1201e008a8d5b71a082f6",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00014.pt",
+      "sha256": "def3f08f0acae6f4c183fe711eed2dc59402ea99fa982b6074d4d846a09d46b3",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00015.pt",
+      "sha256": "057ec4aa76b125bb49e7cfbbb278a91bbbc47d2221820fcfe87c22f157e729cd",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00016.pt",
+      "sha256": "7bf7ba67ccdc213d312617af75931fccd14091529af1dd019d819dc7d2110d73",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00017.pt",
+      "sha256": "5614b02deceede471dd17b847452cca247984de29b539c99b277b7c7c83a767e",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00018.pt",
+      "sha256": "febe90cb9d85b914ae03fb467e543f2902b5ea3ad1c842480a1c7658a85de050",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00019.pt",
+      "sha256": "16d2ea5c0de326299fac838fd132130398c639ac013d7433a7f3a6b8f16dd149",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00020.pt",
+      "sha256": "09b60bd125066efa498674ad23da08f182d8b5db5a1b25346d49fba1229eafbf",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00021.pt",
+      "sha256": "5c93c6bce653092c73119cc26027dc7d500512cc580c9a8ec80ba61a66d717d4",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00022.pt",
+      "sha256": "dd70fa56a19a676ed5c98e46f35b0ed32d52c2097249b5c736daeda71c78d0be",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00023.pt",
+      "sha256": "b2a992c30435440e39a8be6f2a65d9e9d025a8f4a5a3ea882e87ad6dc01397f1",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00024.pt",
+      "sha256": "980ea77685a9eb1688c37bd3c4991a1e06f50e88be37967ba980d695a07ebaa6",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00025.pt",
+      "sha256": "aaaf9427aefff07af493efff1c2e9caae7de99a7f2f20b9c3311a1a5734517fa",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00026.pt",
+      "sha256": "8df5217827e42d8b36909b1cef7628e4f9f3bc7da03b702049b7c81582c4ac6d",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00027.pt",
+      "sha256": "e82fbe477de749eb247e5bc8cb4bb3f3643209e24f999eef2e33d575dd36dd19",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00028.pt",
+      "sha256": "8d98dd7b21fe6b03c222d5aa50bee5a1fdba16d37c34f0b749e59754d6e0a22b",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00029.pt",
+      "sha256": "233217346b0fcbba91478f74955cbc5518cb392e962ab67f2f70531c839fd3bd",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00030.pt",
+      "sha256": "7ab843e8f549f11f0a482aef6d2152a689ae5030fcc6773b66d1d7a9d1b187c6",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00031.pt",
+      "sha256": "42cb2cbe87436bd9d206440d082f2bcf2baa2b70ce1d4c6d8c94d1e13b660fbe",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00032.pt",
+      "sha256": "1acf9531ad02b56e13eb564344fd4e1a47e446fbdeb0e0830fdf383f3eac0b37",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00033.pt",
+      "sha256": "1a6f83fc88e581a0a6f2378cd8ed3b8e88a96c0a902fa1d8128baa14f36ab59e",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00034.pt",
+      "sha256": "c5eb51ac5111a95f9a7bebfdb6019c88af5e24438a418caac00d8d8b5fe013e3",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00035.pt",
+      "sha256": "719514b9ada682476b83a8db72d67f8d9bab8112278c333408d58e839bf0e2d3",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_121": 700068,
+        "en_external": 348508
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00036.pt",
+      "sha256": "ce6336a66225527258cee407f298d60c06fc56488d037f5e5637741bd170baa6",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00037.pt",
+      "sha256": "d51f515eff2c83deaf35d7a860ddf70398cef1c5b568da006ad787b094f2ce5a",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00038.pt",
+      "sha256": "c60502d4f61de00e74c790ccf9219a47886f9c0e45ac0a5c2bcf95ec958fb260",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00039.pt",
+      "sha256": "acbdea1f20ab8e2d37c206fa06875f36e444bfaf1ffcdd35516663ed3c03235e",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00040.pt",
+      "sha256": "a3bb558ad688d4e2bb49dbaec3d9476ba9062385a36d1214f9496ac0e2e8d676",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00041.pt",
+      "sha256": "bcdc5767e50fc4de5bab62217a27b7cd4ca3bd80a7fe5b579e67f0f2e60e8bad",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00042.pt",
+      "sha256": "9d7eaa5285b351a80397d691875df4bc8650b98093ca8aa90608fdfd2dd81100",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "en_external": 860036,
+        "ko_synthetic": 188540
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00043.pt",
+      "sha256": "52bb5fbddd208f0794bad9fbef01d702675b5f65c8feedc6e469cccbc466f6c3",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_synthetic": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00044.pt",
+      "sha256": "d52a6ccd253e1850274fe58386ba42f9cd5f794e857c5cc1eaa9970afa10df4c",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_synthetic": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00045.pt",
+      "sha256": "1e3c68c7fe31f96421680980e331c5dc3f9e97dddfd17393c263bb6f32f668c3",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_synthetic": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00046.pt",
+      "sha256": "9e8027ac1d98be04b164d21263962993666c0e8f4c33072f029d2b4b24c5903e",
+      "tokens": 1048576,
+      "blocks": 256,
+      "shape": [
+        256,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_synthetic": 1048576
+      }
+    },
+    {
+      "path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/shards/train_shard_00047.pt",
+      "sha256": "1c5df57eac0c3f9ae537b2a2dd950c4c87a7904897dc0a57b943e561e3756c5c",
+      "tokens": 614400,
+      "blocks": 150,
+      "shape": [
+        150,
+        4096
+      ],
+      "source_mix_tokens": {
+        "ko_synthetic": 614400
+      }
+    }
+  ],
+  "compat_single_pt": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/input_ids.pt",
+  "compat_single_pt_sha256": "1939803ead42068d2efb1d03d4774cdd08d530c7d228a3de557f56c26986e9f8",
+  "sample_decode_path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/train_sample_decodes.jsonl",
+  "progress_log_path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/train_pack_progress.jsonl",
+  "elapsed_seconds": 83.736,
+  "expected_host_ram_gib": 16,
+  "observed_peak_rss_gib": null,
+  "disk_usage_gib": null,
+  "validation_status": "pass",
+  "validation_summary_path": "data/05_datasets/pretrain/v0_0_7_korean_focused_smoke_50m_2026-06-01_0610/validation_summary.json"
+}

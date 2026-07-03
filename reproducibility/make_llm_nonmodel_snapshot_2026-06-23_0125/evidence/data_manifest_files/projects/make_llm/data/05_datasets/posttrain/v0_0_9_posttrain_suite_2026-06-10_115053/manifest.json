@@ -1,0 +1,251 @@
+{
+  "audit_reference_fingerprints": {
+    "dapt_exclude_election_heldout_eval_source": {
+      "mtime_ns": 1779455015155473207,
+      "path": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/heldout_eval_source.jsonl",
+      "sha256": "5f0ebfc46525618bd59020a14bfa581faa73d60e789b9a0c69899709b2928c3f",
+      "size_bytes": 2692509
+    },
+    "dapt_exclude_election_pretrain_train": {
+      "mtime_ns": 1779455014647516401,
+      "path": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/pretrain_train.jsonl",
+      "sha256": "0b579dfc1a618a7e38b698942a27260c484d334f735221858ec26f5b8f878dbe",
+      "size_bytes": 6651366
+    }
+  },
+  "base_gate_required": true,
+  "base_posttrain_pack": "data/05_datasets/posttrain/v0_0_9_posttrain_candidate_2026-06-09_144957",
+  "blocking_errors": [],
+  "copied_stage_files": {
+    "dpo/train.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115053/dpo/train.jsonl",
+    "dpo/val.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115053/dpo/val.jsonl",
+    "grpo_numeric/eval.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115053/grpo_numeric/eval.jsonl",
+    "grpo_numeric/train.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115053/grpo_numeric/train.jsonl",
+    "grpo_numeric/val.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115053/grpo_numeric/val.jsonl",
+    "sft/eval.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115053/sft/eval.jsonl",
+    "sft/train.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115053/sft/train.jsonl",
+    "sft/val.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115053/sft/val.jsonl"
+  },
+  "counts": {
+    "dapt": {
+      "train": 313,
+      "val": 34
+    },
+    "dpo": {
+      "train": 5122,
+      "val": 278
+    },
+    "grpo_numeric": {
+      "eval": 750,
+      "train": 4665,
+      "val": 778
+    },
+    "sft": {
+      "eval": 1784,
+      "train": 20436,
+      "val": 2781
+    }
+  },
+  "created_at": "2026-06-10T11:50:55Z",
+  "dapt_audit": {
+    "counts": {
+      "drop_heldout_eval_text_sha": 433,
+      "drop_not_narrative_text": 4809,
+      "drop_pretrain_text_sha": 1001,
+      "drop_safety_issue": 15,
+      "drop_too_short": 72,
+      "kept_train": 313,
+      "kept_val": 34,
+      "records_in": 6677
+    },
+    "heldout_eval_text_sha_reference": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/heldout_eval_source.jsonl",
+    "pretrain_text_sha_reference": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/pretrain_train.jsonl",
+    "source": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/rag_chunks.jsonl",
+    "source_family_overlap_note": "DAPT rows are from the election clean corpus family. Exact text_sha overlap with the election pretrain_train file and heldout eval source is removed, but source-family overlap with earlier pretraining is intentionally documented rather than hidden.",
+    "text_sha_overlap_policy": "drop rows whose text_sha256 appears in election pretrain_train or heldout_eval_source"
+  },
+  "dapt_tokenizer_audit": {
+    "blocking_errors": [],
+    "created_at": "2026-06-10T11:50:55Z",
+    "files": {
+      "dapt/train.jsonl": {
+        "count": 313,
+        "gt_seq_len": 0,
+        "max": 3757,
+        "p50": 1499,
+        "p90": 3503,
+        "p99": 3656,
+        "schema_errors": 0
+      },
+      "dapt/val.jsonl": {
+        "count": 34,
+        "gt_seq_len": 0,
+        "max": 3679,
+        "p50": 1072,
+        "p90": 3457,
+        "p99": 3576,
+        "schema_errors": 0
+      }
+    },
+    "seq_len": 4096,
+    "status": "pass",
+    "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+    "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+    "tokenizer_vocab_size": 80000
+  },
+  "dataset_id": "v0_0_9_posttrain_suite_2026-06-10_115053",
+  "input_fingerprints": {
+    "base:aihub121_dpo_train": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/train.jsonl",
+      "size_bytes": 101298119
+    },
+    "base:aihub121_dpo_val": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/val.jsonl",
+      "size_bytes": 12533294
+    },
+    "base:aihub121_sft_train": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/train.jsonl",
+      "size_bytes": 44059653
+    },
+    "base:aihub121_sft_val": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/val.jsonl",
+      "size_bytes": 5546034
+    },
+    "base:election_dpo_train": {
+      "mtime_ns": 1779969123500432118,
+      "path": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146/train.jsonl",
+      "size_bytes": 14238717
+    },
+    "base:election_dpo_val": {
+      "mtime_ns": 1779969123628420312,
+      "path": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146/val.jsonl",
+      "size_bytes": 1951510
+    },
+    "base:election_eval": {
+      "mtime_ns": 1779872785808792619,
+      "path": "data/05_datasets/eval/election_grounded_v0_0_3/eval.jsonl",
+      "size_bytes": 2244751
+    },
+    "base:election_sft_train": {
+      "mtime_ns": 1779872785644807525,
+      "path": "data/05_datasets/sft/election_grounded_v0_0_3/train.jsonl",
+      "size_bytes": 22821321
+    },
+    "base:election_sft_val": {
+      "mtime_ns": 1779872785776795527,
+      "path": "data/05_datasets/sft/election_grounded_v0_0_3/val.jsonl",
+      "size_bytes": 3098546
+    },
+    "base:maywell_dpo_train": {
+      "mtime_ns": 1780641811702093794,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference/train.jsonl",
+      "size_bytes": 234656040
+    },
+    "base:maywell_dpo_val": {
+      "mtime_ns": 1780641811786086764,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference/val.jsonl",
+      "size_bytes": 2463778
+    },
+    "base:maywell_sft_train": {
+      "mtime_ns": 1780641800115063180,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/train.jsonl",
+      "size_bytes": 7525395211
+    },
+    "base:maywell_sft_val": {
+      "mtime_ns": 1780641802566858096,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/val.jsonl",
+      "size_bytes": 75108549
+    },
+    "base:numeric_review": {
+      "mtime_ns": 1779707831208416444,
+      "path": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/turnout_numeric_qa_review.jsonl",
+      "size_bytes": 58575250
+    },
+    "base_posttrain_manifest": {
+      "mtime_ns": 1781016653278806247,
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_candidate_2026-06-09_144957/manifest.json",
+      "sha256": "2ef050c46f23954fbb1476264963489cd8ee6302495dd309cd94923bdbd4006f",
+      "size_bytes": 15339
+    },
+    "dapt_election_rag_chunks": {
+      "mtime_ns": 1779455014987487493,
+      "path": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/rag_chunks.jsonl",
+      "sha256": "b7bcdacf124150db0642a4eacb2e8416a9b80b59ad6d077a8c7f99c5c3d639e0",
+      "size_bytes": 31585349
+    }
+  },
+  "known_risks": [
+    "DAPT train is small and should be short; excessive epochs can overfit official-domain phrasing.",
+    "DAPT source-family overlaps with election clean corpus; exact text_sha overlap with election pretrain/eval is removed.",
+    "SFT/DPO/GRPO must not start for an official candidate until the base generation gate passes.",
+    "Public benchmark macro must remain a support signal, not the sole best-checkpoint gate."
+  ],
+  "lineage_audit": {
+    "content_overlap_checked": "partial_for_dapt_text_sha_only",
+    "content_overlap_note": "DAPT excludes exact text_sha256 overlap with election pretrain_train and heldout_eval_source. SFT/DPO/GRPO are audited at path/split level; the full pretrain token pack does not retain raw text.",
+    "exact_pretrain_suite_input_path_overlap_count": 0,
+    "exact_pretrain_suite_input_path_overlap_sample": [],
+    "forbidden_pretrain_hits_count": 0,
+    "forbidden_pretrain_hits_sample": [],
+    "pretrain_source_path_count": 126528,
+    "suite_input_path_count": 16
+  },
+  "output_dir": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115053",
+  "pretrain_manifest": "data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25/manifest.json",
+  "purpose": "v0.0.9",
+  "schema_version_label": "v0_0_9",
+  "stage_order": [
+    "base_gate",
+    "dapt",
+    "sft",
+    "dpo",
+    "grpo_numeric"
+  ],
+  "stage_policy": {
+    "dapt": "Domain-adaptive continued pretraining text. Use only after base generation gate pass. Do not report as instruction following improvement by itself.",
+    "dpo": "Use after SFT gate. Maywell preference remains excluded due label inversion risk.",
+    "grpo_numeric": "Use after reward parser and trainer smoke. Restrict to numeric/table verifiable reward first.",
+    "sft": "Use after DAPT/base gate. Optimize chat format, EOS, grounded answers, refusal, numeric format."
+  },
+  "status": "pass",
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+  "trainable_files": {
+    "dapt/train.jsonl": true,
+    "dapt/val.jsonl": false,
+    "dpo/train.jsonl": true,
+    "dpo/val.jsonl": false,
+    "grpo_numeric/eval.jsonl": false,
+    "grpo_numeric/train.jsonl": true,
+    "grpo_numeric/val.jsonl": false,
+    "sft/eval.jsonl": false,
+    "sft/train.jsonl": true,
+    "sft/val.jsonl": false
+  },
+  "training_glob_policy": {
+    "dapt": [
+      "dapt/train.jsonl"
+    ],
+    "dpo": [
+      "dpo/train.jsonl"
+    ],
+    "grpo_numeric": [
+      "grpo_numeric/train.jsonl"
+    ],
+    "never_train": [
+      "dapt/val.jsonl",
+      "sft/val.jsonl",
+      "sft/eval.jsonl",
+      "dpo/val.jsonl",
+      "grpo_numeric/val.jsonl",
+      "grpo_numeric/eval.jsonl"
+    ],
+    "sft": [
+      "sft/train.jsonl"
+    ]
+  }
+}

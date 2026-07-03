@@ -1,0 +1,68 @@
+{
+  "created_at_utc": "2026-06-01T01:08:40.500295+00:00",
+  "script": "scripts/prepare_nemotron_personas_korea.py",
+  "raw_root": "/DATA/castle/common/datasets/nvidia_nemotron_personas_korea/raw_snapshot",
+  "output_dir": "data/02_clean/nemotron_personas_korea/full_2026-06-01",
+  "parquet_files": [
+    "/DATA/castle/common/datasets/nvidia_nemotron_personas_korea/raw_snapshot/data/train-00000-of-00009.parquet",
+    "/DATA/castle/common/datasets/nvidia_nemotron_personas_korea/raw_snapshot/data/train-00001-of-00009.parquet",
+    "/DATA/castle/common/datasets/nvidia_nemotron_personas_korea/raw_snapshot/data/train-00002-of-00009.parquet",
+    "/DATA/castle/common/datasets/nvidia_nemotron_personas_korea/raw_snapshot/data/train-00003-of-00009.parquet",
+    "/DATA/castle/common/datasets/nvidia_nemotron_personas_korea/raw_snapshot/data/train-00004-of-00009.parquet",
+    "/DATA/castle/common/datasets/nvidia_nemotron_personas_korea/raw_snapshot/data/train-00005-of-00009.parquet",
+    "/DATA/castle/common/datasets/nvidia_nemotron_personas_korea/raw_snapshot/data/train-00006-of-00009.parquet",
+    "/DATA/castle/common/datasets/nvidia_nemotron_personas_korea/raw_snapshot/data/train-00007-of-00009.parquet",
+    "/DATA/castle/common/datasets/nvidia_nemotron_personas_korea/raw_snapshot/data/train-00008-of-00009.parquet"
+  ],
+  "text_fields": [
+    "professional_persona",
+    "sports_persona",
+    "arts_persona",
+    "travel_persona",
+    "culinary_persona",
+    "family_persona",
+    "persona",
+    "cultural_background",
+    "skills_and_expertise",
+    "hobbies_and_interests",
+    "career_goals_and_ambitions"
+  ],
+  "metadata_fields": [
+    "uuid",
+    "sex",
+    "age",
+    "marital_status",
+    "military_status",
+    "family_type",
+    "housing_type",
+    "education_level",
+    "bachelors_field",
+    "occupation",
+    "district",
+    "province",
+    "country"
+  ],
+  "val_ratio": 0.01,
+  "max_records": null,
+  "counts": {
+    "records_seen": 1000000,
+    "pretrain_train": 990036,
+    "pretrain_val": 9947,
+    "drop:replacement_char": 17
+  },
+  "outputs": {
+    "pretrain_train": "pretrain_train.jsonl",
+    "pretrain_val": "pretrain_val.jsonl"
+  },
+  "license_and_attribution": {
+    "dataset": "nvidia/Nemotron-Personas-Korea",
+    "provider": "NVIDIA Corporation",
+    "license": "CC BY 4.0",
+    "local_use": "pretraining augmentation only; raw personas are not direct SFT/RL data"
+  },
+  "notes": [
+    "Only prose persona fields are included in model text.",
+    "Demographic fields are metadata for audit/balancing, not model text.",
+    "Use capped ratios in v0.0.7 to avoid synthetic persona overfitting."
+  ]
+}

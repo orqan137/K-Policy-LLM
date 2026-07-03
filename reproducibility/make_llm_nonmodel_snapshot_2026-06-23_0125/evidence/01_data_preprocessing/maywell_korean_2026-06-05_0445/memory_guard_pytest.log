@@ -1,0 +1,6 @@
+[2026-06-05T04:43:41Z] wrap mode start threshold_gib=96 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-05T04:43:41Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -c print\(\"py-ok\"\) 
+[2026-06-05T04:43:41Z] launched child_pid=2550323 process_group=2550323
+[2026-06-05T04:43:41Z] mem_available_gib=195 threshold_gib=96
+py-ok
+[2026-06-05T04:43:46Z] wrap mode finished child_pid=2550323 exit_code=0

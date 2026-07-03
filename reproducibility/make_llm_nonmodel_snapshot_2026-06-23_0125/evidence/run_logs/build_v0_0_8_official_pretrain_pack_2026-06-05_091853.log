@@ -1,0 +1,4 @@
+[2026-06-05T09:18:53Z] wrap mode start threshold_gib=64 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-05T09:18:53Z] wrap command=nice -n 10 ionice -c2 -n7 '' 
+[2026-06-05T09:18:53Z] launched child_pid=2598317 process_group=2598317
+[2026-06-05T09:18:53Z] wrap mode finished child_pid=2598317 exit_code=127

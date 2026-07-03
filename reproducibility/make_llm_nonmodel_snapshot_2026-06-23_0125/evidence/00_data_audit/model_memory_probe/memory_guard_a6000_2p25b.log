@@ -1,0 +1,41 @@
+[2026-05-14T08:09:53Z] wrap mode start threshold_gib=96 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-05-14T08:09:53Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/probe_model_memory.py --model-config configs/02_model/make_llm_2.25b_56l_probe.yaml --seq-len 4096 --batch-size 1 --dtype bf16 --backward --optimizer adamw --gradient-checkpointing --output results/00_data_audit/model_memory_probe/a6000_2p25b_56l_seq4096_backward_gc_adamw.json 
+[2026-05-14T08:09:53Z] launched child_pid=1812626 process_group=1812626
+[2026-05-14T08:09:53Z] mem_available_gib=197 threshold_gib=96
+[2026-05-14T08:09:58Z] mem_available_gib=197 threshold_gib=96
+[2026-05-14T08:10:03Z] mem_available_gib=196 threshold_gib=96
+[2026-05-14T08:10:08Z] mem_available_gib=197 threshold_gib=96
+[2026-05-14T08:10:13Z] mem_available_gib=196 threshold_gib=96
+[2026-05-14T08:10:18Z] mem_available_gib=193 threshold_gib=96
+[2026-05-14T08:10:23Z] mem_available_gib=189 threshold_gib=96
+[2026-05-14T08:10:28Z] mem_available_gib=188 threshold_gib=96
+[2026-05-14T08:10:33Z] mem_available_gib=188 threshold_gib=96
+[2026-05-14T08:10:38Z] mem_available_gib=194 threshold_gib=96
+{
+  "created_at_utc": "2026-05-14T08:10:42Z",
+  "model_config": "configs/02_model/make_llm_2.25b_56l_probe.yaml",
+  "params": 2245232640,
+  "params_b": 2.24523264,
+  "batch_size": 1,
+  "seq_len": 4096,
+  "vocab_size": 64000,
+  "dtype": "bf16",
+  "device": "cuda:0",
+  "device_name": "NVIDIA RTX A6000",
+  "device_total_gib": 47.41253662109375,
+  "cuda_visible_devices": "0",
+  "cuda_device_order": "PCI_BUS_ID",
+  "backward": true,
+  "optimizer": "adamw",
+  "gradient_checkpointing": true,
+  "loss": 11.45911693572998,
+  "init_seconds": 25.545530557632446,
+  "step_seconds": 3.6563663482666016,
+  "tokens_per_second": 1120.2378563465936,
+  "memory_gib": {
+    "peak_after_init": 4.182102680206299,
+    "peak_total": 21.432148933410645
+  }
+}
+[2026-05-14T08:10:44Z] mem_available_gib=197 threshold_gib=96
+[2026-05-14T08:10:49Z] wrap mode finished child_pid=1812626 exit_code=0

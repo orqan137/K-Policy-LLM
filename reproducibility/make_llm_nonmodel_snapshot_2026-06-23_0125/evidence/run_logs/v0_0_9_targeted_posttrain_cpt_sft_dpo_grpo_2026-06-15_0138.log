@@ -1,0 +1,26 @@
+run_stamp=2026-06-15_0138
+cuda_visible_devices=1
+base_checkpoint=<unset>
+posttrain_pack=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130
+cpt_dataset=/DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_9_targeted_clean_cpt_80k_2026-06-15_0134/combined_2048_shuffle
+target_eval_dir=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/target_eval
+pipe_log=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_targeted_posttrain_cpt_sft_dpo_grpo_2026-06-15_0138.log
+guard_log=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_targeted_posttrain_cpt_sft_dpo_grpo_2026-06-15_0138.memory_guard.log
+
+== free -h ==
+               total        used        free      shared  buff/cache   available
+Mem:           235Gi        43Gi       969Mi        21Mi       191Gi       190Gi
+Swap:             0B          0B          0B
+
+== nvidia-smi ==
+0, NVIDIA RTX A6000, 43831 MiB, 49140 MiB, 100 %
+1, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+2, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+3, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+4, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+
+== df -h /DATA/castle ==
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        17T  9.7T  5.9T  63% /DATA
+
+missing BASE_CHECKPOINT. Provide a v0.0.9 base checkpoint path; this launcher will not initialize from v0.0.8 or another version.

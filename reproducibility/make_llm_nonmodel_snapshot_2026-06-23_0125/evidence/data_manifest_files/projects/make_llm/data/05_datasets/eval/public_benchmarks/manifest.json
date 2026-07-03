@@ -1,0 +1,34 @@
+{
+  "created_at_utc": "2026-05-15T05:35:26Z",
+  "script": "scripts/prepare_public_benchmarks.py",
+  "config": "configs/04_eval/public_benchmarks.yaml",
+  "download_public": false,
+  "include_gated": true,
+  "benchmarks": [
+    {
+      "benchmark_id": "kmmlu_pro",
+      "display_name": "KMMLU-Pro",
+      "repo_id": "LGAI-EXAONE/KMMLU-Pro",
+      "repo_type": "dataset",
+      "revision": "main",
+      "gated": true,
+      "expected_size": 2822,
+      "task_type": "multiple_choice",
+      "metric": "accuracy",
+      "status": "downloaded",
+      "local_dir": "/DATA/castle/common/datasets/eval_benchmarks/kmmlu_pro",
+      "local_exists": true,
+      "local_files": 7,
+      "local_bytes": 2729383,
+      "source_url": "https://huggingface.co/datasets/LGAI-EXAONE/KMMLU-Pro",
+      "paper_url": "https://arxiv.org/abs/2507.08924",
+      "protocol_url": null,
+      "license_note": "Hugging Face gated dataset; non-commercial acknowledgement is required before download.",
+      "error": null,
+      "notes": [
+        "Professional Korean benchmark from Korean National Professional Licensure exams.",
+        "Do not include in tokenizer, pretraining, SFT, DPO, or internal prompt generation."
+      ]
+    }
+  ]
+}

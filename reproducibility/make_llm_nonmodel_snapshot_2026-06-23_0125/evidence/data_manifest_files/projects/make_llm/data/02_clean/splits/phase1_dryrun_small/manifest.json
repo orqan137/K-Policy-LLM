@@ -1,0 +1,29 @@
+{
+  "created_at_utc": "2026-05-15T09:17:56Z",
+  "script": "scripts/build_phase1_split_manifest.py",
+  "command": "scripts/build_phase1_split_manifest.py --output-dir data/02_clean/splits/phase1_dryrun_small --selection-mode hash --mix korea_policy_rss=1.0",
+  "split_version": "make_llm_split_v1",
+  "split_policy": "global_split_group_id_sorted_sha256_counts",
+  "mix": {
+    "korea_policy_rss": 1.0
+  },
+  "seed": 42,
+  "min_chars": 100,
+  "selection_mode": "hash",
+  "max_records_per_dataset": null,
+  "groups": 762,
+  "assigned_groups_by_first_source_dataset": {
+    "korea_policy_rss": {
+      "eval": 19,
+      "val": 19,
+      "train": 724
+    }
+  },
+  "records_seen_for_group_assignment": {
+    "korea_policy_rss": 762
+  },
+  "unique_groups_by_first_source_dataset": {
+    "korea_policy_rss": 762
+  },
+  "group_manifest": "data/02_clean/splits/phase1_dryrun_small/split_group_manifest.jsonl"
+}

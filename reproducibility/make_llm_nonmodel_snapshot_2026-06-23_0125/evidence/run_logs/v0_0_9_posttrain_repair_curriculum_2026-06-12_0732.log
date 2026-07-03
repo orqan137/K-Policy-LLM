@@ -1,0 +1,40 @@
+Traceback (most recent call last):
+  File "/DATA/castle/projects/make_llm/scripts/build_v0_0_9_posttrain_repair_curriculum.py", line 1036, in <module>
+    raise SystemExit(main())
+  File "/DATA/castle/projects/make_llm/scripts/build_v0_0_9_posttrain_repair_curriculum.py", line 970, in main
+    add_policy_structure_rows(
+  File "/DATA/castle/projects/make_llm/scripts/build_v0_0_9_posttrain_repair_curriculum.py", line 526, in add_policy_structure_rows
+    raise RuntimeError("policy structure loop did not reach targets")
+RuntimeError: policy structure loop did not reach targets
+{
+  "added_counts": {
+    "dpo": {
+      "train": 1131,
+      "val": 148
+    },
+    "sft": {
+      "eval": 436,
+      "train": 3809,
+      "val": 439
+    }
+  },
+  "blocking_errors": [],
+  "output_dir": "data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_073850",
+  "status": "pass"
+}
+{
+  "added_counts": {
+    "dpo": {
+      "train": 1131,
+      "val": 148
+    },
+    "sft": {
+      "eval": 461,
+      "train": 4170,
+      "val": 485
+    }
+  },
+  "blocking_errors": [],
+  "output_dir": "data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210",
+  "status": "pass"
+}

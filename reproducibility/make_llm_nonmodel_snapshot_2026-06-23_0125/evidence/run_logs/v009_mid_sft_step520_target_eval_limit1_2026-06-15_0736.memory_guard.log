@@ -1,0 +1,103 @@
+[2026-06-15T07:36:13Z] wrap mode start threshold_gib=64 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-15T07:36:13Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/evaluate_target_posttrain_tasks.py --target-eval-dir data/05_datasets/posttrain/v009_regen_posttrain_20260615_0631_audited/target_eval --tokenizer data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --checkpoint-dir results/02_training_runs/v0_0_9_audited_14b_cpt_sft_2026-06-15_071756/checkpoint_best_eval_step_00000520 --output-dir results/03_evals/target_posttrain_tasks/v009_mid_sft_step520_limit1_2026-06-15_0736 --device cuda:0 --dtype bf16 --max-input-tokens 4096 --max-new-tokens 300 --temperature 0.0 --repetition-penalty 1.05 --limit-per-task 1 
+[2026-06-15T07:36:13Z] launched child_pid=3576065 process_group=3576065
+[2026-06-15T07:36:13Z] mem_available_gib=195 threshold_gib=64
+`torch_dtype` is deprecated! Use `dtype` instead!
+[2026-06-15T07:36:18Z] mem_available_gib=195 threshold_gib=64
+[2026-06-15T07:36:23Z] mem_available_gib=194 threshold_gib=64
+[2026-06-15T07:36:28Z] mem_available_gib=194 threshold_gib=64
+[2026-06-15T07:36:33Z] mem_available_gib=194 threshold_gib=64
+{
+  "checkpoint_dir": "results/02_training_runs/v0_0_9_audited_14b_cpt_sft_2026-06-15_071756/checkpoint_best_eval_step_00000520",
+  "created_at": "2026-06-15T07:36:38Z",
+  "elapsed_seconds": 20.340903520584106,
+  "generations_jsonl": "results/03_evals/target_posttrain_tasks/v009_mid_sft_step520_limit1_2026-06-15_0736/generations.jsonl",
+  "limit_per_task": 1,
+  "metric_contract": {
+    "numeric_tasks": "overall = 0.45*numeric_exact + 0.15*unit + 0.15*required_terms + 0.15*forbidden_absence + 0.10*nonempty_length",
+    "purpose": "target-task generation health; public MCQ benchmark is reported separately",
+    "text_tasks": "overall = 0.35*section + 0.25*required_terms + 0.25*forbidden_absence + 0.15*nonempty_length"
+  },
+  "missing_generation_count": 0,
+  "missing_generations": [],
+  "score_references": false,
+  "score_summary": {
+    "count": 6,
+    "overall": 0.6675,
+    "tasks": {
+      "basic_political_legal_concept": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.833333,
+        "required_term_score": 0.333333,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "bill_review_explanation": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.623333,
+        "required_term_score": 0.333333,
+        "section_score": 0.4,
+        "unit_score": null
+      },
+      "grounded_refusal": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 1.0,
+        "required_term_score": 1.0,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "meeting_minutes_structure": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.458333,
+        "required_term_score": 0.0,
+        "section_score": 0.166667,
+        "unit_score": null
+      },
+      "numeric_table_interpretation": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": 0.0,
+        "overall": 0.55,
+        "required_term_score": 1.0,
+        "section_score": 1.0,
+        "unit_score": 1.0
+      },
+      "policy_comparison": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.54,
+        "required_term_score": 0.0,
+        "section_score": 0.4,
+        "unit_score": null
+      }
+    }
+  },
+  "status": "pass",
+  "target_eval_dir": "data/05_datasets/posttrain/v009_regen_posttrain_20260615_0631_audited/target_eval",
+  "target_files": [
+    "basic_political_legal_concept.jsonl",
+    "bill_review_explanation.jsonl",
+    "grounded_refusal.jsonl",
+    "meeting_minutes_structure.jsonl",
+    "numeric_table_interpretation.jsonl",
+    "policy_comparison.jsonl"
+  ],
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model"
+}
+[2026-06-15T07:36:38Z] mem_available_gib=194 threshold_gib=64
+[2026-06-15T07:36:43Z] wrap mode finished child_pid=3576065 exit_code=0

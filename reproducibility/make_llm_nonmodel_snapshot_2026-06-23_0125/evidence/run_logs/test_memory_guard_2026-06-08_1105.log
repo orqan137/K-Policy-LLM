@@ -1,0 +1,6 @@
+[2026-06-08T11:03:52Z] wrap mode start threshold_gib=64 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-08T11:03:52Z] wrap command=bash -lc echo\ ok\;\ sleep\ 1 
+[2026-06-08T11:03:52Z] launched child_pid=3260277 process_group=3260277
+ok
+[2026-06-08T11:03:52Z] mem_available_gib=191 threshold_gib=64
+[2026-06-08T11:03:57Z] wrap mode finished child_pid=3260277 exit_code=0

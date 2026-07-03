@@ -1,0 +1,26 @@
+run_type: pretrain_1p2b_v0_0_2_election
+run_id_prefix: pretrain_1p2b_v0_0_2_election
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_350m_election5p_2026-05-22_1300
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 170898
+learning_rate: 5.0e-5
+weight_decay: 0.1
+warmup_steps: 1000
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 10000
+eval_every_steps: 10000
+seed: 42
+notes:
+  - v0.0.2 continued pretraining from v0.0.1 phase1 final weights.
+  - Uses phase1 350M packed blocks with an approximately 5% block-level election policy/pledge mix.
+  - Optimizer and scheduler are intentionally reset via --resume-model-only.
+  - Target max_steps is two full passes over the 350M-token packed dataset if time allows.

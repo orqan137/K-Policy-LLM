@@ -1,0 +1,38 @@
+{
+  "created_at_utc": "2026-05-21T07:29:03Z",
+  "script": "scripts/export_reasoning_sft.py",
+  "input": "data/02_clean/clean_records/test_v2/records.split.jsonl",
+  "output_dir": "data/05_datasets/sft/reasoning_full_v1",
+  "schema_version": "reasoning_sft_v1",
+  "splits": {
+    "train": 358,
+    "eval": 20,
+    "val": 21
+  },
+  "split_source_counts": {
+    "train:022": 180,
+    "eval:022": 10,
+    "val:022": 10,
+    "train:023": 178,
+    "val:023": 11,
+    "eval:023": 10
+  },
+  "task_counts": {
+    "bill_review_reasoning": 200,
+    "assembly_qa_reasoning": 199
+  },
+  "source_dataset_counts": {
+    "022": 200,
+    "023": 199
+  },
+  "skipped": {
+    "not_sft_eligible": 201
+  },
+  "max_records_per_split": 100000,
+  "max_records_per_split_source": null,
+  "notes": [
+    "This is the full currently available 022/023 SFT export from clean_record test_v2.",
+    "This dataset is suitable for the first real phase1 SFT segment, but remains small for final alignment.",
+    "Reasoning traces are heuristic/template traces from available labels, not teacher-verified CoT."
+  ]
+}

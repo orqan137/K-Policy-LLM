@@ -1,0 +1,8 @@
+{
+  "session": "v008_sft_rtx_20260612_050910",
+  "log": "/DATA/castle/projects/make_llm/results/02_training_runs/logs/v008_sft_rtx_20260612_050910.log",
+  "script": "/DATA/castle/projects/make_llm/scripts/run_v0_0_8_recent_checkpoint_sft_rtx_probe.sh",
+  "cuda_visible_devices": "1",
+  "started_utc": "2026-06-12T05:09:10Z",
+  "note": "v0.0.8 recent checkpoint SFT on RTX; GPU0 pretraining untouched"
+}

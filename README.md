@@ -23,6 +23,7 @@ K-Policy-LLM은 한국 정치, 정책, 법률 문서를 이해하고 구조화�
 | 주요 설정 파일 | 포함 |
 | 참고 스크립트 | 포함 |
 | 토크나이저와 export metadata | 포함 |
+| 비모델 재현 스냅샷 | 포함 |
 | 모델 가중치 | 별도 배포 예정 |
 | 추론 코드와 예시 | 기본 구조와 llama.cpp 참고 코드 포함 |
 | 데이터 설명서 | 초안 포함 |
@@ -35,6 +36,8 @@ K-Policy-LLM/
 ├── README.md
 ├── reports/                 # 최종 보고서와 전체 실험 기록
 ├── docs/                    # 모델, 데이터, 학습, 평가 설명
+├── manifests/               # 재현용 작은 manifest와 보존 우선순위
+├── reproducibility/         # make_llm 비모델 재현 스냅샷
 ├── results/                 # 공개 가능한 평가 요약 CSV
 ├── assets/figures/          # 보고서·README용 그림
 ├── examples/                # 사후학습 개선 사례
@@ -52,6 +55,10 @@ K-Policy-LLM/
 | [v0.0.9 이전 개발 이력](reports/pre_v0_0_9_development_history.md) | v0.0.1-v0.0.8 진행 로그, 실패 분석, v0.0.9 설계로 이어진 교훈 |
 | [모델 카드 초안](docs/model_card.md) | 모델 목적, 사용 범위, 한계 |
 | [데이터 설명서](docs/data_statement.md) | 데이터 구성 원칙과 원천 유형 |
+| [마이그레이션 재현 준비](docs/reproducibility/migration_readiness.md) | 데이터 재다운로드 목록, 전처리·패키징 절차, 최종 계보 보존 우선순위 |
+| [데이터 재수집 seed](docs/reproducibility/data_reacquisition_seeds.md) | 원본 데이터 provider, dataset id/name, 파일명 seed, 재패키징 seed/rule |
+| [시행착오 로그북](docs/reproducibility/troubleshooting_logbook.md) | 실패·우회·재시작·repair·보고서 정정 기록과 전체 log/note 색인 |
+| [make_llm 비모델 재현 스냅샷](reproducibility/make_llm_nonmodel_snapshot_2026-06-23_0125/README.md) | 모델 가중치와 원자료를 제외한 코드, 설정, 노트, manifest, 로그, 계보 증거 |
 | [학습 요약](docs/training_summary.md) | 사전학습과 사후학습 흐름 |
 | [평가 요약](docs/evaluation_summary.md) | 공개 지표와 내부 생성형 평가 결과 |
 | [공개 지표 해석 참고](docs/public_benchmark_interpretation.md) | 공개 모델 점수와 직접 비교하기 어려운 이유 |

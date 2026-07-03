@@ -1,0 +1,6 @@
+[2026-06-08T11:04:05Z] wrap mode start threshold_gib=64 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-08T11:04:05Z] wrap command=nice -n 10 ionice -c2 -n7 bash -lc echo\ ok\;\ sleep\ 1 
+[2026-06-08T11:04:05Z] launched child_pid=3260315 process_group=3260315
+ok
+[2026-06-08T11:04:05Z] mem_available_gib=191 threshold_gib=64
+[2026-06-08T11:04:10Z] wrap mode finished child_pid=3260315 exit_code=0

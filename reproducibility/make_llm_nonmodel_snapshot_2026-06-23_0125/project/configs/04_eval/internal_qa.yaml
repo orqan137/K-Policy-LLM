@@ -1,0 +1,8 @@
+dataset_root: /DATA/castle/projects/make_llm/data/05_datasets/eval
+output_root: /DATA/castle/projects/make_llm/results/03_evals
+rubric_axes:
+  - accuracy
+  - evidence_grounding
+  - stance_identification
+  - neutrality
+  - uncertainty

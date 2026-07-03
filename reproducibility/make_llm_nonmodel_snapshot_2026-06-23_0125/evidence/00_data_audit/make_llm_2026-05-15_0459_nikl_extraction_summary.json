@@ -1,0 +1,30 @@
+{
+  "run_stamp_utc": "2026-05-15_0459",
+  "manifest": "data/manifests/make_llm_2026-05-15_0459_nikl_extraction_manifest.csv",
+  "note": "notes/make_llm_2026-05-15_0459_nikl_zip_해제_정리.md",
+  "rows": [
+    {
+      "run_stamp_utc": "2026-05-15_0459",
+      "zip_name": "NIKL_NEWSPAPER_v2.0_JSON.zip",
+      "zip_path": "data/00_raw_zips/NIKL_NEWSPAPER_v2.0_JSON.zip",
+      "size_bytes": 4458664875,
+      "zip_sha256": "6a5193eaeb6e8fec04d437b4b1d205bdc3445f57f589899214590e9fdbd640d9",
+      "source_dataset": "nikl_newspaper",
+      "source_type": "news_article",
+      "intended_use": "pretrain_tokenizer",
+      "extract_path": "data/01_extracted/nikl_newspaper/NIKL_NEWSPAPER_v2.0_JSON",
+      "zip_status": "ok",
+      "bad_member": null,
+      "entries": 366,
+      "json_entries": 364,
+      "pdf_entries": 2,
+      "uncompressed_bytes": 16792800696,
+      "extensions": ".json:364;.pdf:2",
+      "sample_json_path": "Ω╡¡δª╜Ω╡¡∞û┤∞¢É ∞ïáδ¼╕ δºÉδ¡ë∞╣ÿ(δ▓ä∞áä 2.0)/NWRW1900000003.json",
+      "extract_status": "extracted",
+      "extracted_files": 366,
+      "skipped_members": 0
+    }
+  ],
+  "skipped": []
+}

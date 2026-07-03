@@ -1,0 +1,4 @@
+[2026-06-09T00:40:48Z] wrap mode start threshold_gib=96 poll_seconds=2 breach_count=3 term_grace_seconds=15
+[2026-06-09T00:40:48Z] wrap command=/bin/bash -n /DATA/castle/projects/make_llm/scripts/resume_v0_0_9_80k_token_pack_after_audit_review.sh 
+[2026-06-09T00:40:48Z] launched child_pid=3277466 process_group=3277466
+[2026-06-09T00:40:48Z] wrap mode finished child_pid=3277466 exit_code=0

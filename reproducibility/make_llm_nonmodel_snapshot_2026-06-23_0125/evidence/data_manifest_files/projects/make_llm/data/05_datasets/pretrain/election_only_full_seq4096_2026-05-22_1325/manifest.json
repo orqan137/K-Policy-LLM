@@ -1,0 +1,55 @@
+{
+  "created_at_utc": "2026-05-22T13:37:39Z",
+  "command": "scripts/pack_pretrain_dataset.py --input-jsonl data/02_clean/election/election_only_pretrain_2026-05-22_1325/train.jsonl --tokenizer data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --output-dir data/05_datasets/pretrain/election_only_full_seq4096_2026-05-22_1325 --seq-len 4096",
+  "input_jsonl": "data/02_clean/election/election_only_pretrain_2026-05-22_1325/train.jsonl",
+  "input_jsonl_sha256": "576252465c3e84de26dcd88017b95d09bf3b844fc61427d15d2d5fad6a462f8c",
+  "tokenizer": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+  "tokenizer_vocab_size": 64000,
+  "special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3
+  },
+  "seq_len": 4096,
+  "max_docs": null,
+  "docs": 6901,
+  "skipped_empty_docs": 0,
+  "tokens": 11300864,
+  "raw_tokens_before_drop": 11303888,
+  "dropped_tail_tokens": 3024,
+  "dropped_tail_ratio": 0.00026751857414015427,
+  "blocks": 2759,
+  "tensor_shape": [
+    2759,
+    4096
+  ],
+  "tensor_dtype": "torch.int64",
+  "source_dataset_docs": {
+    "election_raw_pdf": 6209,
+    "election_raw_xlsx": 692
+  },
+  "source_dataset_tokens": {
+    "election_raw_pdf": 6065779,
+    "election_raw_xlsx": 5238109
+  },
+  "source_type_docs": {
+    "winner_pledge_collection": 971,
+    "party_policy_collection": 833,
+    "turnout_analysis": 3216,
+    "candidate_or_party_pledge_collection": 258,
+    "election_compendium": 931,
+    "turnout_table": 692
+  },
+  "source_type_tokens": {
+    "winner_pledge_collection": 898193,
+    "party_policy_collection": 713513,
+    "turnout_analysis": 3284642,
+    "candidate_or_party_pledge_collection": 232967,
+    "election_compendium": 936464,
+    "turnout_table": 5238109
+  },
+  "output": "data/05_datasets/pretrain/election_only_full_seq4096_2026-05-22_1325",
+  "input_ids_pt": "data/05_datasets/pretrain/election_only_full_seq4096_2026-05-22_1325/input_ids.pt"
+}

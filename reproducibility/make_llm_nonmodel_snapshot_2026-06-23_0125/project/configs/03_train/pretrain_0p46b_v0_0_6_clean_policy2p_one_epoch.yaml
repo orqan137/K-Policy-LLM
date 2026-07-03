@@ -1,0 +1,29 @@
+run_type: pretrain_0p46b_v0_0_6_clean_policy2p_one_epoch
+run_id_prefix: pretrain_0p46b_v0_0_6_clean_policy2p_one_epoch
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_0.46b_1280h_20l_clean.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_350m_policy2p_clean_v0_0_6_2026-05-31_120118
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 85448
+learning_rate: 3.0e-4
+weight_decay: 0.1
+warmup_steps: 1100
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 8544
+eval_every_steps: 8544
+seed: 42
+notes:
+  - Prepared after subagent data/pretrain/eval review; not launched at creation time.
+  - New scratch lineage candidate using clean data, not the full election table/turnout dataset.
+  - Starts from random 0.46B weights; do not resume from v0.0.5 or any older checkpoint.
+  - Data uses phase1 base plus policy-only election blocks at about 2 percent.
+  - Table, turnout, compendium, XLSX, and numeric review artifacts are excluded from pretraining.
+  - Boundary-aligned near-full pass over 85,448 of 85,449 packed blocks at seq_len 4096.
+  - Public eval should monitor overall_avg, but checkpoint selection must also require label-distribution audit.

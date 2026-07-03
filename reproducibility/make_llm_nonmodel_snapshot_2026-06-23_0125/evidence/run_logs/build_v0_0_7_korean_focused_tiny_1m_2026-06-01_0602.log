@@ -1,0 +1,17 @@
+[2026-06-01T06:01:43Z] wrap mode start threshold_gib=32 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-01T06:01:43Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/build_v0_0_7_streaming_pretrain_pack.py --mode official_korean_focused --split train --output-dir data/05_datasets/pretrain/v0_0_7_korean_focused_tiny_1m_2026-06-01_0602 --target-tokens 1000000 --shard-tokens 1048576 --seq-len 4096 --compat-single-pt --sample-decodes 12 
+[2026-06-01T06:01:43Z] launched child_pid=2407476 process_group=2407476
+[2026-06-01T06:01:43Z] mem_available_gib=188 threshold_gib=32
+[2026-06-01T06:01:48Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:01:53Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:01:58Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:02:03Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:02:08Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:02:13Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:02:18Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:02:23Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:02:28Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:02:33Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:02:38Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:02:43Z] mem_available_gib=187 threshold_gib=32
+[2026-06-01T06:02:48Z] wrap mode finished child_pid=2407476 exit_code=0

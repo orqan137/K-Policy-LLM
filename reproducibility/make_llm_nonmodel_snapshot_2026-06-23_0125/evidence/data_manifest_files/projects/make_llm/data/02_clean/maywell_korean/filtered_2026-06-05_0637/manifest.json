@@ -1,0 +1,128 @@
+{
+  "created_at_utc": "2026-06-05T06:43:31Z",
+  "script": "scripts/filter_maywell_korean_staged.py",
+  "command": "scripts/filter_maywell_korean_staged.py --input-dir data/02_clean/maywell_korean/full_2026-06-05_0518 --output-dir data/02_clean/maywell_korean/filtered_2026-06-05_0637",
+  "input_dir": "data/02_clean/maywell_korean/full_2026-06-05_0518",
+  "output_dir": "data/02_clean/maywell_korean/filtered_2026-06-05_0637",
+  "input_manifest": "data/02_clean/maywell_korean/full_2026-06-05_0518/manifest.json",
+  "input_created_at_utc": "2026-06-05T05:38:59.297644+00:00",
+  "filters": {
+    "drop_pii": true,
+    "drop_hh_prompt_mismatch": true,
+    "drop_license_review": false,
+    "drop_mmlu_config": true,
+    "deduplicate_exact_by_kind": true
+  },
+  "summaries": [
+    {
+      "input": "data/02_clean/maywell_korean/full_2026-06-05_0518/pretrain/train.jsonl",
+      "output": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/pretrain/train.jsonl",
+      "kind": "pretrain",
+      "split": "train",
+      "counts": {
+        "records_in": 1088095,
+        "records_out": 1086978,
+        "drop:pii_flag": 1117
+      }
+    },
+    {
+      "input": "data/02_clean/maywell_korean/full_2026-06-05_0518/pretrain/val.jsonl",
+      "output": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/pretrain/val.jsonl",
+      "kind": "pretrain",
+      "split": "val",
+      "counts": {
+        "records_in": 10861,
+        "records_out": 10854,
+        "drop:pii_flag": 7
+      }
+    },
+    {
+      "input": "data/02_clean/maywell_korean/full_2026-06-05_0518/sft/train.jsonl",
+      "output": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/train.jsonl",
+      "kind": "sft",
+      "split": "train",
+      "counts": {
+        "records_in": 2883708,
+        "records_out": 2882228,
+        "drop:exact_duplicate": 906,
+        "drop:pii_flag": 574
+      }
+    },
+    {
+      "input": "data/02_clean/maywell_korean/full_2026-06-05_0518/sft/val.jsonl",
+      "output": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/val.jsonl",
+      "kind": "sft",
+      "split": "val",
+      "counts": {
+        "records_in": 28767,
+        "records_out": 28745,
+        "drop:exact_duplicate": 15,
+        "drop:pii_flag": 7
+      }
+    },
+    {
+      "input": "data/02_clean/maywell_korean/full_2026-06-05_0518/preference/train.jsonl",
+      "output": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference/train.jsonl",
+      "kind": "preference",
+      "split": "train",
+      "counts": {
+        "records_in": 72982,
+        "drop:hh_prompt_mismatch": 15286,
+        "records_out": 57035,
+        "drop:pii_flag": 742
+      }
+    },
+    {
+      "input": "data/02_clean/maywell_korean/full_2026-06-05_0518/preference/val.jsonl",
+      "output": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference/val.jsonl",
+      "kind": "preference",
+      "split": "val",
+      "counts": {
+        "records_in": 750,
+        "drop:hh_prompt_mismatch": 135,
+        "records_out": 612,
+        "drop:pii_flag": 3
+      }
+    }
+  ],
+  "counts": {
+    "pretrain:train:records_in": 1088095,
+    "pretrain:records_in": 1098956,
+    "pretrain:train:records_out": 1086978,
+    "pretrain:records_out": 1097832,
+    "pretrain:train:drop:pii_flag": 1117,
+    "pretrain:drop:pii_flag": 1124,
+    "pretrain:val:records_in": 10861,
+    "pretrain:val:records_out": 10854,
+    "pretrain:val:drop:pii_flag": 7,
+    "sft:train:records_in": 2883708,
+    "sft:records_in": 2912475,
+    "sft:train:records_out": 2882228,
+    "sft:records_out": 2910973,
+    "sft:train:drop:exact_duplicate": 906,
+    "sft:drop:exact_duplicate": 921,
+    "sft:train:drop:pii_flag": 574,
+    "sft:drop:pii_flag": 581,
+    "sft:val:records_in": 28767,
+    "sft:val:records_out": 28745,
+    "sft:val:drop:exact_duplicate": 15,
+    "sft:val:drop:pii_flag": 7,
+    "preference:train:records_in": 72982,
+    "preference:records_in": 73732,
+    "preference:train:drop:hh_prompt_mismatch": 15286,
+    "preference:drop:hh_prompt_mismatch": 15421,
+    "preference:train:records_out": 57035,
+    "preference:records_out": 57647,
+    "preference:train:drop:pii_flag": 742,
+    "preference:drop:pii_flag": 745,
+    "preference:val:records_in": 750,
+    "preference:val:drop:hh_prompt_mismatch": 135,
+    "preference:val:records_out": 612,
+    "preference:val:drop:pii_flag": 3
+  },
+  "notes": [
+    "This is a derived filtered candidate. The original staged Maywell output is preserved.",
+    "Raw text samples are not included in the manifest.",
+    "Rows with license_review_required are kept unless --drop-license-review is used."
+  ]
+}

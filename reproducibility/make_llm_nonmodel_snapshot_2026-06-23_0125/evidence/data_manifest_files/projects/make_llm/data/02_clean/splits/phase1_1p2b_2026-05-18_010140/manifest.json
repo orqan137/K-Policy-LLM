@@ -1,0 +1,5 @@
+{
+  "created_at_utc": "2026-05-18T01:01:40+00:00",
+  "split_policy": "streaming_hash_threshold",
+  "reason": "Avoid full-corpus pre-scan for large NIKL newspaper JSON files."
+}

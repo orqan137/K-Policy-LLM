@@ -1,0 +1,51 @@
+{
+  "created_at_utc": "2026-05-14T07:11:17Z",
+  "command": "scripts/pack_pretrain_dataset.py --input-jsonl data/02_clean/pretrain_text/test_v1/train.jsonl --tokenizer data/04_tokenizer/test_v1/tokenizer.model --output-dir data/05_datasets/pretrain/test_v1 --seq-len 512 --max-docs 64",
+  "input_jsonl": "data/02_clean/pretrain_text/test_v1/train.jsonl",
+  "input_jsonl_sha256": "182705a1938072c41e97659c3252e5635685e2c0717bb67cd04be1bf0ecd8ace",
+  "tokenizer": "data/04_tokenizer/test_v1/tokenizer.model",
+  "tokenizer_sha256": "ffefdc4d1e074b70d02d8b68d493a3830a7d9325e2c41f6a766a51b309299c47",
+  "tokenizer_vocab_size": 8192,
+  "special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3
+  },
+  "seq_len": 512,
+  "max_docs": 64,
+  "docs": 54,
+  "skipped_empty_docs": 0,
+  "tokens": 52736,
+  "raw_tokens_before_drop": 53046,
+  "dropped_tail_tokens": 310,
+  "dropped_tail_ratio": 0.005843984466312257,
+  "blocks": 103,
+  "tensor_shape": [
+    103,
+    512
+  ],
+  "tensor_dtype": "torch.int64",
+  "source_dataset_docs": {
+    "022": 18,
+    "023": 18,
+    "030": 18
+  },
+  "source_dataset_tokens": {
+    "022": 15815,
+    "023": 29054,
+    "030": 8177
+  },
+  "source_type_docs": {
+    "bill_review": 18,
+    "assembly_qa": 18,
+    "general_korean_web": 18
+  },
+  "source_type_tokens": {
+    "bill_review": 15815,
+    "assembly_qa": 29054,
+    "general_korean_web": 8177
+  },
+  "output": "data/05_datasets/pretrain/test_v1",
+  "input_ids_pt": "data/05_datasets/pretrain/test_v1/input_ids.pt"
+}

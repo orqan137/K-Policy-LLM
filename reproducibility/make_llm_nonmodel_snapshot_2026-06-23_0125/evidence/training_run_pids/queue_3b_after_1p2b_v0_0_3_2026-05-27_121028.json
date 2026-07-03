@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-05-27T12:10:28+00:00",
+  "queue_pid": 2169215,
+  "queue_log": "/DATA/castle/projects/make_llm/results/02_training_runs/logs/queue_3b_after_1p2b_v0_0_3_2026-05-27_121028.log",
+  "queue_pid_file": "/DATA/castle/projects/make_llm/results/02_training_runs/pids/queue_3b_after_1p2b_v0_0_3_2026-05-27_121028.pid",
+  "wait_pid": 2163400,
+  "wait_run_dir": "/DATA/castle/projects/make_llm/results/02_training_runs/pretrain_1p2b_v0_0_3_dapt_full_election_earlystop_initweights_2026-05-27_104552",
+  "poll_seconds": 300,
+  "max_summary_wait_seconds": 600,
+  "post_wait_sleep_seconds": 60,
+  "three_b_launcher": "/DATA/castle/projects/make_llm/scripts/launch_pretrain_3b_v0_0_3_scratch_full_election_overnight_guarded.sh",
+  "three_b_max_steps": 7200,
+  "three_b_save_every_steps": 1200,
+  "three_b_stop_after_seconds": 28800,
+  "three_b_eval_max_examples_per_benchmark": 50,
+  "three_b_eval_pair_batch_size": 1,
+  "three_b_min_mem_available_gib": 96
+}

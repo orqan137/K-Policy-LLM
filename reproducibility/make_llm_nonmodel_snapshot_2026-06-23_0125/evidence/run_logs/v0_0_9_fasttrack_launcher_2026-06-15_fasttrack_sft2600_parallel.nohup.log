@@ -1,0 +1,7 @@
+fasttrack_started_at_utc=2026-06-15T04:21:47Z
+log_path=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_fasttrack_from_current_sft_2026-06-15_fasttrack_sft2600_parallel.log
+sft_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00002600
+fast_gpu=1
+fast_dpo_max_steps=3000
+fast_grpo_max_steps=1000
+note=fast-track partial candidate; official full pipeline is separate

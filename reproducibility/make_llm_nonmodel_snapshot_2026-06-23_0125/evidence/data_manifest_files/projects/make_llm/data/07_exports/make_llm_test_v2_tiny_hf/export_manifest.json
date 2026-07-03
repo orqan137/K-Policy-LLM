@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-05-14T07:28:02Z",
+  "checkpoint_dir": "results/02_training_runs/tiny_pretrain_smoke_2026-05-14_072621/checkpoint_final",
+  "tokenizer_dir": "data/04_tokenizer/test_v2",
+  "output_dir": "data/07_exports/make_llm_test_v2_tiny_hf",
+  "format": "hf_transformers_with_sentencepiece",
+  "files": [
+    {
+      "source": "results/02_training_runs/tiny_pretrain_smoke_2026-05-14_072621/checkpoint_final/config.json",
+      "target": "data/07_exports/make_llm_test_v2_tiny_hf/config.json",
+      "sha256": "7ba620f114e4faa9a796b5cc07c0605592f7151a5b0f551e3873a53a8d769a4d",
+      "bytes": 684
+    },
+    {
+      "source": "results/02_training_runs/tiny_pretrain_smoke_2026-05-14_072621/checkpoint_final/generation_config.json",
+      "target": "data/07_exports/make_llm_test_v2_tiny_hf/generation_config.json",
+      "sha256": "5301c4fc9337dc8b6f762ccb2424948b2bf526387a709d73d36f3c2814ec40d8",
+      "bytes": 132
+    },
+    {
+      "source": "results/02_training_runs/tiny_pretrain_smoke_2026-05-14_072621/checkpoint_final/model.safetensors",
+      "target": "data/07_exports/make_llm_test_v2_tiny_hf/model.safetensors",
+      "sha256": "23fa697dabce5d3e183c5a45d280273c3e31ed6445774041e19326dd62662c22",
+      "bytes": 14492216
+    },
+    {
+      "source": "data/04_tokenizer/test_v2/tokenizer.model",
+      "target": "data/07_exports/make_llm_test_v2_tiny_hf/tokenizer.model",
+      "sha256": "0e9d6fbf0d3a9466a6be1f1d6bfadaccacf43a5f1e6e12da0bd986c36885cbae",
+      "bytes": 297650
+    },
+    {
+      "source": "data/04_tokenizer/test_v2/tokenizer.vocab",
+      "target": "data/07_exports/make_llm_test_v2_tiny_hf/tokenizer.vocab",
+      "sha256": "7b7a45d7b24d3da093099dd719168954f92c7dca96930f5b3ad13446c0eed5ea",
+      "bytes": 268250
+    },
+    {
+      "source": "data/04_tokenizer/test_v2/tokenizer.manifest.json",
+      "target": "data/07_exports/make_llm_test_v2_tiny_hf/tokenizer.manifest.json",
+      "sha256": "1c3df4eabff246135a4488a69ab2261ebbbbaca1b77092595615f998cf629077",
+      "bytes": 733
+    },
+    {
+      "source": "data/05_datasets/pretrain/test_v2/manifest.json",
+      "target": "data/07_exports/make_llm_test_v2_tiny_hf/dataset_manifest.json",
+      "sha256": "3e0df42429f0c6766e6643debefb534467454fac65d51c402bcfe0c8a3385454",
+      "bytes": 1522
+    },
+    {
+      "source": "results/00_data_audit/tokenizer_test_v2/audit.json",
+      "target": "data/07_exports/make_llm_test_v2_tiny_hf/tokenizer_audit.json",
+      "sha256": "13a39f68545bcf3191d59cab6b13046282f03cb394c1d5505b923d660b3ef49b",
+      "bytes": 4223
+    }
+  ]
+}

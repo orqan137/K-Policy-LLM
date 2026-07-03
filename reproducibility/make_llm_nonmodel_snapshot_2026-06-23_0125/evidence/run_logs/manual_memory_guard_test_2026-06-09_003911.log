@@ -1,0 +1,4 @@
+[2026-06-09T00:39:11Z] wrap mode start threshold_gib=96 poll_seconds=30 breach_count=3 term_grace_seconds=15
+[2026-06-09T00:39:11Z] wrap command=/bin/true 
+[2026-06-09T00:39:11Z] launched child_pid=3277268 process_group=3277268
+[2026-06-09T00:39:11Z] wrap mode finished child_pid=3277268 exit_code=0

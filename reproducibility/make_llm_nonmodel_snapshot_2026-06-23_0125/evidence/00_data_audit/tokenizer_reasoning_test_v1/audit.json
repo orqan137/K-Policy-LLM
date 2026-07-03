@@ -1,0 +1,281 @@
+{
+  "tokenizer": "data/04_tokenizer/reasoning_test_v1/tokenizer.model",
+  "sample_jsonl": "data/02_clean/pretrain_text/test_v2/train.jsonl",
+  "vocab_size": 16000,
+  "docs": 200,
+  "total_pieces": 112135,
+  "byte_fallback_pieces": 2502,
+  "byte_fallback_ratio": 0.02231239131404111,
+  "unk_pieces": 0,
+  "unk_ratio": 0.0,
+  "special_token_checks": {
+    "<|system|>": {
+      "pieces": [
+        "<|system|>"
+      ],
+      "ids": [
+        4
+      ],
+      "atomic": true
+    },
+    "<|user|>": {
+      "pieces": [
+        "<|user|>"
+      ],
+      "ids": [
+        5
+      ],
+      "atomic": true
+    },
+    "<|assistant|>": {
+      "pieces": [
+        "<|assistant|>"
+      ],
+      "ids": [
+        6
+      ],
+      "atomic": true
+    },
+    "<|end|>": {
+      "pieces": [
+        "<|end|>"
+      ],
+      "ids": [
+        7
+      ],
+      "atomic": true
+    },
+    "<|context|>": {
+      "pieces": [
+        "<|context|>"
+      ],
+      "ids": [
+        8
+      ],
+      "atomic": true
+    },
+    "<|question|>": {
+      "pieces": [
+        "<|question|>"
+      ],
+      "ids": [
+        9
+      ],
+      "atomic": true
+    },
+    "<|answer|>": {
+      "pieces": [
+        "<|answer|>"
+      ],
+      "ids": [
+        10
+      ],
+      "atomic": true
+    },
+    "<|evidence|>": {
+      "pieces": [
+        "<|evidence|>"
+      ],
+      "ids": [
+        11
+      ],
+      "atomic": true
+    },
+    "<|think|>": {
+      "pieces": [
+        "<|think|>"
+      ],
+      "ids": [
+        12
+      ],
+      "atomic": true
+    },
+    "<|final|>": {
+      "pieces": [
+        "<|final|>"
+      ],
+      "ids": [
+        13
+      ],
+      "atomic": true
+    },
+    "<|verify|>": {
+      "pieces": [
+        "<|verify|>"
+      ],
+      "ids": [
+        14
+      ],
+      "atomic": true
+    },
+    "<|claim|>": {
+      "pieces": [
+        "<|claim|>"
+      ],
+      "ids": [
+        15
+      ],
+      "atomic": true
+    },
+    "<|stance|>": {
+      "pieces": [
+        "<|stance|>"
+      ],
+      "ids": [
+        16
+      ],
+      "atomic": true
+    },
+    "<|url|>": {
+      "pieces": [
+        "<|url|>"
+      ],
+      "ids": [
+        17
+      ],
+      "atomic": true
+    },
+    "<|email|>": {
+      "pieces": [
+        "<|email|>"
+      ],
+      "ids": [
+        18
+      ],
+      "atomic": true
+    },
+    "<|phone|>": {
+      "pieces": [
+        "<|phone|>"
+      ],
+      "ids": [
+        19
+      ],
+      "atomic": true
+    },
+    "<|rrn|>": {
+      "pieces": [
+        "<|rrn|>"
+      ],
+      "ids": [
+        20
+      ],
+      "atomic": true
+    },
+    "<|address|>": {
+      "pieces": [
+        "<|address|>"
+      ],
+      "ids": [
+        21
+      ],
+      "atomic": true
+    },
+    "<|person|>": {
+      "pieces": [
+        "<|person|>"
+      ],
+      "ids": [
+        22
+      ],
+      "atomic": true
+    },
+    "<|org|>": {
+      "pieces": [
+        "<|org|>"
+      ],
+      "ids": [
+        23
+      ],
+      "atomic": true
+    }
+  },
+  "normalization_checks": {
+    "제1조의2 ① 국회는 법률안을 심의한다.": {
+      "pieces": [
+        "제",
+        "1",
+        "조의",
+        "2",
+        "▁①",
+        "▁국회는",
+        "▁법률",
+        "안을",
+        "▁심의",
+        "한다",
+        "."
+      ],
+      "decoded": "제1조의2 ① 국회는 법률안을 심의한다.",
+      "roundtrip_equal": true
+    },
+    "㈜한국정책연구원과 ㉠ 항목을 검토했다.": {
+      "pieces": [
+        "<0xE3>",
+        "<0x88>",
+        "<0x9C>",
+        "한국",
+        "정책",
+        "연구",
+        "원과",
+        "▁",
+        "<0xE3>",
+        "<0x89>",
+        "<0xA0>",
+        "▁항목을",
+        "▁검토",
+        "했다",
+        "."
+      ],
+      "decoded": "㈜한국정책연구원과 ㉠ 항목을 검토했다.",
+      "roundtrip_equal": true
+    },
+    "의안번호 2123456, 제409회 제3차 본회의, 2024. 4. 10.": {
+      "pieces": [
+        "의",
+        "안",
+        "번호",
+        "▁2",
+        "12",
+        "3",
+        "45",
+        "6",
+        ",",
+        "▁제",
+        "40",
+        "9",
+        "회",
+        "▁제",
+        "3",
+        "차",
+        "▁본회의",
+        ",",
+        "▁2024",
+        ".",
+        "▁4",
+        ".",
+        "▁10",
+        "."
+      ],
+      "decoded": "의안번호 2123456, 제409회 제3차 본회의, 2024. 4. 10.",
+      "roundtrip_equal": true
+    },
+    "더불어민주당 국민의힘 조국혁신당 법제사법위원회": {
+      "pieces": [
+        "더",
+        "불어",
+        "민주",
+        "당",
+        "▁국민의",
+        "힘",
+        "▁조국",
+        "혁신",
+        "당",
+        "▁법제",
+        "사법",
+        "위원회"
+      ],
+      "decoded": "더불어민주당 국민의힘 조국혁신당 법제사법위원회",
+      "roundtrip_equal": true
+    }
+  }
+}

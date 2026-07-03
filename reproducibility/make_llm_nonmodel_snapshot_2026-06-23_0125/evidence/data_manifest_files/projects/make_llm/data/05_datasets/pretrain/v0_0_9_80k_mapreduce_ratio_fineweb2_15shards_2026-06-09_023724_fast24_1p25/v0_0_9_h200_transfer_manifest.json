@@ -1,0 +1,17 @@
+{
+  "created_at_utc": "2026-06-09T06:38:26Z",
+  "version": "v0.0.9",
+  "tokenizer_dir": "/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211",
+  "tokenizer_model": "/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_manifest": "/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.manifest.json",
+  "model_config": "/DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b_v0_0_9_80k.yaml",
+  "pretrain_pack_dir": "/DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25",
+  "pack_manifest": "/DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25/manifest.json",
+  "validation_report": "/DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25/validation_report_only.json",
+  "tokenizer_pack_gate_audit": "/DATA/castle/projects/make_llm/results/01_data_audits/v0_0_9_80k_tokenizer_2026-06-08_092211/audit_pack_gate.json",
+  "tokenizer_audit_acceptance": "/DATA/castle/projects/make_llm/results/01_data_audits/v0_0_9_80k_tokenizer_2026-06-08_092211/audit_acceptance_after_review.json",
+  "hard_min_packed_tokens": 24000000000,
+  "warn_packed_tokens": 34000000000,
+  "map_workers": 24,
+  "map_chunk_tokens": 16777216
+}

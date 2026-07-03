@@ -1,0 +1,28 @@
+paths:
+  raw_zip_root: /DATA/castle/projects/make_llm/data/00_raw_zips
+  raw_root: /DATA/castle/projects/make_llm/data/01_extracted
+  clean_root: /DATA/castle/projects/make_llm/data/02_clean
+  reviewed_root: /DATA/castle/projects/make_llm/data/03_reviewed
+  manifest_root: /DATA/castle/projects/make_llm/data/manifests
+  pretrain_dataset_root: /DATA/castle/projects/make_llm/data/05_datasets/pretrain
+  sft_dataset_root: /DATA/castle/projects/make_llm/data/05_datasets/sft
+  dpo_dataset_root: /DATA/castle/projects/make_llm/data/05_datasets/dpo
+  eval_dataset_root: /DATA/castle/projects/make_llm/data/05_datasets/eval
+
+source_types:
+  - general_korean
+  - assembly_minutes
+  - local_council_minutes
+  - bill_review
+  - law
+  - policy
+  - pledge
+  - party_policy
+  - political_community
+  - instruction
+
+review_decisions:
+  - approve
+  - reject
+  - revise
+  - needs_discussion

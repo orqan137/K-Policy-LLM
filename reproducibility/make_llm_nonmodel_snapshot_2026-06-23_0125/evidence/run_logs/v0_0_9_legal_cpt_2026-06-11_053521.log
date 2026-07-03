@@ -1,0 +1,160 @@
+run_name=v0_0_9_legal_cpt_2026-06-11_053521
+start_time_utc=2026-06-11T05:35:21Z
+output_dir=/DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_9_legal_cpt_2026-06-11_053521
+log_path=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_legal_cpt_2026-06-11_053521.log
+launch_manifest=/DATA/castle/projects/make_llm/results/run_manifests/v0_0_9_legal_cpt_2026-06-11_053521.launch.json
+
+== free -h ==
+               total        used        free      shared  buff/cache   available
+Mem:           235Gi        43Gi       6.1Gi        21Mi       186Gi       190Gi
+Swap:             0B          0B          0B
+
+== df -h /DATA/castle ==
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        17T  9.4T  6.1T  61% /DATA
+
+== nvidia-smi ==
+0, NVIDIA RTX A6000, 43831 MiB, 49140 MiB, 100 %
+1, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+2, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+3, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+4, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20475 MiB, 0 %
+
+== command ==
+/DATA/castle/envs/make_llm/.venv/bin/python -u /DATA/castle/projects/make_llm/scripts/build_v0_0_9_legal_cpt_pack.py --run-name v0_0_9_legal_cpt_2026-06-11_053521
+
+[2026-06-11T05:35:21Z] wrap mode start threshold_gib=32 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-11T05:35:21Z] wrap command=nice -n 10 ionice -c2 -n7 /DATA/castle/envs/make_llm/.venv/bin/python -u /DATA/castle/projects/make_llm/scripts/build_v0_0_9_legal_cpt_pack.py --run-name v0_0_9_legal_cpt_2026-06-11_053521 
+[2026-06-11T05:35:21Z] launched child_pid=3380594 process_group=3380594
+[2026-06-11T05:35:21Z] mem_available_gib=191 threshold_gib=32
+[2026-06-11T05:35:26Z] mem_available_gib=189 threshold_gib=32
+[2026-06-11T05:35:31Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:35:36Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:35:41Z] mem_available_gib=188 threshold_gib=32
+[2026-06-11T05:35:46Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:35:51Z] mem_available_gib=191 threshold_gib=32
+[2026-06-11T05:35:56Z] mem_available_gib=189 threshold_gib=32
+[2026-06-11T05:36:01Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:36:06Z] mem_available_gib=189 threshold_gib=32
+[2026-06-11T05:36:11Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:36:16Z] mem_available_gib=188 threshold_gib=32
+[2026-06-11T05:36:21Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:36:26Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:36:31Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:36:36Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:36:41Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:36:46Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:36:51Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:36:56Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:01Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:07Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:12Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:17Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:22Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:27Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:32Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:37Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:42Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:47Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:52Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:37:57Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:02Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:07Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:12Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:17Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:22Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:27Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:32Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:37Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:42Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:47Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:52Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:38:57Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:02Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:07Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:12Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:17Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:22Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:27Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:32Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:37Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:42Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:47Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:52Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:39:57Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:02Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:07Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:12Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:17Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:22Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:27Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:32Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:37Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:42Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:47Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:52Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:40:57Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:02Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:07Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:12Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:17Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:22Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:27Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:32Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:37Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:43Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:48Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:53Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:41:58Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:03Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:08Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:13Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:18Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:23Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:28Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:33Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:38Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:43Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:48Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:53Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:42:58Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:03Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:08Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:13Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:18Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:23Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:28Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:33Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:38Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:43Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:48Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:53Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:43:58Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:03Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:08Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:13Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:18Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:23Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:28Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:33Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:38Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:43Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:48Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:53Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:44:58Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:03Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:08Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:13Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:18Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:23Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:28Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:33Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:38Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:43Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:48Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:53Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:45:58Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:46:03Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:46:08Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:46:13Z] mem_available_gib=190 threshold_gib=32
+[2026-06-11T05:46:18Z] wrap mode finished child_pid=3380594 exit_code=143

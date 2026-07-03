@@ -1,0 +1,8 @@
+{
+  "docx": "projects/make_llm/data/과제2_1_보완_논문스타일_v11.docx",
+  "out_dir": "projects/make_llm/results/report_audit/v11_final_2026-06-16_1108",
+  "paragraphs": 306,
+  "tables": 9,
+  "images": 8,
+  "media_dir": "projects/make_llm/results/report_audit/v11_final_2026-06-16_1108/media"
+}

@@ -1,0 +1,113 @@
+[2026-06-13T14:52:58Z] wrap mode start threshold_gib=64 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-13T14:52:58Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/train_reasoning_dpo.py --train-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dpo/train.jsonl --eval-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dpo/val.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --policy-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_cpt_sft_repair64k_adapted_2026-06-12_080927/checkpoint_final --reference-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_cpt_sft_repair64k_adapted_2026-06-12_080927/checkpoint_final --output-root /DATA/castle/projects/make_llm/results/02_training_runs --device cuda:0 --seq-len 1536 --micro-batch-size 1 --gradient-accumulation-steps 8 --learning-rate 5e-6 --weight-decay 0.0 --beta 0.1 --max-steps 1 --max-eval-batches 64 --gradient-checkpointing --run-id-prefix v0_0_8_step190464_repair_dpo_full_adapted --run-type v0_0_8_repair_dpo_full_adapted --seed 42 
+[2026-06-13T14:52:58Z] launched child_pid=3485366 process_group=3485366
+[2026-06-13T14:52:58Z] mem_available_gib=190 threshold_gib=64
+[2026-06-13T14:53:08Z] mem_available_gib=189 threshold_gib=64
+`torch_dtype` is deprecated! Use `dtype` instead!
+[2026-06-13T14:53:18Z] mem_available_gib=189 threshold_gib=64
+{"step": 1, "optimizer_steps": 0, "loss": 0.69140625, "policy_margin": 78.5, "reference_margin": 78.5, "preference_accuracy": 1.0}
+[2026-06-13T14:53:28Z] mem_available_gib=188 threshold_gib=64
+{
+  "run_id": "v0_0_8_step190464_repair_dpo_full_adapted_2026-06-13_145319",
+  "run_type": "v0_0_8_repair_dpo_full_adapted",
+  "device": "cuda:0",
+  "device_name": "NVIDIA RTX 4000 Ada Generation",
+  "dtype": "torch.bfloat16",
+  "seed": 42,
+  "policy_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_cpt_sft_repair64k_adapted_2026-06-12_080927/checkpoint_final",
+  "reference_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_cpt_sft_repair64k_adapted_2026-06-12_080927/checkpoint_final",
+  "model_parameters": 1188153344,
+  "gradient_checkpointing": true,
+  "cuda_visible_devices": "3",
+  "cuda_device_order": "PCI_BUS_ID",
+  "pytorch_cuda_alloc_conf": "expandable_segments:True",
+  "tokenizer": "/DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "tokenizer_vocab_size": 64000,
+  "train_jsonl": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dpo/train.jsonl",
+  "eval_jsonl": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dpo/val.jsonl",
+  "train_examples": 13802,
+  "eval_examples": 1117,
+  "seq_len": 1536,
+  "micro_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "beta": 0.1,
+  "steps": 1,
+  "optimizer_steps": 0,
+  "initial_eval": {
+    "loss": 0.69140625,
+    "preference_accuracy": 0.40625,
+    "policy_margin": -20.828125
+  },
+  "final_eval": {
+    "loss": 0.69140625,
+    "preference_accuracy": 0.40625,
+    "policy_margin": -20.828125
+  },
+  "first_train_loss": 0.69140625,
+  "last_train_loss": 0.69140625,
+  "min_train_loss": 0.69140625,
+  "max_train_loss": 0.69140625,
+  "last_policy_margin": 78.5,
+  "last_reference_margin": 78.5,
+  "peak_gpu_memory_mb": 7496.61328125,
+  "checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_repair_dpo_full_adapted_2026-06-13_145319/checkpoint_final",
+  "skip_save": false
+}
+[2026-06-13T14:53:38Z] wrap mode finished child_pid=3485366 exit_code=0
+[2026-06-13T14:53:38Z] wrap mode start threshold_gib=64 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-13T14:53:38Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/train_grpo_numeric_trl.py --train-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/train.jsonl --eval-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/val.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --policy-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_repair_dpo_full_adapted_2026-06-13_145319/checkpoint_final --output-root /DATA/castle/projects/make_llm/results/02_training_runs --run-id-prefix v0_0_8_step190464_repair_dpo_then_grpo_trl_numeric_adapted --run-type v0_0_8_repair_dpo_then_grpo_trl_numeric_adapted --max-eval-examples 4 --max-steps 1 --per-device-train-batch-size 2 --per-device-eval-batch-size 2 --gradient-accumulation-steps 1 --num-generations 2 --max-prompt-length 512 --max-completion-length 64 --learning-rate 2e-6 --weight-decay 0.0 --beta 0.03 --epsilon 0.2 --loss-type grpo --temperature 0.8 --top-p 0.9 --top-k 50 --repetition-penalty 1.08 --logging-steps 1 --save-steps 0 --bf16 --gradient-checkpointing --seed 42 --max-train-examples 4 
+[2026-06-13T14:53:38Z] launched child_pid=3485572 process_group=3485572
+[2026-06-13T14:53:38Z] mem_available_gib=190 threshold_gib=64
+`torch_dtype` is deprecated! Use `dtype` instead!
+  0%|          | 0/1 [00:00<?, ?it/s]Could not estimate the number of tokens of the input, floating-point operations will not be computed
+100%|██████████| 1/1 [00:01<00:00,  1.47s/it]                                             {'loss': 0.0, 'grad_norm': 0.0869140625, 'learning_rate': 2e-06, 'num_tokens': 316.0, 'completions/mean_length': 28.0, 'completions/min_length': 28.0, 'completions/max_length': 28.0, 'completions/clipped_ratio': 0.5, 'completions/mean_terminated_length': 28.0, 'completions/min_terminated_length': 28.0, 'completions/max_terminated_length': 28.0, 'rewards/numeric_exact_with_unit_reward/mean': 0.8500000238418579, 'rewards/numeric_exact_with_unit_reward/std': 0.0, 'reward': 0.8500000238418579, 'reward_std': 0.0, 'frac_reward_zero_std': 1.0, 'kl': 0.0006661095540039241, 'entropy': 0.4172663986682892, 'clip_ratio/low_mean': 0.0, 'clip_ratio/low_min': 0.0, 'clip_ratio/high_mean': 0.0, 'clip_ratio/high_max': 0.0, 'clip_ratio/region_mean': 0.0, 'step_time': 1.2569377506151795, 'epoch': 0.25}
+100%|██████████| 1/1 [00:01<00:00,  1.47s/it]                                             {'train_runtime': 1.5294, 'train_samples_per_second': 1.308, 'train_steps_per_second': 0.654, 'train_loss': 1.9983286620117724e-05, 'epoch': 0.25}
+100%|██████████| 1/1 [00:01<00:00,  1.47s/it]100%|██████████| 1/1 [00:01<00:00,  1.53s/it]
+[2026-06-13T14:53:48Z] mem_available_gib=186 threshold_gib=64
+{
+  "run_id": "v0_0_8_step190464_repair_dpo_then_grpo_trl_numeric_adapted_2026-06-13_145343",
+  "run_type": "v0_0_8_repair_dpo_then_grpo_trl_numeric_adapted",
+  "algorithm_status": "official_trl_grpo_trainer",
+  "started_at_utc": "2026-06-13T14:53:44Z",
+  "elapsed_seconds": 6.5124945640563965,
+  "policy_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_repair_dpo_full_adapted_2026-06-13_145319/checkpoint_final",
+  "tokenizer": "/DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "tokenizer_vocab_size": 64000,
+  "tokenizer_special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3,
+    "end": 7
+  },
+  "train_jsonl": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/train.jsonl",
+  "eval_jsonl": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/val.jsonl",
+  "train_examples": 4,
+  "eval_examples": 4,
+  "max_steps": 1,
+  "per_device_train_batch_size": 2,
+  "gradient_accumulation_steps": 1,
+  "num_generations": 2,
+  "max_prompt_length": 512,
+  "max_completion_length": 64,
+  "learning_rate": 2e-06,
+  "beta": 0.03,
+  "epsilon": 0.2,
+  "loss_type": "grpo",
+  "bf16": true,
+  "fp16": false,
+  "gradient_checkpointing": true,
+  "cuda_visible_devices": "3",
+  "pytorch_cuda_alloc_conf": "expandable_segments:True",
+  "train_metrics": {
+    "train_runtime": 1.5294,
+    "train_samples_per_second": 1.308,
+    "train_steps_per_second": 0.654,
+    "total_flos": 0.0,
+    "train_loss": 1.9983286620117724e-05
+  },
+  "peak_gpu_memory_mb": 15879.150390625,
+  "checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_repair_dpo_then_grpo_trl_numeric_adapted_2026-06-13_145343/checkpoint_final",
+  "skip_save": false
+}
+[2026-06-13T14:53:59Z] wrap mode finished child_pid=3485572 exit_code=0

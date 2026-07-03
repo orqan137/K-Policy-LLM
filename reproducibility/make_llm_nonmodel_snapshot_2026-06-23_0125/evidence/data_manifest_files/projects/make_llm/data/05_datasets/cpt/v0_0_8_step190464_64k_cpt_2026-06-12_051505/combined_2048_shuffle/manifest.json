@@ -1,0 +1,115 @@
+{
+  "created_at_utc": "2026-06-12T05:15:17Z",
+  "script": "scripts/append_packed_pretrain_dataset.py",
+  "command": "/DATA/castle/projects/make_llm/scripts/append_packed_pretrain_dataset.py --base-dataset /DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/lawbook_2048 --extra-dataset /DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/election_policy_holdin_2048 --output-dir /DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/combined_2048_shuffle --extra-repeat 1 --shuffle-blocks --seed 42",
+  "append_method": "base_all_blocks_plus_extra_repeated_blocks",
+  "seed": 42,
+  "shuffle_blocks": true,
+  "base_dataset": "data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/lawbook_2048",
+  "base_input_ids_sha256": "d30fefc77b65298f8b82419da71f1dd3a799977678826db22a608d3dc346ef08",
+  "base_blocks": 3231,
+  "base_tokens": 6617088,
+  "extra_dataset": "data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/election_policy_holdin_2048",
+  "extra_input_ids_sha256": "be2402fe3a9f728fb89aa2ed0da7e6a14eb26e2de3fa7aad4313b164e8cc090f",
+  "extra_blocks_available": 268,
+  "extra_repeat": 1,
+  "extra_blocks_appended": 268,
+  "extra_tokens_appended": 548864,
+  "extra_ratio_of_final_blocks": 0.07659331,
+  "seq_len": 2048,
+  "blocks": 3499,
+  "tokens": 7165952,
+  "tensor_shape": [
+    3499,
+    2048
+  ],
+  "tensor_dtype": "torch.int64",
+  "base_manifest": {
+    "created_at_utc": "2026-06-12T05:15:13Z",
+    "command": "/DATA/castle/projects/make_llm/scripts/pack_pretrain_dataset.py --input-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_final_source_grounded_dedup_2026-06-12_0500/cpt_lawbook/train.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --output-dir /DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/lawbook_2048 --seq-len 2048",
+    "input_jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_final_source_grounded_dedup_2026-06-12_0500/cpt_lawbook/train.jsonl",
+    "input_jsonl_sha256": "1743de4caa52327ff6653e5f64eef23cacb894ad6132f6c768151bbee7548222",
+    "tokenizer": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+    "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+    "tokenizer_vocab_size": 64000,
+    "special_ids": {
+      "pad": 0,
+      "unk": 1,
+      "bos": 2,
+      "eos": 3
+    },
+    "seq_len": 2048,
+    "max_docs": null,
+    "docs": 2550,
+    "skipped_empty_docs": 0,
+    "tokens": 6617088,
+    "raw_tokens_before_drop": 6618062,
+    "dropped_tail_tokens": 974,
+    "dropped_tail_ratio": 0.00014717299414843802,
+    "blocks": 3231,
+    "tensor_shape": [
+      3231,
+      2048
+    ],
+    "tensor_dtype": "torch.int64",
+    "source_dataset_docs": {
+      "lawbook_pdf_2026-06-11": 2550
+    },
+    "source_dataset_tokens": {
+      "lawbook_pdf_2026-06-11": 6618062
+    },
+    "source_type_docs": {
+      "unknown": 2550
+    },
+    "source_type_tokens": {
+      "unknown": 6618062
+    },
+    "output": "data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/lawbook_2048",
+    "input_ids_pt": "data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/lawbook_2048/input_ids.pt"
+  },
+  "extra_manifest": {
+    "created_at_utc": "2026-06-12T05:15:15Z",
+    "command": "/DATA/castle/projects/make_llm/scripts/pack_pretrain_dataset.py --input-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_final_source_grounded_dedup_2026-06-12_0500/dapt/train.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --output-dir /DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/election_policy_holdin_2048 --seq-len 2048",
+    "input_jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_final_source_grounded_dedup_2026-06-12_0500/dapt/train.jsonl",
+    "input_jsonl_sha256": "535c123e8a9982f1a25f4df2a96e5b060644986f90c29c719dfa09881cbd90de",
+    "tokenizer": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+    "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+    "tokenizer_vocab_size": 64000,
+    "special_ids": {
+      "pad": 0,
+      "unk": 1,
+      "bos": 2,
+      "eos": 3
+    },
+    "seq_len": 2048,
+    "max_docs": null,
+    "docs": 311,
+    "skipped_empty_docs": 0,
+    "tokens": 548864,
+    "raw_tokens_before_drop": 549496,
+    "dropped_tail_tokens": 632,
+    "dropped_tail_ratio": 0.0011501448600171793,
+    "blocks": 268,
+    "tensor_shape": [
+      268,
+      2048
+    ],
+    "tensor_dtype": "torch.int64",
+    "source_dataset_docs": {
+      "election_raw_pdf": 311
+    },
+    "source_dataset_tokens": {
+      "election_raw_pdf": 549496
+    },
+    "source_type_docs": {
+      "unknown": 311
+    },
+    "source_type_tokens": {
+      "unknown": 549496
+    },
+    "output": "data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/election_policy_holdin_2048",
+    "input_ids_pt": "data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/election_policy_holdin_2048/input_ids.pt"
+  },
+  "output": "data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/combined_2048_shuffle",
+  "input_ids_pt": "data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/combined_2048_shuffle/input_ids.pt"
+}

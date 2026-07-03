@@ -1,0 +1,9 @@
+52K	/DATA/castle/projects/make_llm/plans
+84K	/DATA/castle/projects/make_llm/code
+372K	/DATA/castle/projects/make_llm/configs
+2.0M	/DATA/castle/projects/make_llm/notes
+4.5M	/DATA/castle/projects/make_llm/scripts
+1.4G	/DATA/castle/projects/make_llm/source
+1.1T	/DATA/castle/projects/make_llm/data
+1.7T	/DATA/castle/projects/make_llm/results
+2.8T	/DATA/castle/projects/make_llm

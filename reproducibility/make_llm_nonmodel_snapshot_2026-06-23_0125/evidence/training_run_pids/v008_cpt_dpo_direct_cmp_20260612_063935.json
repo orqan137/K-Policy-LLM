@@ -1,0 +1,8 @@
+{
+  "session": "v008_cpt_dpo_direct_cmp_20260612_063935",
+  "stage": "CPT->DPO_direct",
+  "cuda_visible_devices": "4",
+  "script": "/DATA/castle/projects/make_llm/scripts/run_v0_0_8_cpt_direct_dpo_rtx_compare.sh",
+  "log": "/DATA/castle/projects/make_llm/results/02_training_runs/logs/v008_cpt_dpo_direct_cmp_20260612_063935.log",
+  "started_utc": "2026-06-12T06:39:35Z"
+}

@@ -1,0 +1,4 @@
+{"event":"mapreduce_pack_start","created_at_utc":"2026-06-09T02:37:24Z","fineweb2_files":15,"vocab_size":80000,"target_tokens":35500000000,"workers":24,"map_chunk_tokens":16777216,"map_cap_oversample":1.25,"fineweb2_map_cap_oversample":1.25}
+{"event":"mapreduce_token_pack_done","finished_at_utc":"2026-06-09T06:38:25Z","pack_dir":"/DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25"}
+{"event":"mapreduce_validation_done","finished_at_utc":"2026-06-09T06:38:26Z","validation":"/DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25/validation_report_only.json"}
+{"event": "mapreduce_packed_token_warning_check", "packed_tokens": 31209664512, "warn_packed_tokens": 34000000000, "status": "warn", "warning": "packed_tokens_below_34b_goal_not_hard_fail"}

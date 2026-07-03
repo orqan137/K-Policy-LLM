@@ -1,0 +1,140 @@
+{
+  "results": [
+    {
+      "created_at_utc": "2026-05-15T05:39:47Z",
+      "source_dataset": "korea_policy_rss",
+      "run_id": "2026-05-15_053937",
+      "raw_dir": "data/00_raw_external/korea_policy_rss/2026-05-15_053937",
+      "output_path": "data/01_extracted/external/korea_policy_rss/2026-05-15_053937/records.jsonl",
+      "feeds": [
+        {
+          "feed_id": "policy",
+          "url": "https://www.korea.kr/rss/policy.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "pressrelease",
+          "url": "https://www.korea.kr/rss/pressrelease.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "fact",
+          "url": "https://www.korea.kr/rss/fact.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "ebriefing",
+          "url": "https://www.korea.kr/rss/ebriefing.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "cabinet",
+          "url": "https://www.korea.kr/rss/cabinet.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "speech",
+          "url": "https://www.korea.kr/rss/speech.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "expdoc",
+          "url": "https://www.korea.kr/rss/expdoc.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "dept_opm",
+          "url": "https://www.korea.kr/rss/dept_opm.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "dept_moef",
+          "url": "https://www.korea.kr/rss/dept_moef.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "dept_mois",
+          "url": "https://www.korea.kr/rss/dept_mois.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "dept_moj",
+          "url": "https://www.korea.kr/rss/dept_moj.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "dept_moleg",
+          "url": "https://www.korea.kr/rss/dept_moleg.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "dept_molit",
+          "url": "https://www.korea.kr/rss/dept_molit.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "dept_moel",
+          "url": "https://www.korea.kr/rss/dept_moel.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "dept_mw",
+          "url": "https://www.korea.kr/rss/dept_mw.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        },
+        {
+          "feed_id": "dept_fsc",
+          "url": "https://www.korea.kr/rss/dept_fsc.xml",
+          "status": "ok",
+          "items": 50,
+          "error": null
+        }
+      ],
+      "records": 762,
+      "usage_note": "Candidate pretraining source after dedup/split; not for benchmark evaluation."
+    },
+    {
+      "created_at_utc": "2026-05-15T05:39:47Z",
+      "source_dataset": "law_open_api_seed",
+      "status": "skipped_missing_oc_key",
+      "required_env": [
+        "LAW_OPEN_API_OC",
+        "LAW_GO_KR_OC",
+        "LAW_API_OC"
+      ],
+      "raw_dir": "data/00_raw_external/law_open_api_seed/2026-05-15_053947",
+      "output_path": null,
+      "records": 0
+    }
+  ]
+}

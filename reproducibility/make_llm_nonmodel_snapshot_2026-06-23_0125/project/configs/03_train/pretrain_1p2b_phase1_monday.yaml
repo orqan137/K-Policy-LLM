@@ -1,0 +1,25 @@
+run_type: pretrain_1p2b_phase1_monday
+run_id_prefix: pretrain_1p2b_phase1_monday
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_350m
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 85449
+learning_rate: 2.0e-4
+weight_decay: 0.1
+warmup_steps: 200
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 10000
+eval_every_steps: 10000
+seed: 42
+notes:
+  - Phase-1 actual pretraining segment for Monday checkpoint review.
+  - Target packed data: about 350M tokens, train split only, weighted domain oversampling.
+  - FlashAttention package is unavailable in the current env, so this is an HF/PyTorch attention backend run.

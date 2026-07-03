@@ -1,0 +1,39 @@
+{
+  "created_at_utc": "2026-06-05T05:35:37Z",
+  "finished_at_utc": "2026-06-05T05:35:37Z",
+  "elapsed_seconds": 0.411993,
+  "script": "scripts/prepare_029_purchased_books.py",
+  "command": "scripts/prepare_029_purchased_books.py --output-dir data/02_clean/purchased_books_029/smoke_2026-06-05_0534 --max-paragraphs 1000 --write-sft-normalization",
+  "env_path": "/DATA/castle/envs/make_llm/.venv",
+  "root": "/DATA/castle/projects/make_llm/data/029.대규모 구매도서 기반 한국어 말뭉치 데이터",
+  "output_dir": "data/02_clean/purchased_books_029/smoke_2026-06-05_0534",
+  "write_sft_normalization": true,
+  "limits": {
+    "min_pretrain_chars": 80,
+    "min_prompt_chars": 5,
+    "min_completion_chars": 5,
+    "max_text_members": null,
+    "max_paragraphs": 1000
+  },
+  "counts": {
+    "zip:train:label": 1,
+    "text_members_seen": 1,
+    "paragraphs_seen": 1000,
+    "pretrain_train": 530,
+    "drop_pretrain:too_short": 470,
+    "sft_train": 234,
+    "stopped_after_max_paragraphs": 1
+  },
+  "outputs": {
+    "pretrain_train": "pretrain/train.jsonl",
+    "pretrain_val": "pretrain/val.jsonl",
+    "sft_train": "sft_text_normalization/train.jsonl",
+    "sft_val": "sft_text_normalization/val.jsonl"
+  },
+  "notes": [
+    "Label JSON files are the primary source for cleaned pretraining text.",
+    "Raw TSV files are retained for provenance/audit and are not duplicated into pretrain output.",
+    "SFT text-normalization candidates are separated from pretrain outputs.",
+    "Public export must not include raw text or raw JSONL outputs."
+  ]
+}

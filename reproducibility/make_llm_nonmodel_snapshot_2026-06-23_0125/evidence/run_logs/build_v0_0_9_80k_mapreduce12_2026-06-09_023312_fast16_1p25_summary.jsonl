@@ -1,0 +1,1 @@
+{"event":"mapreduce_pack_start","created_at_utc":"2026-06-09T02:33:12Z","fineweb2_files":15,"vocab_size":80000,"target_tokens":35500000000,"workers":16,"map_chunk_tokens":16777216,"map_cap_oversample":1.25,"fineweb2_map_cap_oversample":1.25}

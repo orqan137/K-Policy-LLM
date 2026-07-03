@@ -1,0 +1,39 @@
+run_type: pretrain_1p2b_v0_0_8_14shard_official_flash_compile_max_autotune_nocg_b4_accum3
+run_id_prefix: pretrain_1p2b_v0_0_8_14shard_official_flash_compile_max_autotune_nocg_b4_accum3
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_8_single_ratio_fineweb2_14shards_2026-06-06_1605
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 4
+gradient_accumulation_steps: 3
+max_steps: 2073729
+max_optimizer_steps_override: 691243
+learning_rate: 2.0e-4
+weight_decay: 0.1
+warmup_steps: 1500
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: false
+flash_attention: true
+attention_backend: flash_attention_2
+optimizer_fused: true
+allow_tf32: true
+float32_matmul_precision: high
+torch_compile: true
+torch_compile_mode: max-autotune-no-cudagraphs
+packing: true
+save_every_steps: 6144
+eval_every_steps: 6144
+log_every_steps: 10
+loss_chunk_tokens: 256
+seed: 42
+notes:
+  - Official v0.0.8 scratch pretraining config for the 14-shard validated pack, time-priority b4 accum3 variant.
+  - Dataset packed_tokens is 33,976,008,704; max_steps covers 33,975,975,936 tokens with micro_batch_size 4.
+  - Uses FlashAttention2, torch.compile max-autotune-no-cudagraphs, fused AdamW, bf16, TF32 matmul, and packed 4096-token shards for A6000 speed.
+  - A6000 smoke on 2026-06-08 passed: peak_gpu_memory_mb about 41,037.62 and steady step10-to-step60 throughput about 8.96k tokens/s.
+  - Compared with b3 accum3, effective tokens per optimizer update changes from 36,864 to 49,152.
+  - warmup_steps is 1,500 so warmup tokens stay close to the b3 config's 2,000-step warmup by token count.
+  - save_every_steps is 6,144 so recovery checkpoints remain about every 100.66M tokens.
+  - This config intentionally has no stop_after_seconds cap.

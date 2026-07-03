@@ -1,0 +1,19 @@
+{
+  "run_stamp": "v009_audited_train_noeval_2026-06-15_0718",
+  "stage": "v0.0.9_audited_posttrain_from_completed_cpt",
+  "project": "/DATA/castle/projects/make_llm",
+  "canonical_env": "/DATA/castle/envs/make_llm/.venv/bin/python",
+  "start_time_utc": "2026-06-15T07:17:23Z",
+  "cpt_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/pretrain_1p2b_v0_0_9_targeted_clean_cpt_initweights_2026-06-15_063552/checkpoint_final",
+  "tokenizer": "/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "model_config": "/DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b_v0_0_9_80k.yaml",
+  "posttrain_pack": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_regen_posttrain_20260615_0631_audited",
+  "target_eval_dir": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v009_regen_posttrain_20260615_0631_audited/target_eval",
+  "pipeline_log": "/DATA/castle/projects/make_llm/results/run_logs/v009_audited_posttrain_from_sft_v009_audited_train_noeval_2026-06-15_0718.log",
+  "memory_guard_log": "/DATA/castle/projects/make_llm/results/run_logs/v009_audited_posttrain_from_sft_v009_audited_train_noeval_2026-06-15_0718.memory_guard.log",
+  "output_root": "/DATA/castle/projects/make_llm/results/02_training_runs",
+  "eval_root": "/DATA/castle/projects/make_llm/results/03_evals/target_posttrain_tasks",
+  "cuda_visible_devices": "0",
+  "scope": "/DATA/castle only",
+  "method": "resume completed CPT checkpoint -> SFT -> target_eval -> DPO -> target_eval -> optional GRPO numeric -> target_eval"
+}

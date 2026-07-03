@@ -1,0 +1,82 @@
+[
+  {
+    "type": "image",
+    "index": 1,
+    "rid": "rId8",
+    "target": "media/image1.png",
+    "file": "/DATA/castle/projects/make_llm/results/report_audit/v10_final_2026-06-16_1055/media/image1.png",
+    "width": 742,
+    "height": 548,
+    "mode": "RGBA"
+  },
+  {
+    "type": "image",
+    "index": 2,
+    "rid": "rId9",
+    "target": "media/image2.png",
+    "file": "/DATA/castle/projects/make_llm/results/report_audit/v10_final_2026-06-16_1055/media/image2.png",
+    "width": 747,
+    "height": 551,
+    "mode": "RGBA"
+  },
+  {
+    "type": "image",
+    "index": 3,
+    "rid": "rId10",
+    "target": "media/image3.png",
+    "file": "/DATA/castle/projects/make_llm/results/report_audit/v10_final_2026-06-16_1055/media/image3.png",
+    "width": 1864,
+    "height": 899,
+    "mode": "RGBA"
+  },
+  {
+    "type": "image",
+    "index": 4,
+    "rid": "rId11",
+    "target": "media/image4.png",
+    "file": "/DATA/castle/projects/make_llm/results/report_audit/v10_final_2026-06-16_1055/media/image4.png",
+    "width": 2141,
+    "height": 956,
+    "mode": "RGBA"
+  },
+  {
+    "type": "image",
+    "index": 5,
+    "rid": "rId12",
+    "target": "media/image5.png",
+    "file": "/DATA/castle/projects/make_llm/results/report_audit/v10_final_2026-06-16_1055/media/image5.png",
+    "width": 2141,
+    "height": 956,
+    "mode": "RGBA"
+  },
+  {
+    "type": "image",
+    "index": 6,
+    "rid": "rId13",
+    "target": "media/image6.png",
+    "file": "/DATA/castle/projects/make_llm/results/report_audit/v10_final_2026-06-16_1055/media/image6.png",
+    "width": 2141,
+    "height": 956,
+    "mode": "RGBA"
+  },
+  {
+    "type": "image",
+    "index": 7,
+    "rid": "rId14",
+    "target": "media/image7.png",
+    "file": "/DATA/castle/projects/make_llm/results/report_audit/v10_final_2026-06-16_1055/media/image7.png",
+    "width": 2793,
+    "height": 1232,
+    "mode": "RGBA"
+  },
+  {
+    "type": "image",
+    "index": 8,
+    "rid": "rId15",
+    "target": "media/image8.png",
+    "file": "/DATA/castle/projects/make_llm/results/report_audit/v10_final_2026-06-16_1055/media/image8.png",
+    "width": 1672,
+    "height": 821,
+    "mode": "RGBA"
+  }
+]

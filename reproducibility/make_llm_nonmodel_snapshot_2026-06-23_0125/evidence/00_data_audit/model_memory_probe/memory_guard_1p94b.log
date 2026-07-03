@@ -1,0 +1,36 @@
+[2026-05-14T08:04:34Z] wrap mode start threshold_gib=96 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-05-14T08:04:34Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/probe_model_memory.py --model-config configs/02_model/make_llm_1.94b_48l_probe.yaml --seq-len 4096 --batch-size 1 --dtype bf16 --backward --optimizer adamw --gradient-checkpointing --output results/00_data_audit/model_memory_probe/1p94b_48l_seq4096_backward_gc_adamw.json 
+[2026-05-14T08:04:34Z] launched child_pid=1811195 process_group=1811195
+[2026-05-14T08:04:34Z] mem_available_gib=197 threshold_gib=96
+[2026-05-14T08:04:39Z] mem_available_gib=197 threshold_gib=96
+[2026-05-14T08:04:44Z] mem_available_gib=196 threshold_gib=96
+[2026-05-14T08:04:49Z] mem_available_gib=197 threshold_gib=96
+[2026-05-14T08:04:54Z] mem_available_gib=196 threshold_gib=96
+[2026-05-14T08:04:59Z] mem_available_gib=193 threshold_gib=96
+[2026-05-14T08:05:04Z] mem_available_gib=189 threshold_gib=96
+[2026-05-14T08:05:09Z] mem_available_gib=189 threshold_gib=96
+[2026-05-14T08:05:14Z] mem_available_gib=189 threshold_gib=96
+[2026-05-14T08:05:19Z] mem_available_gib=194 threshold_gib=96
+{
+  "created_at_utc": "2026-05-14T08:05:20Z",
+  "model_config": "configs/02_model/make_llm_1.94b_48l_probe.yaml",
+  "params": 1943209984,
+  "params_b": 1.943209984,
+  "batch_size": 1,
+  "seq_len": 4096,
+  "vocab_size": 64000,
+  "dtype": "bf16",
+  "device": "cuda:0",
+  "backward": true,
+  "optimizer": "adamw",
+  "gradient_checkpointing": true,
+  "loss": 11.457226753234863,
+  "init_seconds": 23.388216257095337,
+  "step_seconds": 3.1181628704071045,
+  "tokens_per_second": 1313.593987944969,
+  "memory_gib": {
+    "peak_after_init": 3.619541645050049,
+    "peak_total": 18.619343757629395
+  }
+}
+[2026-05-14T08:05:24Z] wrap mode finished child_pid=1811195 exit_code=0

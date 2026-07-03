@@ -1,0 +1,29 @@
+{
+  "created_at_utc": "2026-05-21T07:53:20Z",
+  "script": "scripts/export_heuristic_dpo.py",
+  "sft_dir": "data/05_datasets/sft/reasoning_full_v1",
+  "output_dir": "data/05_datasets/dpo/heuristic_preference_v1",
+  "schema_version": "heuristic_preference_dpo_v1",
+  "splits": {
+    "train": {
+      "examples": 358,
+      "source:022": 180,
+      "task:bill_review_reasoning": 180,
+      "source:023": 178,
+      "task:assembly_qa_reasoning": 178
+    },
+    "val": {
+      "examples": 21,
+      "source:022": 10,
+      "task:bill_review_reasoning": 10,
+      "source:023": 11,
+      "task:assembly_qa_reasoning": 11
+    }
+  },
+  "notes": [
+    "This is a first DPO training-process dataset, not human or teacher preference data.",
+    "Chosen completions come from reasoning_full_v1 SFT targets.",
+    "Rejected completions are heuristic groundedness-degraded responses.",
+    "Do not report this as a human-preference DPO result."
+  ]
+}

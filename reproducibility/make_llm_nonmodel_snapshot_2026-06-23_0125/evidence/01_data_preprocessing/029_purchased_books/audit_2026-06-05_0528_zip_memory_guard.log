@@ -1,0 +1,88 @@
+[2026-06-05T05:27:29Z] wrap mode start threshold_gib=96 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-05T05:27:29Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/audit_029_purchased_books.py --output-dir results/01_data_preprocessing/029_purchased_books/audit_2026-06-05_0528_zip --stability-wait-seconds 0 --test-zips 
+[2026-06-05T05:27:29Z] launched child_pid=2560987 process_group=2560987
+[2026-06-05T05:27:29Z] mem_available_gib=189 threshold_gib=96
+[2026-06-05T05:27:34Z] mem_available_gib=189 threshold_gib=96
+[2026-06-05T05:27:39Z] mem_available_gib=189 threshold_gib=96
+[2026-06-05T05:27:44Z] mem_available_gib=189 threshold_gib=96
+[2026-06-05T05:27:49Z] mem_available_gib=189 threshold_gib=96
+[2026-06-05T05:27:54Z] mem_available_gib=189 threshold_gib=96
+[2026-06-05T05:27:59Z] mem_available_gib=189 threshold_gib=96
+[2026-06-05T05:28:04Z] mem_available_gib=189 threshold_gib=96
+[2026-06-05T05:28:09Z] mem_available_gib=189 threshold_gib=96
+[2026-06-05T05:28:14Z] mem_available_gib=190 threshold_gib=96
+[2026-06-05T05:28:19Z] mem_available_gib=190 threshold_gib=96
+[2026-06-05T05:28:24Z] mem_available_gib=192 threshold_gib=96
+[2026-06-05T05:28:29Z] mem_available_gib=192 threshold_gib=96
+[2026-06-05T05:28:34Z] mem_available_gib=192 threshold_gib=96
+[2026-06-05T05:28:39Z] mem_available_gib=192 threshold_gib=96
+[2026-06-05T05:28:45Z] mem_available_gib=192 threshold_gib=96
+[2026-06-05T05:28:50Z] mem_available_gib=192 threshold_gib=96
+[2026-06-05T05:28:55Z] mem_available_gib=192 threshold_gib=96
+[2026-06-05T05:29:00Z] mem_available_gib=192 threshold_gib=96
+[2026-06-05T05:29:05Z] mem_available_gib=192 threshold_gib=96
+[2026-06-05T05:29:10Z] mem_available_gib=192 threshold_gib=96
+[2026-06-05T05:29:15Z] mem_available_gib=193 threshold_gib=96
+[2026-06-05T05:29:20Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:29:25Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:29:30Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:29:35Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:29:40Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:29:45Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:29:50Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:29:55Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:00Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:05Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:10Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:15Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:20Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:25Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:30Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:35Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:40Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:45Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:50Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:30:55Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:00Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:05Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:10Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:15Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:20Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:25Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:30Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:35Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:40Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:45Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:50Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:31:55Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:32:00Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:32:05Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:32:10Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:32:15Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:32:20Z] mem_available_gib=191 threshold_gib=96
+[2026-06-05T05:32:25Z] mem_available_gib=191 threshold_gib=96
+{
+  "output_dir": "results/01_data_preprocessing/029_purchased_books/audit_2026-06-05_0528_zip",
+  "upload_stable": true,
+  "zip_summary": {
+    "tested_zips": 158,
+    "status_counts": {
+      "pass": 158
+    },
+    "member_extensions_by_bucket": {
+      "train:label": {
+        ".json": 5276
+      },
+      "train:source": {
+        ".tsv": 112
+      },
+      "validation:label": {
+        ".json": 698
+      },
+      "validation:source": {
+        ".tsv": 39
+      }
+    }
+  }
+}
+[2026-06-05T05:32:30Z] wrap mode finished child_pid=2560987 exit_code=0

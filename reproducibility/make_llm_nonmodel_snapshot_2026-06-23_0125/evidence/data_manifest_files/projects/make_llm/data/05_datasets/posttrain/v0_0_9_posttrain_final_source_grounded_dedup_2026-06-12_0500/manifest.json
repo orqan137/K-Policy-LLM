@@ -1,0 +1,249 @@
+{
+  "augmentation_counts": {
+    "assembly_023": {
+      "dpo/train": 1500,
+      "dpo/val": 150,
+      "sft/eval": 350,
+      "sft/train": 3500,
+      "sft/val": 350
+    },
+    "bill_review": {
+      "dpo/train": 1500,
+      "dpo/val": 200,
+      "sft/eval": 300,
+      "sft/train": 2500,
+      "sft/val": 300
+    },
+    "nikl_assembly_summary": {
+      "sft/train": 800
+    },
+    "policy_comparison": {
+      "dpo/train": 2000,
+      "dpo/val": 200,
+      "sft/eval": 100,
+      "sft/train": 2000,
+      "sft/val": 200
+    },
+    "short_qa": {
+      "sft/eval": 350,
+      "sft/train": 4200,
+      "sft/val": 350
+    }
+  },
+  "base_counts_before_append": {
+    "cpt_lawbook": {
+      "train": 2550,
+      "val": 141
+    },
+    "dapt": {
+      "train": 311,
+      "val": 34
+    },
+    "dpo": {
+      "train": 7671,
+      "val": 419
+    },
+    "grpo_numeric": {
+      "eval": 750,
+      "train": 4665,
+      "val": 778
+    },
+    "ppo_grounded": {
+      "eval": 139,
+      "train": 2549,
+      "val": 141
+    },
+    "sft": {
+      "eval": 2201,
+      "train": 28080,
+      "val": 3204
+    }
+  },
+  "base_dataset_id": "v0_0_9_lawbook_posttrain_suite_style_spacingfix2_2026-06-11_063212",
+  "base_gate_required": true,
+  "base_pack": "data/05_datasets/posttrain/v0_0_9_lawbook_posttrain_suite_style_spacingfix2_2026-06-11_063212",
+  "created_at": "2026-06-12T04:52:53Z",
+  "dataset_id": "v0_0_9_posttrain_final_source_grounded_dedup_2026-06-12_0500",
+  "design_judgment": {
+    "legal_synthetic_valid": true,
+    "limitations": [
+      "Policy comparison source family may overlap with pretraining text where exact no-overlap would leave too few party-policy rows.",
+      "Generated DPO rejections are heuristic negatives, not human preference labels.",
+      "Bill-review answers do not assert final legislative status.",
+      "023/NIKL assembly source families overlap with pretraining and are therefore documented as behavior-shaping posttraining transformations; only 023 val-derived rows are used for posttrain val/eval."
+    ],
+    "reason": "Generated examples are extractive or metadata-grounded. They teach answer format, comparison, evidence citation, and uncertainty boundaries rather than inventing legal conclusions."
+  },
+  "final_cleanup": {
+    "created_at": "2026-06-12T04:52:55Z",
+    "policy": "drop later duplicate rows by whitespace-insensitive exact visible-content hash within each jsonl file",
+    "removed_rows": {
+      "grpo_numeric/train.jsonl": [
+        {
+          "example_id": "grpo_numeric:turnout_numeric_qa:ed3817755bf04521",
+          "line": 3608,
+          "source_group": "domain_numeric_turnout",
+          "task_type": "turnout_numeric_difference"
+        },
+        {
+          "example_id": "grpo_numeric:turnout_numeric_qa:b93bac44f935cff9",
+          "line": 4596,
+          "source_group": "domain_numeric_turnout",
+          "task_type": "turnout_numeric_difference"
+        }
+      ],
+      "sft/train.jsonl": [
+        {
+          "example_id": "sft:numeric:turnout_numeric_qa:76f34dd199ae0e26",
+          "line": 13455,
+          "source_group": "domain_numeric_turnout",
+          "task_type": "turnout_numeric_difference"
+        },
+        {
+          "example_id": "sft:numeric:turnout_numeric_qa:ed3817755bf04521",
+          "line": 18633,
+          "source_group": "domain_numeric_turnout",
+          "task_type": "turnout_numeric_difference"
+        }
+      ]
+    },
+    "removed_total": 4,
+    "source_pack": "data/05_datasets/posttrain/v0_0_9_posttrain_augmented_source_grounded_2026-06-12_042253",
+    "terminology_note": "cpt_lawbook and dapt directories are both CPT source buckets; dapt is not reported as a separate training method."
+  },
+  "final_counts": {
+    "cpt_lawbook": {
+      "train": 2550,
+      "val": 141
+    },
+    "dapt": {
+      "train": 311,
+      "val": 34
+    },
+    "dpo": {
+      "train": 12671,
+      "val": 969
+    },
+    "grpo_numeric": {
+      "eval": 750,
+      "train": 4663,
+      "val": 778
+    },
+    "ppo_grounded": {
+      "eval": 139,
+      "train": 2549,
+      "val": 141
+    },
+    "sft": {
+      "eval": 3301,
+      "train": 41078,
+      "val": 4404
+    }
+  },
+  "generation_audit": {
+    "assembly_023": {
+      "kept:dpo/train": 1500,
+      "kept:dpo/val": 150,
+      "kept:sft/eval": 350,
+      "kept:sft/train": 3500,
+      "kept:sft/val": 350
+    },
+    "assembly_023_records_loaded": 15500,
+    "bill_records_loaded": 12000,
+    "bill_review": {
+      "drop_duplicate_content": 37,
+      "drop_no_evidence": 31,
+      "kept:dpo/train": 1500,
+      "kept:dpo/val": 200,
+      "kept:sft/eval": 300,
+      "kept:sft/train": 2500,
+      "kept:sft/val": 300
+    },
+    "election_policy_overlap_audit": {
+      "eligible_rows": 1052,
+      "exact_text_overlap_heldout_eval": 0,
+      "exact_text_overlap_pretrain_train": 1001,
+      "judgment": "Policy comparison rows intentionally use train-split election policy source family. Most rows overlap exact pretraining text, so they are documented as instruction/preference transformations rather than no-overlap factual eval data.",
+      "non_overlap_with_pretrain_train": 51
+    },
+    "election_rows_loaded": 1052,
+    "lawbook_cpt_rows_loaded": 2691,
+    "lawbook_short_qa": {
+      "kept:sft/eval": 200,
+      "kept:sft/train": 3000,
+      "kept:sft/val": 200
+    },
+    "nikl_assembly_summary": {
+      "kept:sft/train": 800
+    },
+    "nikl_assembly_summary_records_loaded": 800,
+    "policy_comparison": {
+      "kept:dpo/train": 2000,
+      "kept:dpo/val": 200,
+      "kept:sft/eval": 100,
+      "kept:sft/train": 2000,
+      "kept:sft/val": 200
+    },
+    "short_qa": {
+      "drop_missing_billNum": 5,
+      "kept:sft/eval": 150,
+      "kept:sft/train": 1200,
+      "kept:sft/val": 150
+    }
+  },
+  "input_fingerprints": {
+    "assembly_023_train_label_dir": {
+      "path": "data/01_extracted/023/train/label",
+      "records_loaded": 12000
+    },
+    "assembly_023_val_label_dir": {
+      "path": "data/01_extracted/023/val/label",
+      "records_loaded": 3500
+    },
+    "base_pack_manifest": {
+      "path": "data/05_datasets/posttrain/v0_0_9_lawbook_posttrain_suite_style_spacingfix2_2026-06-11_063212/manifest.json",
+      "size_bytes": 13919
+    },
+    "bill_sublabel_dir": {
+      "file_count_sampled": 12000,
+      "path": "data/01_extracted/022/sublabel/SbL"
+    },
+    "election_rag": {
+      "path": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/rag_chunks.jsonl",
+      "size_bytes": 31585349
+    },
+    "nikl_assembly_summary_dir": {
+      "path": "data/01_extracted/nikl_assembly_summary",
+      "records_loaded": 800
+    }
+  },
+  "output_dir": "data/05_datasets/posttrain/v0_0_9_posttrain_final_source_grounded_dedup_2026-06-12_0500",
+  "schema_label": "v0_0_9_augmented_source_grounded",
+  "source_inputs": {
+    "assembly_023_train_label": "data/01_extracted/023/train/label",
+    "assembly_023_val_label": "data/01_extracted/023/val/label",
+    "bill_sublabel_dir": "data/01_extracted/022/sublabel/SbL",
+    "election_rag": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/rag_chunks.jsonl",
+    "nikl_assembly_summary_dir": "data/01_extracted/nikl_assembly_summary"
+  },
+  "status": "pass",
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_vocab_size": 80000,
+  "trainable_files": {
+    "cpt_lawbook/train.jsonl": true,
+    "cpt_lawbook/val.jsonl": false,
+    "dapt/train.jsonl": true,
+    "dapt/val.jsonl": false,
+    "dpo/train.jsonl": true,
+    "dpo/val.jsonl": false,
+    "grpo_numeric/eval.jsonl": false,
+    "grpo_numeric/train.jsonl": true,
+    "grpo_numeric/val.jsonl": false,
+    "ppo_grounded/eval.jsonl": false,
+    "ppo_grounded/train.jsonl": true,
+    "ppo_grounded/val.jsonl": false,
+    "sft/eval.jsonl": false,
+    "sft/train.jsonl": true,
+    "sft/val.jsonl": false
+  }
+}

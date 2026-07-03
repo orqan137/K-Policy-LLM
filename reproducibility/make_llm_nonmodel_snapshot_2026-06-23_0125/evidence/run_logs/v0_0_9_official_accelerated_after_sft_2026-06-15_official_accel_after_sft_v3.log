@@ -1,0 +1,3 @@
+official_accelerated_controller_started_at_utc=2026-06-15T04:33:09Z
+log_path=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_official_accelerated_after_sft_2026-06-15_official_accel_after_sft_v3.log
+waiting_for_sft_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_final

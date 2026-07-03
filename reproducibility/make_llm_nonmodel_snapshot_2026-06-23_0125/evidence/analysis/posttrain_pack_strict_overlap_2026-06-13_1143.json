@@ -1,0 +1,196 @@
+{
+  "cross_stage_strict_reuse_top": {
+    "dapt/train.jsonl <> dpo/train.jsonl": {
+      "count": 82,
+      "sample": [
+        "chunk_id:election_pdf_1f6917ebcc8f:c00019",
+        "chunk_id:election_pdf_79a8b0352e98:c00000",
+        "chunk_id:election_pdf_79a8b0352e98:c00005",
+        "chunk_id:election_pdf_79a8b0352e98:c00011",
+        "chunk_id:election_pdf_79a8b0352e98:c00020"
+      ]
+    },
+    "dapt/train.jsonl <> sft/train.jsonl": {
+      "count": 82,
+      "sample": [
+        "chunk_id:election_pdf_1f6917ebcc8f:c00019",
+        "chunk_id:election_pdf_79a8b0352e98:c00000",
+        "chunk_id:election_pdf_79a8b0352e98:c00005",
+        "chunk_id:election_pdf_79a8b0352e98:c00011",
+        "chunk_id:election_pdf_79a8b0352e98:c00020"
+      ]
+    },
+    "dapt/val.jsonl <> dpo/train.jsonl": {
+      "count": 16,
+      "sample": [
+        "chunk_id:election_pdf_1f6917ebcc8f:c00016",
+        "chunk_id:election_pdf_8442b587973f:c00001",
+        "chunk_id:election_pdf_8442b587973f:c00028",
+        "chunk_id:election_pdf_8442b587973f:c00046",
+        "chunk_id:election_pdf_8442b587973f:c00049"
+      ]
+    },
+    "dapt/val.jsonl <> sft/train.jsonl": {
+      "count": 16,
+      "sample": [
+        "chunk_id:election_pdf_1f6917ebcc8f:c00016",
+        "chunk_id:election_pdf_8442b587973f:c00001",
+        "chunk_id:election_pdf_8442b587973f:c00028",
+        "chunk_id:election_pdf_8442b587973f:c00046",
+        "chunk_id:election_pdf_8442b587973f:c00049"
+      ]
+    },
+    "dpo/train.jsonl <> ppo_grounded/train.jsonl": {
+      "count": 2549,
+      "sample": [
+        "chunk_hash:000648d70df4244f1d85d7fcc290ce7c3a7a1f9b06c0aa0d453083bc9d771d03",
+        "chunk_hash:005119c2090c6c2c02c2ce67a3256b08555ff6916827a3736b3854557be83e3a",
+        "chunk_hash:00526b6f746f8e906b3e8e85759ef1d897c254d224f6ee1bbcacf7fb0d50a82e",
+        "chunk_hash:0067dd3f57048767becbe5225ff7fcc0db7c50a232dfb07d200e73ee8bb33c5a",
+        "chunk_hash:0072cc4bf965d66c5b3b69c243ded5336257b17aa1a395f37dcaab663c92a3ce"
+      ]
+    },
+    "dpo/train.jsonl <> sft/train.jsonl": {
+      "count": 4125,
+      "sample": [
+        "chunk_hash:000648d70df4244f1d85d7fcc290ce7c3a7a1f9b06c0aa0d453083bc9d771d03",
+        "chunk_hash:005119c2090c6c2c02c2ce67a3256b08555ff6916827a3736b3854557be83e3a",
+        "chunk_hash:00526b6f746f8e906b3e8e85759ef1d897c254d224f6ee1bbcacf7fb0d50a82e",
+        "chunk_hash:0067dd3f57048767becbe5225ff7fcc0db7c50a232dfb07d200e73ee8bb33c5a",
+        "chunk_hash:0072cc4bf965d66c5b3b69c243ded5336257b17aa1a395f37dcaab663c92a3ce"
+      ]
+    },
+    "dpo/val.jsonl <> ppo_grounded/val.jsonl": {
+      "count": 141,
+      "sample": [
+        "chunk_hash:015fb0bcbdde1f92cf03e816b269a09848eb2036d108bce6e0b6c9c1e4cd5cb1",
+        "chunk_hash:06e677671f0e2ef313db3fb63c26420dfabd044dafa0d98dff7861fa1d62b4ca",
+        "chunk_hash:0d4bd015919e5e03f320e14d99787ca398f7e49a7cdfe0c04161ca2060f2362f",
+        "chunk_hash:0da5e1350be889fe396f84dc378756c5d6ef8a6a57a8ec42680710a5d3f12d23",
+        "chunk_hash:0f2daa8a714dc5a504f6d6c055facd1018e7136108e7f3c197d9f87ff0caa7d3"
+      ]
+    },
+    "dpo/val.jsonl <> sft/val.jsonl": {
+      "count": 141,
+      "sample": [
+        "chunk_hash:015fb0bcbdde1f92cf03e816b269a09848eb2036d108bce6e0b6c9c1e4cd5cb1",
+        "chunk_hash:06e677671f0e2ef313db3fb63c26420dfabd044dafa0d98dff7861fa1d62b4ca",
+        "chunk_hash:0d4bd015919e5e03f320e14d99787ca398f7e49a7cdfe0c04161ca2060f2362f",
+        "chunk_hash:0da5e1350be889fe396f84dc378756c5d6ef8a6a57a8ec42680710a5d3f12d23",
+        "chunk_hash:0f2daa8a714dc5a504f6d6c055facd1018e7136108e7f3c197d9f87ff0caa7d3"
+      ]
+    },
+    "grpo_numeric/eval.jsonl <> sft/eval.jsonl": {
+      "count": 932,
+      "sample": [
+        "source.sheet_id:election_zip_70676583aa4c:0034bb15c4be",
+        "source.sheet_id:election_zip_70676583aa4c:01baee2a6c0b",
+        "source.sheet_id:election_zip_70676583aa4c:07a486ebf2f0",
+        "source.sheet_id:election_zip_70676583aa4c:13a9491ce342",
+        "source.sheet_id:election_zip_70676583aa4c:175d509585e3"
+      ]
+    },
+    "grpo_numeric/train.jsonl <> sft/train.jsonl": {
+      "count": 4952,
+      "sample": [
+        "source.sheet_id:election_zip_1a48d6dca3af:09caff18c61e",
+        "source.sheet_id:election_zip_1a48d6dca3af:0b38b659a12b",
+        "source.sheet_id:election_zip_1a48d6dca3af:0b591d801128",
+        "source.sheet_id:election_zip_1a48d6dca3af:12f06946309f",
+        "source.sheet_id:election_zip_1a48d6dca3af:134c8ad5c9d5"
+      ]
+    },
+    "grpo_numeric/val.jsonl <> sft/val.jsonl": {
+      "count": 1034,
+      "sample": [
+        "source.sheet_id:election_zip_42bfa1825d46:00aaca037422",
+        "source.sheet_id:election_zip_42bfa1825d46:00b40fa17fb7",
+        "source.sheet_id:election_zip_42bfa1825d46:01a6165fb590",
+        "source.sheet_id:election_zip_42bfa1825d46:021ec168bb54",
+        "source.sheet_id:election_zip_42bfa1825d46:050185e3803c"
+      ]
+    },
+    "ppo_grounded/eval.jsonl <> sft/eval.jsonl": {
+      "count": 139,
+      "sample": [
+        "chunk_hash:04d5d8f8352212f27729af9e8a51aa56dd1a087364158f9f599c41b2cbd50cb3",
+        "chunk_hash:050dc024f6d1035776baf9872c3bbb72f321bab8c979c0346e5fe696ff634eb4",
+        "chunk_hash:090c8a01554b5a54253e337caa434da19c6b55d45356d9e63411bd9d51e05fec",
+        "chunk_hash:0afb8b3ca32250c121188c7924785bb1d71ffbc5421aeeacbad67fab72d8ff3e",
+        "chunk_hash:0b7f7777b5bed2a35a22000cb033c712a932c5956f0a5d5df7ad19f7831d77d6"
+      ]
+    },
+    "ppo_grounded/train.jsonl <> sft/train.jsonl": {
+      "count": 2549,
+      "sample": [
+        "chunk_hash:000648d70df4244f1d85d7fcc290ce7c3a7a1f9b06c0aa0d453083bc9d771d03",
+        "chunk_hash:005119c2090c6c2c02c2ce67a3256b08555ff6916827a3736b3854557be83e3a",
+        "chunk_hash:00526b6f746f8e906b3e8e85759ef1d897c254d224f6ee1bbcacf7fb0d50a82e",
+        "chunk_hash:0067dd3f57048767becbe5225ff7fcc0db7c50a232dfb07d200e73ee8bb33c5a",
+        "chunk_hash:0072cc4bf965d66c5b3b69c243ded5336257b17aa1a395f37dcaab663c92a3ce"
+      ]
+    },
+    "ppo_grounded/val.jsonl <> sft/val.jsonl": {
+      "count": 141,
+      "sample": [
+        "chunk_hash:015fb0bcbdde1f92cf03e816b269a09848eb2036d108bce6e0b6c9c1e4cd5cb1",
+        "chunk_hash:06e677671f0e2ef313db3fb63c26420dfabd044dafa0d98dff7861fa1d62b4ca",
+        "chunk_hash:0d4bd015919e5e03f320e14d99787ca398f7e49a7cdfe0c04161ca2060f2362f",
+        "chunk_hash:0da5e1350be889fe396f84dc378756c5d6ef8a6a57a8ec42680710a5d3f12d23",
+        "chunk_hash:0f2daa8a714dc5a504f6d6c055facd1018e7136108e7f3c197d9f87ff0caa7d3"
+      ]
+    }
+  },
+  "pack": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210",
+  "rows_by_file": {
+    "cpt_lawbook/train.jsonl": 2550,
+    "cpt_lawbook/val.jsonl": 141,
+    "dapt/train.jsonl": 311,
+    "dapt/val.jsonl": 34,
+    "dpo/train.jsonl": 13802,
+    "dpo/val.jsonl": 1117,
+    "grpo_numeric/eval.jsonl": 750,
+    "grpo_numeric/train.jsonl": 4663,
+    "grpo_numeric/val.jsonl": 778,
+    "ppo_grounded/eval.jsonl": 139,
+    "ppo_grounded/train.jsonl": 2549,
+    "ppo_grounded/val.jsonl": 141,
+    "sft/eval.jsonl": 3762,
+    "sft/train.jsonl": 45248,
+    "sft/val.jsonl": 4889
+  },
+  "stage_split_strict_overlap": {
+    "dapt:train_vs_val:strict_source_key_overlap": {
+      "count": 0,
+      "sample": []
+    },
+    "dpo:train_vs_val:strict_source_key_overlap": {
+      "count": 0,
+      "sample": []
+    },
+    "grpo_numeric:train_vs_eval:strict_source_key_overlap": {
+      "count": 0,
+      "sample": []
+    },
+    "grpo_numeric:train_vs_val:strict_source_key_overlap": {
+      "count": 0,
+      "sample": []
+    },
+    "ppo_grounded:train_vs_eval:strict_source_key_overlap": {
+      "count": 0,
+      "sample": []
+    },
+    "ppo_grounded:train_vs_val:strict_source_key_overlap": {
+      "count": 0,
+      "sample": []
+    },
+    "sft:train_vs_eval:strict_source_key_overlap": {
+      "count": 0,
+      "sample": []
+    },
+    "sft:train_vs_val:strict_source_key_overlap": {
+      "count": 0,
+      "sample": []
+    }
+  }
+}

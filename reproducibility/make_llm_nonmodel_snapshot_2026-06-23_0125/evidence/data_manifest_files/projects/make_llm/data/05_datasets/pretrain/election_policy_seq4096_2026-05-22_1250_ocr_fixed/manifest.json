@@ -1,0 +1,47 @@
+{
+  "created_at_utc": "2026-05-22T13:03:38Z",
+  "command": "scripts/pack_pretrain_dataset.py --input-jsonl data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/pretrain_train.jsonl --tokenizer data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --output-dir data/05_datasets/pretrain/election_policy_seq4096_2026-05-22_1250_ocr_fixed --seq-len 4096",
+  "input_jsonl": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/pretrain_train.jsonl",
+  "input_jsonl_sha256": "0b579dfc1a618a7e38b698942a27260c484d334f735221858ec26f5b8f878dbe",
+  "tokenizer": "data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "tokenizer_sha256": "1ae52d02d3bbd3afd2805fbc662c0c93334373c9923594c2558d8380bfd76a4f",
+  "tokenizer_vocab_size": 64000,
+  "special_ids": {
+    "pad": 0,
+    "unk": 1,
+    "bos": 2,
+    "eos": 3
+  },
+  "seq_len": 4096,
+  "max_docs": null,
+  "docs": 1001,
+  "skipped_empty_docs": 0,
+  "tokens": 897024,
+  "raw_tokens_before_drop": 900228,
+  "dropped_tail_tokens": 3204,
+  "dropped_tail_ratio": 0.003559098361748357,
+  "blocks": 219,
+  "tensor_shape": [
+    219,
+    4096
+  ],
+  "tensor_dtype": "torch.int64",
+  "source_dataset_docs": {
+    "election_raw_pdf": 1001
+  },
+  "source_dataset_tokens": {
+    "election_raw_pdf": 900228
+  },
+  "source_type_docs": {
+    "winner_pledge_collection": 506,
+    "party_policy_collection": 401,
+    "candidate_or_party_pledge_collection": 94
+  },
+  "source_type_tokens": {
+    "winner_pledge_collection": 473600,
+    "party_policy_collection": 340590,
+    "candidate_or_party_pledge_collection": 86038
+  },
+  "output": "data/05_datasets/pretrain/election_policy_seq4096_2026-05-22_1250_ocr_fixed",
+  "input_ids_pt": "data/05_datasets/pretrain/election_policy_seq4096_2026-05-22_1250_ocr_fixed/input_ids.pt"
+}

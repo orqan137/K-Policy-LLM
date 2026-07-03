@@ -1,0 +1,8 @@
+benchmarks:
+  - kmmlu_pro
+  - kobalt_700
+  - click
+benchmark_config: /DATA/castle/projects/make_llm/configs/04_eval/public_benchmarks.yaml
+baseline_models:
+  - exaone_4.0_1.2b
+output_root: /DATA/castle/projects/make_llm/results/03_evals

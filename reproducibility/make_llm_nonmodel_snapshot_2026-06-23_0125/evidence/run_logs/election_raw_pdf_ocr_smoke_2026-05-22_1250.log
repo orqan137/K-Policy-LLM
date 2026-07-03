@@ -1,0 +1,113 @@
+/DATA/castle/envs/make_llm/.venv/lib/python3.10/site-packages/torch/nn/parallel/data_parallel.py:38: UserWarning: 
+    There is an imbalance between your GPUs. You may want to exclude GPU 0 which
+    has less than 75% of the memory or cores of GPU 4. You can do so by setting
+    the device_ids argument to DataParallel, or by setting the CUDA_VISIBLE_DEVICES
+    environment variable.
+  warnings.warn(
+{
+  "schema_version": "election_raw_pdf_extraction_manifest_v1",
+  "created_at_utc": "2026-05-22T12:41:59Z",
+  "ended_at_utc": "2026-05-22T12:42:13Z",
+  "script": "scripts/extract_election_raw_pdf.py",
+  "input_dir": "data/00_raw_external/raw_pdf",
+  "output_dir": "data/01_extracted/external/election_raw_pdf_ocr_smoke_2026-05-22_1250",
+  "max_pdfs": 1,
+  "max_pages_per_pdf": 12,
+  "max_zip_files": null,
+  "max_xlsx_per_zip": null,
+  "pdf_glob": "정당정책_모음집(지선).pdf",
+  "ocr_garbled": true,
+  "ocr_model_dir": "data/cache/easyocr",
+  "ocr_gpu": true,
+  "ocr_scale": 2.0,
+  "chunk_max_chars": 2400,
+  "chunk_min_chars": 120,
+  "pdf_summary": {
+    "pdf_files": 1,
+    "root_pdf_files": 1,
+    "zip_pdf_files": 0,
+    "ocr_enabled": true,
+    "ocr_pages": 9,
+    "garbled_pages_detected": 9,
+    "pdf_documents_jsonl": "data/01_extracted/external/election_raw_pdf_ocr_smoke_2026-05-22_1250/pdf_documents.jsonl",
+    "pdf_pages_jsonl": "data/01_extracted/external/election_raw_pdf_ocr_smoke_2026-05-22_1250/pdf_pages.jsonl",
+    "pdf_chunks_jsonl": "data/01_extracted/external/election_raw_pdf_ocr_smoke_2026-05-22_1250/pdf_chunks.jsonl",
+    "document_records": 1,
+    "page_records": 12,
+    "chunk_records": 3,
+    "document_stats": [
+      {
+        "doc_id": "election_pdf_c47b2b780b6b",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/정당정책_모음집(지선).pdf",
+        "source_file_name": "정당정책_모음집(지선).pdf",
+        "page_count": 222,
+        "pages_extracted": 12,
+        "empty_pages": 2,
+        "garbled_pages_detected": 9,
+        "ocr_pages": 9,
+        "chars": 4486,
+        "chunks": 3,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 8,
+        "election_round_start": 8,
+        "election_round_end": 8,
+        "election_rounds": [
+          8
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 8,
+          "election_round_start": 8,
+          "election_round_end": 8,
+          "election_rounds": [
+            8
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      }
+    ]
+  },
+  "xlsx_summary": {
+    "zip_files": 0,
+    "xlsx_sheet_records": 0,
+    "archive_stats": [],
+    "skipped": true
+  },
+  "material_type_counts": {
+    "party_policy_collection": 1
+  },
+  "election_type_counts": {
+    "local_election": 1
+  }
+}
+	Command being timed: "/DATA/castle/envs/make_llm/.venv/bin/python scripts/extract_election_raw_pdf.py --output-dir data/01_extracted/external/election_raw_pdf_ocr_smoke_2026-05-22_1250 --pdf-glob 정당정책_모음집(지선).pdf --max-pdfs 1 --max-pages-per-pdf 12 --skip-xlsx --ocr-garbled"
+	User time (seconds): 85.81
+	System time (seconds): 7.30
+	Percent of CPU this job got: 604%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1744936
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 11
+	Minor (reclaiming a frame) page faults: 703924
+	Voluntary context switches: 8954
+	Involuntary context switches: 100734
+	Swaps: 0
+	File system inputs: 1648
+	File system outputs: 4072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

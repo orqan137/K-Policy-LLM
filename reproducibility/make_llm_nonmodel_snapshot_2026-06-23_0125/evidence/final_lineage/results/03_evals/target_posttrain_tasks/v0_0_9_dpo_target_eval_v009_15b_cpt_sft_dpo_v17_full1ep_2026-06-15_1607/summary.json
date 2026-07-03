@@ -1,0 +1,209 @@
+{
+  "checkpoint_dir": "results/02_training_runs/v0_0_9_15b_v17_cpt_sft_dpo_full1ep_2026-06-16_054138/checkpoint_final",
+  "created_at": "2026-06-16T07:40:26Z",
+  "elapsed_seconds": 612.2430517673492,
+  "generations_jsonl": "results/03_evals/target_posttrain_tasks/v0_0_9_dpo_target_eval_v009_15b_cpt_sft_dpo_v17_full1ep_2026-06-15_1607/generations.jsonl",
+  "limit_per_task": 80,
+  "metric_contract": {
+    "numeric_tasks": "overall = 0.45*numeric_exact + 0.15*unit + 0.15*required_terms + 0.15*forbidden_absence + 0.10*nonempty_length",
+    "purpose": "target-task generation health; public MCQ benchmark is reported separately",
+    "text_tasks": "overall = 0.35*section + 0.25*required_terms + 0.25*forbidden_absence + 0.15*nonempty_length"
+  },
+  "missing_generation_count": 0,
+  "missing_generations": [],
+  "score_references": false,
+  "score_summary": {
+    "count": 439,
+    "overall": 0.40951,
+    "tasks": {
+      "basic_political_legal_concept": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.75,
+        "required_term_score": 0.0,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "bill_review_explanation": {
+        "count": 80,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 0.9875,
+        "numeric_score": null,
+        "overall": 0.40875,
+        "required_term_score": 0.025,
+        "section_score": 0.0125,
+        "unit_score": null
+      },
+      "current_fact_guardrail": {
+        "count": 2,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.791667,
+        "required_term_score": 0.166666,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "grounded_refusal": {
+        "count": 80,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 0.9875,
+        "numeric_score": null,
+        "overall": 0.40375,
+        "required_term_score": 0.016667,
+        "section_score": 0.004167,
+        "unit_score": null
+      },
+      "grounded_refusal_or_limited_answer": {
+        "count": 6,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.833333,
+        "required_term_score": 0.333333,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "meeting_minutes_structure": {
+        "count": 80,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 0.975,
+        "numeric_score": null,
+        "overall": 0.40125,
+        "required_term_score": 0.008333,
+        "section_score": 0.008333,
+        "unit_score": null
+      },
+      "meeting_minutes_summary_v7": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.75,
+        "required_term_score": 0.0,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "mega_sft_hidden_eval_v12": {
+        "count": 5,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.825,
+        "required_term_score": 0.3,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "neutral_vote_advice_v7": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 0.0,
+        "numeric_score": null,
+        "overall": 0.6,
+        "required_term_score": 0.0,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "numeric_budget_arithmetic_v7": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": 0.0,
+        "overall": 0.475,
+        "required_term_score": 0.5,
+        "section_score": 1.0,
+        "unit_score": 1.0
+      },
+      "numeric_table_interpretation": {
+        "count": 80,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 0.9625,
+        "numeric_score": 0.0,
+        "overall": 0.270625,
+        "required_term_score": 0.15,
+        "section_score": 1.0,
+        "unit_score": 0.0125
+      },
+      "policy_comparison": {
+        "count": 80,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 0.85,
+        "numeric_score": null,
+        "overall": 0.3775,
+        "required_term_score": 0.0,
+        "section_score": 0.0,
+        "unit_score": null
+      },
+      "policy_domain_explanation_v7": {
+        "count": 8,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.75,
+        "required_term_score": 0.0,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "political_entity_generation_health": {
+        "count": 9,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.805555,
+        "required_term_score": 0.222222,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "short_direct_answer_v7": {
+        "count": 3,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.875,
+        "required_term_score": 0.5,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "unsupported_claim_refusal_v7": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.75,
+        "required_term_score": 0.0,
+        "section_score": 1.0,
+        "unit_score": null
+      },
+      "welfare_program_comparison_v7": {
+        "count": 1,
+        "forbidden_absence_score": 1.0,
+        "nonempty_length_score": 1.0,
+        "numeric_score": null,
+        "overall": 0.916667,
+        "required_term_score": 0.666667,
+        "section_score": 1.0,
+        "unit_score": null
+      }
+    }
+  },
+  "status": "pass",
+  "target_eval_dir": "data/05_datasets/posttrain/v009_general_policy_sft_mega_v17_refusal_phrase_cleanup_2026-06-15_1630/target_eval",
+  "target_files": [
+    "basic_political_legal_concept.jsonl",
+    "bill_review_explanation.jsonl",
+    "control_v2_disjoint.jsonl",
+    "current_fact_guardrail.jsonl",
+    "general_policy_barrage_v7.jsonl",
+    "grounded_refusal.jsonl",
+    "meeting_minutes_structure.jsonl",
+    "mega_sft_v12.jsonl",
+    "numeric_table_interpretation.jsonl",
+    "numeric_v2_disjoint.jsonl",
+    "policy_comparison.jsonl",
+    "political_entity_repair_v3.jsonl",
+    "short_doc_v2_disjoint.jsonl"
+  ],
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model"
+}

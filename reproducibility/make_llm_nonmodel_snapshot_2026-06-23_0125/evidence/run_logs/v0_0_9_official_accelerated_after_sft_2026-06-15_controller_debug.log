@@ -1,0 +1,25 @@
++ cd /DATA/castle/projects/make_llm
++ require_under_castle /DATA/castle/projects/make_llm
++ local path=/DATA/castle/projects/make_llm
++ case "${path}" in
++ require_under_castle /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130
++ local path=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130
++ case "${path}" in
++ require_under_castle /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model
++ local path=/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model
++ case "${path}" in
++ require_under_castle /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729
++ local path=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729
++ case "${path}" in
++ require_under_castle /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/target_eval
++ local path=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/target_eval
++ case "${path}" in
+++ date -u +%Y-%m-%dT%H:%M:%SZ
++ echo official_accelerated_controller_started_at_utc=2026-06-15T04:32:52Z
+official_accelerated_controller_started_at_utc=2026-06-15T04:32:52Z
++ echo log_path=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_official_accelerated_after_sft_2026-06-15_controller_debug.log
+log_path=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_official_accelerated_after_sft_2026-06-15_controller_debug.log
++ echo waiting_for_sft_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_final
+waiting_for_sft_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_final
++ pgrep -f 'train_tiny_reasoning_sft.py .*v0_0_9_targeted_cpt_sft'
++ sleep 30

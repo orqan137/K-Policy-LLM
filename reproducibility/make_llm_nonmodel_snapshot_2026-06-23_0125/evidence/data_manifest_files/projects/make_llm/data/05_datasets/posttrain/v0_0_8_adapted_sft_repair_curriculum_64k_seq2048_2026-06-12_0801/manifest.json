@@ -1,0 +1,58 @@
+{
+  "counts": {
+    "eval": {
+      "kept": 3762,
+      "removed": 0,
+      "seen": 3762
+    },
+    "train": {
+      "kept": 45246,
+      "removed": 2,
+      "seen": 45248
+    },
+    "val": {
+      "kept": 4889,
+      "removed": 0,
+      "seen": 4889
+    }
+  },
+  "created_at_utc": "2026-06-12T08:01:00Z",
+  "files": {
+    "sft/eval.jsonl": {
+      "sha256": "dfb2c24357ae8d651890e61a247d6ba50fa864188faf4c63199f1ab834a009ce"
+    },
+    "sft/train.jsonl": {
+      "sha256": "6b0c13de4a79f68207cf1001328c06c870aebc1255be145fc8b70d770ceb5b14"
+    },
+    "sft/val.jsonl": {
+      "sha256": "34956220eaee0fdacb9fde36f9cced7d00c486663f504c8b8dfce43f56510094"
+    }
+  },
+  "lineage_note": "Diagnostic/adapted run only. Official v0.0.9 requires 80K tokenizer and v0.0.9 checkpoint lineage.",
+  "pack_id": "v0_0_8_adapted_sft_repair_curriculum_64k_seq2048_2026-06-12_0801",
+  "purpose": "v0.0.8 64K-tokenizer adapted SFT runtime pack from v0.0.9 repair curriculum text",
+  "removed_over_length_rows": [
+    {
+      "example_id": "sft:domain_election_grounded:election_grounded_v0_0_3:train:000172:grounded_summary",
+      "reason": "over_seq_len_2048_under_v0_0_8_64k_tokenizer",
+      "source_group": "domain_election_grounded",
+      "source_line": 3720,
+      "split": "train",
+      "task_type": "grounded_summary",
+      "tokens_64k": 2291
+    },
+    {
+      "example_id": "sft:lawbook_article:59b24bc38571ab436176",
+      "reason": "over_seq_len_2048_under_v0_0_8_64k_tokenizer",
+      "source_group": "lawbook_general_law_code",
+      "source_line": 21360,
+      "split": "train",
+      "task_type": "lawbook_article_lookup",
+      "tokens_64k": 2156
+    }
+  ],
+  "seq_len": 2048,
+  "source_pack": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210",
+  "tokenizer": "/DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+  "tokenizer_vocab_size": 64000
+}

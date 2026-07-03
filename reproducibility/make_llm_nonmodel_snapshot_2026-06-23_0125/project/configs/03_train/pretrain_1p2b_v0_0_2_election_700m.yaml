@@ -1,0 +1,26 @@
+run_type: pretrain_1p2b_v0_0_2_election_700m
+run_id_prefix: pretrain_1p2b_v0_0_2_election_700m
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_700m_election2p5_2026-05-22_1320
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 170898
+learning_rate: 5.0e-5
+weight_decay: 0.1
+warmup_steps: 1000
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 10000
+eval_every_steps: 10000
+seed: 42
+notes:
+  - v0.0.2 expanded continued pretraining candidate.
+  - Uses 700M-token phase1-sized mix rather than the earlier 350M temporary mix.
+  - Election ratio is 2.5%, selected to keep election effective repeat close to the earlier 350M/5% run while doubling general/domain corpus coverage.
+  - Optimizer and scheduler are reset via --resume-model-only from phase1 pretrain final weights.

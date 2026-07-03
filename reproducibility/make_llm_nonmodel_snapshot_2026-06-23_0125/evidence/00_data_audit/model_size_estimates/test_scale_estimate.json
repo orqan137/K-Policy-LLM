@@ -1,0 +1,52 @@
+{
+  "configs/02_model/tiny.yaml": {
+    "vocab_size": 8192,
+    "hidden_size": 256,
+    "intermediate_size": 768,
+    "num_hidden_layers": 4,
+    "num_attention_heads": 8,
+    "num_key_value_heads": 4,
+    "head_dim": 32,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 2097152,
+      "per_layer": 786944,
+      "transformer_layers": 3147776,
+      "lm_head": 0,
+      "total": 5245184,
+      "total_b": 0.005245184
+    },
+    "memory_gib": {
+      "bf16_weights_only": 0.009769916534423828,
+      "bf16_gradients": 0.009769916534423828,
+      "fp32_master_weights": 0.019539833068847656,
+      "adam_states_fp32_m_v": 0.03907966613769531,
+      "rough_training_state_total_adamw": 0.07815933227539062
+    }
+  },
+  "configs/02_model/make_llm_1.2b.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 2048,
+    "intermediate_size": 4096,
+    "num_hidden_layers": 28,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 8,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 131072000,
+      "per_layer": 37752832,
+      "transformer_layers": 1057079296,
+      "lm_head": 0,
+      "total": 1188153344,
+      "total_b": 1.188153344
+    },
+    "memory_gib": {
+      "bf16_weights_only": 2.2131080627441406,
+      "bf16_gradients": 2.2131080627441406,
+      "fp32_master_weights": 4.426216125488281,
+      "adam_states_fp32_m_v": 8.852432250976562,
+      "rough_training_state_total_adamw": 17.704864501953125
+    }
+  }
+}

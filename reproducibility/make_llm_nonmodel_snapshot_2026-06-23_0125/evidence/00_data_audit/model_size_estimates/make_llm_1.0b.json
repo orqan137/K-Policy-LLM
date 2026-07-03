@@ -1,0 +1,27 @@
+{
+  "configs/02_model/make_llm_1.0b.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 1792,
+    "intermediate_size": 4096,
+    "num_hidden_layers": 28,
+    "num_attention_heads": 14,
+    "num_key_value_heads": 7,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 114688000,
+      "per_layer": 31657472,
+      "transformer_layers": 886409216,
+      "lm_head": 0,
+      "total": 1001099008,
+      "total_b": 1.001099008
+    },
+    "memory_gib": {
+      "bf16_weights_only": 1.864692211151123,
+      "bf16_gradients": 1.864692211151123,
+      "fp32_master_weights": 3.729384422302246,
+      "adam_states_fp32_m_v": 7.458768844604492,
+      "rough_training_state_total_adamw": 14.917537689208984
+    }
+  }
+}

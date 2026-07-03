@@ -1,0 +1,212 @@
+build_id: v0_0_8_purposeful_data_plan
+created_at_utc: "2026-06-05T04:31:00Z"
+project_goal:
+  main: "국회, 지방의회, 법률, 정책, 선거공약 데이터를 기반으로 정책 쟁점, 정당별 입장 차이, 이념적 해석 차이를 이해하고 설명할 수 있는 한국어 정치 도메인 특화 챗봇 LLM을 구축한다."
+  target_users: "한국 정치와 정책 자료를 분석하려는 학생 및 연구자"
+  use_cases:
+    - "의정 회의록, 법률안, 선거공약 기반 질의응답"
+    - "정책 쟁점과 정당별 입장 비교"
+    - "이념적 해석과 근거 기반 설명 지원"
+
+model_target:
+  version: v0.0.8
+  lineage: from_scratch
+  parameter_scale: "공식 목표는 명목 1.2B parameters, 허용 범위 1.1B-1.3B이다. 현재 v0.0.7 1.0B 실행은 진행 중 ablation/파일럿으로 분리한다."
+  context_length: 4096
+  tokenizer: "SentencePiece BPE 64K"
+
+pretrain_mix_policy:
+  target_tokens:
+    chinchilla_rule: "20 tokens per parameter"
+    minimum_target_for_1p2b: 24000000000
+    official_pack_target_for_1p2b: 25000000000
+    checkpoint_tokens: [3000000000, 6000000000, 9000000000, 12000000000, 15000000000, 18000000000, 21000000000, 24000000000]
+    report_range: "1.2B parameters 모델의 최소 학습 기준은 약 24B tokens이다. official pack은 약 25B tokens를 목표로 두되, safety filter, dedup, SFT/eval 제외, 영어 cap을 적용한 manifest에서 24B tokens 이상이 확인될 때만 24B 충족 pack으로 부른다. strict no-repeat/capped estimate가 24B 미만이면 학습을 시작하지 않고 부족 원인을 기록한다. 3B/6B/9B/12B/15B/18B/21B/24B는 같은 run에서 보존하는 중간 checkpoint이며, 24B 이전 checkpoint를 최종 학습 완료로 표현하지 않는다. checkpoint_final은 official target 종료 시점에 별도로 저장한다."
+  language_policy: "한국어 중심 bilingual"
+  ratio_targets:
+    general_korean: "50-60%"
+    political_legal_policy_domain: "20-25%"
+    english_auxiliary: "10-15%"
+    synthetic_persona_textbook: "5-10%"
+    high_quality_replay_or_domain_upsample: "0-10%"
+  hard_rules:
+    - "사전학습 pack에는 SFT, preference, RL prompt 데이터를 직접 섞지 않는다."
+    - "영어 데이터는 사용하되 v0.0.7처럼 절반 이상이 되지 않도록 cap을 둔다."
+    - "MMLU 계열 데이터는 공개 평가 오염 위험 때문에 기본 제외한다."
+    - "license 미확정 데이터는 official pack 투입 전 manifest에 license_review_required로 남긴다."
+    - "동일 문서 family가 train/eval/post-train에 동시에 들어가지 않도록 family split을 우선한다."
+
+source_groups:
+  - group: general_korean_nikl_news
+    sources:
+      - source_dataset: nikl_newspaper
+        local_paths:
+          - data/00_raw_zips/NIKL_NEWSPAPER_v2.0_JSON.zip
+          - data/00_raw_zips/NIKL_NEWSPAPER_2020_v1.1_JSON.zip
+          - data/00_raw_zips/NIKL_NEWSPAPER_2021_v1.0_JSON.zip
+          - data/00_raw_zips/NIKLNEWSPAPER_2022_v1.0_JSON.zip
+          - data/00_raw_zips/NIKL_NEWSPAPER_2023_JSON_v1.0.zip
+          - data/00_raw_zips/NIKL_NEWSPAPER_2024_v1.0.zip
+        intended_use: pretrain
+        role: "문어체 한국어, 시사 표현, 일반 배경 지식"
+        inclusion_rule: "중복 제거와 깨진 문자 검사를 통과한 기사 본문만 사용한다."
+        risk: "저작권과 재배포 조건을 보고서에 명시한다."
+
+  - group: general_korean_aihub_web
+    sources:
+      - source_dataset: aihub_030_web
+        local_paths:
+          - data/00_raw_zips/030
+        intended_use: pretrain
+        role: "일반 웹 한국어 표현 보강"
+        inclusion_rule: "광고, 메뉴, 반복 boilerplate 제거 후 사용한다."
+        risk: "웹 중복과 저품질 문장 비율을 별도 audit한다."
+
+  - group: political_legal_policy_domain
+    sources:
+      - source_dataset: aihub_022_law
+        local_paths:
+          - data/00_raw_zips/022
+        intended_use: "pretrain, sft_candidate, eval_candidate"
+        role: "법률안과 법률 검토 문장 학습"
+        inclusion_rule: "원문과 요약·QA 라벨을 분리한다."
+      - source_dataset: aihub_023_assembly
+        local_paths:
+          - data/00_raw_zips/023
+        intended_use: "pretrain, sft_candidate, eval_candidate"
+        role: "국회 관련 질의응답과 문맥 자료 학습"
+        inclusion_rule: "context는 pretrain 후보, 질문·답변은 사후학습 후보로 분리한다."
+      - source_dataset: nikl_kparlty_2021
+        local_paths:
+          - data/00_raw_zips/NIKL_KParlty_2021_v1.1_JSON.zip
+          - data/01_extracted/nikl_kparlty_2021
+        intended_use: "pretrain, eval_candidate"
+        role: "국회 회의록 문체와 의정 발화 학습"
+        inclusion_rule: "회의록 family split을 우선한다."
+      - source_dataset: election_pledge_policy_pdf_xlsx
+        local_paths:
+          - data/00_raw_external/raw_pdf
+          - data/02_clean/election
+          - data/03_reviewed/election_tables_turnout_2026-05-25_1100
+        intended_use: "domain_pretrain, sft, dpo_candidate, eval"
+        role: "선거공약, 정당정책, 투표율 표, 근거 기반 QA"
+        inclusion_rule: "표 데이터는 table QA, numeric QA, RAG 평가와 SFT 후보로 우선 사용한다."
+      - source_dataset: korea_policy_rss_law_seed
+        local_paths:
+          - data/00_raw_external/korea_policy_rss
+          - data/00_raw_external/law_open_api_seed
+        intended_use: "domain_pretrain, eval_candidate"
+        role: "정부 정책과 법령 seed"
+        inclusion_rule: "작은 고품질 공식 문서로 취급하고 중복 제거 후 사용한다."
+
+  - group: aihub_121_korean_llm
+    sources:
+      - source_dataset: aihub_121_korean_llm
+        pretrain_paths:
+          - data/02_clean/korean_llm_121/full_2026-06-01_english_included/pretrain/train.jsonl
+        english_auxiliary_paths:
+          - data/02_clean/korean_llm_121/full_2026-06-01_english_included/pretrain_external/train.jsonl
+        sft_paths:
+          - data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/train.jsonl
+        preference_paths:
+          - data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/train.jsonl
+        rl_prompt_paths:
+          - data/02_clean/korean_llm_121/full_2026-06-01_english_included/rl_prompts/train.jsonl
+        intended_use: "pretrain, sft, dpo, rl_prompt"
+        role: "일반 한국어, RAG형 한국어, 영어 보조문서, 라벨링 데이터"
+        inclusion_rule: "pretrain, external English, SFT, preference, RL prompt를 목적별로 분리하여 사용한다. official pretrain pack에서는 email/RRN/replacement/control/mojibake suspect safety filter를 켠다."
+        safety_validation_report: results/01_data_preprocessing/aihub_121_safety_validate_2026-06-05_0810/validation_summary.json
+        safety_validation_status: fail
+        risk: "영어 외부문서는 10-15% cap 안에서만 사용한다. pretrain_external에는 email/RRN/mojibake suspect가 확인되었으므로 raw staged 파일을 그대로 official pack에 넣지 않는다."
+
+  - group: purchased_books_029
+    sources:
+      - source_dataset: purchased_books_korean_corpus_029
+        local_paths:
+          - data/029.대규모 구매도서 기반 한국어 말뭉치 데이터
+        staged_paths:
+          - data/02_clean/purchased_books_029/full_2026-06-05_0549_pretrain_only/pretrain/train.jsonl
+          - data/02_clean/purchased_books_029/full_2026-06-05_0549_pretrain_only/pretrain/val.jsonl
+        intended_use: "pretrain, sft_candidate, eval_candidate"
+        role: "구매도서 기반 장문 한국어 문체와 라벨링 데이터 보강"
+        status: "upload_complete_zip_pass_pretrain_only_validated_candidate_ready_license_review_required"
+        validation_report: results/01_data_preprocessing/purchased_books_029_validate_2026-06-05_0739/validation_summary.json
+        validated_counts:
+          pretrain_train: 14015523
+          pretrain_val: 2443208
+          sft_text_normalization_train: 0
+          sft_text_normalization_val: 0
+        inclusion_rule: "zip 무결성과 schema 확인, full staging, full validation을 통과하였다. pretrain에는 라벨 JSON의 정제 text만 사용하고 원천 TSV는 중복 투입하지 않는다. 이번 official 후보에서 text-normalization SFT는 만들지 않는다."
+        risk: "도서 기반 데이터는 저작권과 공개 재배포 조건을 반드시 확인한다. 공개 repo에는 raw text, raw zip, sample text를 올리지 않는다."
+
+  - group: synthetic_persona_textbook
+    sources:
+      - source_dataset: nvidia_nemotron_personas_korea
+        local_paths:
+          - data/02_clean/nemotron_personas_korea/full_2026-06-01
+        intended_use: "limited_pretrain"
+        role: "한국어 persona prose와 대화 배경 표현 보강"
+        inclusion_rule: "합성 persona 과적합 방지를 위해 낮은 비율로 제한한다."
+      - source_dataset: maywell_korean_textbooks
+        local_paths:
+          - data/02_clean/maywell_korean/filtered_2026-06-05_0637/pretrain
+        intended_use: "limited_pretrain"
+        role: "교육형 설명문, 일반 reasoning prose 보강"
+        status: "filtered_candidate_ready_license_review_required_for_some_sources"
+        inclusion_rule: "MMLU config는 제외하고 filtered 산출물만 사용한다. PII flag row와 exact duplicate를 제거한 후보만 pack 입력으로 고려한다. stopped/incomplete run output은 official pack에 넣지 않는다."
+
+  - group: maywell_sft_preference
+    sources:
+      - source_dataset: maywell_koVast
+        local_paths:
+          - data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft
+        intended_use: sft
+        role: "multi-turn 한국어 대화 SFT"
+        inclusion_rule: "assistant turn 단위 prompt/completion 중 PII flag와 exact duplicate를 제거한 filtered 후보만 사용한다. koVast가 SFT를 과도하게 지배하지 않도록 cap을 둔다."
+      - source_dataset: maywell_qa_instruction
+        local_paths:
+          - data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft
+        intended_use: sft
+        role: "일반 QA와 instruction 응답 보강"
+        inclusion_rule: "license_review_required 항목은 official 사용 여부를 별도 판단한다."
+      - source_dataset: maywell_preference
+        local_paths:
+          - data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference
+        intended_use: dpo
+        role: "한국어 선호쌍 기반 DPO 후보"
+        inclusion_rule: "HH-RLHF prompt mismatch와 PII flag를 제거한 filtered 후보만 사용한다. SFT 이후 base가 충분할 때만 DPO 후보로 사용한다."
+
+validation_requirements:
+  preprocessing:
+    - "JSONL schema 필수 필드 검사"
+    - "train/val 행 수 검사"
+    - "replacement character, mojibake pattern 검사"
+    - "PII 패턴 flag 기록"
+    - "license_status 기록"
+    - "공개 평가 오염 위험 config 제외 목록 기록"
+  packing:
+    - "target_tokens가 없으면 official pack 생성을 실패시킨다."
+    - "source cap과 language cap을 manifest에 기록한다."
+    - "영어 보조 데이터가 cap을 넘으면 official pack 생성을 실패시킨다."
+    - "121 pretrain/external은 --drop-safety-patterns --drop-mojibake-suspect를 켜고 투입한다."
+    - "공개용 보고 후보 pack은 --sample-decodes 0을 사용해 raw text preview를 만들지 않는다."
+    - "SFT, preference, RL prompt 경로가 pretrain pack 입력에 들어오면 official pack 생성을 실패시킨다."
+    - "MMLU 계열 또는 공개 평가 오염 위험 config가 입력에 들어오면 official pack 생성을 실패시킨다."
+    - "exact dedup 결과를 기록한다."
+    - "near-duplicate audit 결과를 기록한다."
+    - "공식 pack과 공개 보고 후보에는 raw text preview가 남지 않도록 --sample-decodes 0을 사용한다. 필요한 경우 내부 보안 검수용 sample은 별도 비공개 경로와 별도 note로만 만든다."
+  training:
+    - "3B, 6B, 9B, 12B, 15B, 18B, 21B, 24B tokens 지점 checkpoint를 저장한다."
+    - "각 checkpoint에서 public eval과 qualitative probe를 실행한다."
+    - "SFT/DPO는 같은 version lineage의 base checkpoint만 사용한다."
+    - "resume 시 optimizer, scheduler뿐 아니라 dataset iterator 위치와 RNG 상태를 복원한다."
+    - "학습 저장은 model-only snapshot과 full-resume checkpoint를 분리한다."
+    - "public eval은 학습 저장과 동기 blocking으로 묶지 않고 별도 queue/process로 분리한다."
+    - "stop_after_seconds 같은 실행시간 cap은 공식 config 기본값으로 숨기지 않고 launcher와 note에 명시한다."
+  evaluation:
+    - "public MCQ macro는 보조 지표로만 사용한다."
+    - "public eval summary에는 macro, macro_no_truthfulqa, korean_macro, weighted accuracy, benchmark별 accuracy, max_examples_per_benchmark를 함께 기록한다."
+    - "choice/prediction distribution을 기록하고 단일 선택지 쏠림이 있으면 candidate 승격을 금지한다."
+    - "TruthfulQA 단독 상승이나 matched50 고점은 false-positive guard를 통과하기 전 best 근거로 쓰지 않는다."
+    - "generation health probe는 nonempty, repeat_flag, max-token hit, special-token leakage, sample review를 기록한다."
+    - "grounded eval과 numeric/table eval은 public MCQ와 별도 gate로 둔다."

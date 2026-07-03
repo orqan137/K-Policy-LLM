@@ -1,0 +1,27 @@
+{
+  "configs/02_model/make_llm_4.61b_3072h_52l_probe.yaml": {
+    "vocab_size": 64000,
+    "hidden_size": 3072,
+    "intermediate_size": 6144,
+    "num_hidden_layers": 52,
+    "num_attention_heads": 24,
+    "num_key_value_heads": 12,
+    "head_dim": 128,
+    "tie_word_embeddings": true,
+    "params": {
+      "embedding": 196608000,
+      "per_layer": 84940800,
+      "transformer_layers": 4416921600,
+      "lm_head": 0,
+      "total": 4613532672,
+      "total_b": 4.613532672
+    },
+    "memory_gib": {
+      "bf16_weights_only": 8.593374252319336,
+      "bf16_gradients": 8.593374252319336,
+      "fp32_master_weights": 17.186748504638672,
+      "adam_states_fp32_m_v": 34.373497009277344,
+      "rough_training_state_total_adamw": 68.74699401855469
+    }
+  }
+}

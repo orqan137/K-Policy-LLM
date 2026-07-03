@@ -1,0 +1,84 @@
+{
+  "created_at_utc": "2026-06-05T07:38:46Z",
+  "script": "scripts/validate_029_purchased_books_output.py",
+  "command": "scripts/validate_029_purchased_books_output.py --output-dir data/02_clean/purchased_books_029/full_2026-06-05_0549_pretrain_only --report-dir results/01_data_preprocessing/purchased_books_029_validate_debug_2026-06-05_0739 --max-lines 10",
+  "output_dir": "data/02_clean/purchased_books_029/full_2026-06-05_0549_pretrain_only",
+  "manifest": "data/02_clean/purchased_books_029/full_2026-06-05_0549_pretrain_only/manifest.json",
+  "max_lines": 10,
+  "track_hashes": true,
+  "count_checks": {
+    "pretrain_train": {
+      "expected_manifest_count": 14015523,
+      "actual_records": 10,
+      "matches": null
+    },
+    "pretrain_val": {
+      "expected_manifest_count": 2443208,
+      "actual_records": 10,
+      "matches": null
+    }
+  },
+  "summaries": {
+    "pretrain_train": {
+      "path": "data/02_clean/purchased_books_029/full_2026-06-05_0549_pretrain_only/pretrain/train.jsonl",
+      "exists": true,
+      "expected_split": "train",
+      "expected_schema": "purchased_books_029_pretrain_v1",
+      "records": 10,
+      "json_errors": 0,
+      "schema_mismatch": 0,
+      "split_mismatch": 0,
+      "missing_text": 0,
+      "duplicate_within_file": 0,
+      "duplicate_cross_split": 0,
+      "quality_flags": {},
+      "length_buckets": {
+        "80-199": 6,
+        "500-999": 1,
+        "200-499": 3
+      },
+      "metadata_missing": 0,
+      "metadata_pii_flags_nonempty": 0,
+      "noise_ratio_records": 10,
+      "noise_ratio_sum": 0.05585796106997683,
+      "source_zip_counts": {
+        "01.데이터/1.Training/라벨링데이터/TL_320.zip": 10
+      },
+      "truncated_at_max_lines": true,
+      "avg_noise_ratio_mean": 0.005585796106997683
+    },
+    "pretrain_val": {
+      "path": "data/02_clean/purchased_books_029/full_2026-06-05_0549_pretrain_only/pretrain/val.jsonl",
+      "exists": true,
+      "expected_split": "val",
+      "expected_schema": "purchased_books_029_pretrain_v1",
+      "records": 10,
+      "json_errors": 0,
+      "schema_mismatch": 0,
+      "split_mismatch": 0,
+      "missing_text": 0,
+      "duplicate_within_file": 0,
+      "duplicate_cross_split": 0,
+      "quality_flags": {},
+      "length_buckets": {
+        "200-499": 5,
+        "80-199": 5
+      },
+      "metadata_missing": 0,
+      "metadata_pii_flags_nonempty": 0,
+      "noise_ratio_records": 10,
+      "noise_ratio_sum": 0.24210996163388132,
+      "source_zip_counts": {
+        "01.데이터/2.Validation/라벨링데이터/VL_000.zip": 10
+      },
+      "truncated_at_max_lines": true,
+      "avg_noise_ratio_mean": 0.02421099616338813
+    }
+  },
+  "blocking_issues": [],
+  "validation_status": "pass",
+  "notes": [
+    "This report intentionally does not include raw text samples.",
+    "Raw JSONL files must not be exported to public repositories."
+  ]
+}

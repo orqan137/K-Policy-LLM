@@ -1,0 +1,8 @@
+[rsync] start_utc=2026-06-08T10:47:34Z
+[rsync] root=/DATA/castle
+[rsync] log=/DATA/castle/projects/make_llm/results/run_logs/rsync_v0_0_8_transfer_resume_2026-06-08_104733.log
+[rsync] pid_path=/DATA/castle/projects/make_llm/results/run_logs/rsync_v0_0_8_transfer_resume_2026-06-08_104733.pid
+[rsync] remote_dest=gpuadmin@172.20.81.18:/DATA/castle
+[rsync] ssh_cmd_is_set=yes
+rsync: --append cannot be used with --whole-file
+rsync error: syntax or usage error (code 1) at main.c(1795) [client=3.2.7]

@@ -1,0 +1,43 @@
+{
+  "created_at_utc": "2026-06-05T05:49:13Z",
+  "finished_at_utc": "2026-06-05T07:37:15Z",
+  "elapsed_seconds": 6481.550767,
+  "script": "scripts/prepare_029_purchased_books.py",
+  "command": "scripts/prepare_029_purchased_books.py --output-dir data/02_clean/purchased_books_029/full_2026-06-05_0549_pretrain_only",
+  "env_path": "/DATA/castle/envs/make_llm/.venv",
+  "root": "/DATA/castle/projects/make_llm/data/029.대규모 구매도서 기반 한국어 말뭉치 데이터",
+  "output_dir": "data/02_clean/purchased_books_029/full_2026-06-05_0549_pretrain_only",
+  "write_sft_normalization": false,
+  "limits": {
+    "min_pretrain_chars": 80,
+    "min_prompt_chars": 5,
+    "min_completion_chars": 5,
+    "max_text_members": null,
+    "max_paragraphs": null
+  },
+  "counts": {
+    "zip:train:label": 58,
+    "text_members_seen": 5823,
+    "paragraphs_seen": 57425505,
+    "pretrain_train": 14015523,
+    "drop_pretrain:too_short": 36172210,
+    "drop_pretrain:phone": 40405,
+    "drop_pretrain:exact_duplicate": 4787942,
+    "drop_pretrain:resident_registration_number_pattern": 1259,
+    "drop_pretrain:low_character_diversity": 297,
+    "zip:val:label": 21,
+    "pretrain_val": 2443208
+  },
+  "outputs": {
+    "pretrain_train": "pretrain/train.jsonl",
+    "pretrain_val": "pretrain/val.jsonl",
+    "sft_train": "sft_text_normalization/train.jsonl",
+    "sft_val": "sft_text_normalization/val.jsonl"
+  },
+  "notes": [
+    "Label JSON files are the primary source for cleaned pretraining text.",
+    "Raw TSV files are retained for provenance/audit and are not duplicated into pretrain output.",
+    "SFT text-normalization candidates are separated from pretrain outputs.",
+    "Public export must not include raw text or raw JSONL outputs."
+  ]
+}

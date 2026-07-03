@@ -1,0 +1,29 @@
+[2026-06-15T04:54:47Z] wrap mode start threshold_gib=96 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-15T04:54:47Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/generate_checkpoint_samples.py --checkpoint-dir /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00003640 --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --prompts /DATA/castle/projects/make_llm/results/03_evals/qualitative/v0_0_9_sft_step3640_quick_probe_2026-06-15/probe_prompts.jsonl --output /DATA/castle/projects/make_llm/results/03_evals/qualitative/v0_0_9_sft_step3640_quick_probe_2026-06-15/generations.jsonl --device cuda:0 --dtype bf16 --max-new-tokens 160 --temperature 0.0 --repetition-penalty 1.08 --no-repeat-ngram-size 4 
+[2026-06-15T04:54:47Z] launched child_pid=3558367 process_group=3558367
+[2026-06-15T04:54:47Z] mem_available_gib=194 threshold_gib=96
+`torch_dtype` is deprecated! Use `dtype` instead!
+[2026-06-15T04:54:57Z] mem_available_gib=193 threshold_gib=96
+{
+  "started_at_utc": "2026-06-15T04:54:53Z",
+  "checkpoint_dir": "results/02_training_runs/v0_0_9_targeted_cpt_sft_2026-06-15_030729/checkpoint_best_eval_step_00003640",
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "prompts": "results/03_evals/qualitative/v0_0_9_sft_step3640_quick_probe_2026-06-15/probe_prompts.jsonl",
+  "output": "results/03_evals/qualitative/v0_0_9_sft_step3640_quick_probe_2026-06-15/generations.jsonl",
+  "device": "cuda:0",
+  "device_resolved": "cuda:0",
+  "dtype": "bf16",
+  "max_input_tokens": 4096,
+  "max_new_tokens": 160,
+  "temperature": 0.0,
+  "top_p": 0.9,
+  "top_k": 50,
+  "repetition_penalty": 1.08,
+  "no_repeat_ngram_size": 4,
+  "seed": 42,
+  "ended_at_utc": "2026-06-15T04:54:58Z",
+  "elapsed_seconds": 7.004430770874023,
+  "examples": 14,
+  "model_parameters": 1220921344
+}
+[2026-06-15T04:55:07Z] wrap mode finished child_pid=3558367 exit_code=0

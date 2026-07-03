@@ -1,0 +1,7 @@
+created_at_utc=2026-06-22_024235
+project_root=/DATA/castle/projects/make_llm
+host=kfri-node1
+user=gpuadmin
+kernel=Linux kfri-node1 5.15.0-124-generic #134-Ubuntu SMP Fri Sep 27 20:20:17 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+canonical_env=/DATA/castle/envs/make_llm/.venv
+Python 3.10.12

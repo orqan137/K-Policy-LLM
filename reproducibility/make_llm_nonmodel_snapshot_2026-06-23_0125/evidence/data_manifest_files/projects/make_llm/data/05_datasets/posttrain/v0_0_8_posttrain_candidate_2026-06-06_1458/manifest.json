@@ -1,0 +1,411 @@
+{
+  "args": {
+    "aihub121_dpo_train_cap": 1800,
+    "aihub121_dpo_val_cap": 300,
+    "aihub121_sft_train_cap": 4000,
+    "aihub121_sft_val_cap": 600,
+    "generated_current_eval_cap": 0,
+    "generated_current_train_cap": 3,
+    "generated_current_val_cap": 0,
+    "generated_dpo_train_cap": 1400,
+    "generated_dpo_val_cap": 200,
+    "generated_format_eval_cap": 160,
+    "generated_format_train_cap": 1200,
+    "generated_format_val_cap": 160,
+    "generated_refusal_eval_cap": 300,
+    "generated_refusal_train_cap": 2200,
+    "generated_refusal_val_cap": 300,
+    "generated_shortqa_eval_cap": 600,
+    "generated_shortqa_train_cap": 5000,
+    "generated_shortqa_val_cap": 600,
+    "include_maywell_preference": false,
+    "maywell_dpo_train_cap": 0,
+    "maywell_dpo_val_cap": 0,
+    "maywell_sft_train_cap": 1000,
+    "maywell_sft_val_cap": 150,
+    "numeric_sft_eval_cap": 1000,
+    "numeric_sft_train_cap": 6000,
+    "numeric_sft_val_cap": 1000,
+    "numeric_split_policy": "archive_holdout_existing",
+    "output_root": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain",
+    "run_name": "v0_0_8_posttrain_candidate_2026-06-06_1458",
+    "seed": 808
+  },
+  "base_gate_required": true,
+  "builder": "scripts/build_v0_0_8_posttrain_packs.py",
+  "builder_script_sha256": "b515e41a42d9adcc2a594b87caf62ce936b628624910b9f8280466e6c9e61825",
+  "command": "scripts/build_v0_0_8_posttrain_packs.py --run-name v0_0_8_posttrain_candidate_2026-06-06_1458 --aihub121-sft-train-cap 4000 --aihub121-sft-val-cap 600 --maywell-sft-train-cap 1000 --maywell-sft-val-cap 150 --numeric-sft-train-cap 6000 --numeric-sft-val-cap 1000 --numeric-sft-eval-cap 1000 --aihub121-dpo-train-cap 1800 --aihub121-dpo-val-cap 300 --generated-shortqa-train-cap 5000 --generated-shortqa-val-cap 600 --generated-shortqa-eval-cap 600 --generated-format-train-cap 1200 --generated-format-val-cap 160 --generated-format-eval-cap 160 --generated-refusal-train-cap 2200 --generated-refusal-val-cap 300 --generated-refusal-eval-cap 300 --generated-current-train-cap 3 --generated-current-val-cap 0 --generated-current-eval-cap 0 --generated-dpo-train-cap 1400 --generated-dpo-val-cap 200",
+  "counts": {
+    "dpo": {
+      "train": 5122,
+      "val": 278
+    },
+    "grpo_numeric": {
+      "eval": 750,
+      "train": 4665,
+      "val": 778
+    },
+    "sft": {
+      "eval": 1784,
+      "train": 20436,
+      "val": 2781
+    }
+  },
+  "created_at": "2026-06-06T14:56:14Z",
+  "cross_split_dedupe": {
+    "dpo_prompt": {
+      "train": 340,
+      "val": 30
+    },
+    "sft_prompt": {
+      "eval": 292,
+      "train": 1677,
+      "val": 252
+    }
+  },
+  "dataset_id": "v0_0_8_posttrain_candidate_2026-06-06_1458",
+  "dpo_train_by_source_group": {
+    "aihub121_general_preference": 1624,
+    "domain_election_preference": 2230,
+    "format_control_preference": 423,
+    "grounded_refusal_preference": 418,
+    "short_qa_preference": 427
+  },
+  "dpo_val_sft_prompt_overlap_dropped": 453,
+  "grpo_numeric_content_dedupe": {
+    "eval": 250,
+    "train": 1335,
+    "val": 222
+  },
+  "grpo_numeric_table_family_overlap": {
+    "train_eval_overlap": 0,
+    "train_val_overlap": 0,
+    "val_eval_overlap": 0
+  },
+  "input_fingerprints": {
+    "aihub121_dpo_train": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/train.jsonl",
+      "size_bytes": 101298119
+    },
+    "aihub121_dpo_val": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/val.jsonl",
+      "size_bytes": 12533294
+    },
+    "aihub121_sft_train": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/train.jsonl",
+      "size_bytes": 44059653
+    },
+    "aihub121_sft_val": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/val.jsonl",
+      "size_bytes": 5546034
+    },
+    "election_dpo_train": {
+      "mtime_ns": 1779969123500432118,
+      "path": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146/train.jsonl",
+      "size_bytes": 14238717
+    },
+    "election_dpo_val": {
+      "mtime_ns": 1779969123628420312,
+      "path": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146/val.jsonl",
+      "size_bytes": 1951510
+    },
+    "election_eval": {
+      "mtime_ns": 1779872785808792619,
+      "path": "data/05_datasets/eval/election_grounded_v0_0_3/eval.jsonl",
+      "size_bytes": 2244751
+    },
+    "election_sft_train": {
+      "mtime_ns": 1779872785644807525,
+      "path": "data/05_datasets/sft/election_grounded_v0_0_3/train.jsonl",
+      "size_bytes": 22821321
+    },
+    "election_sft_val": {
+      "mtime_ns": 1779872785776795527,
+      "path": "data/05_datasets/sft/election_grounded_v0_0_3/val.jsonl",
+      "size_bytes": 3098546
+    },
+    "maywell_dpo_train": {
+      "mtime_ns": 1780641811702093794,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference/train.jsonl",
+      "size_bytes": 234656040
+    },
+    "maywell_dpo_val": {
+      "mtime_ns": 1780641811786086764,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference/val.jsonl",
+      "size_bytes": 2463778
+    },
+    "maywell_sft_train": {
+      "mtime_ns": 1780641800115063180,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/train.jsonl",
+      "size_bytes": 7525395211
+    },
+    "maywell_sft_val": {
+      "mtime_ns": 1780641802566858096,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/val.jsonl",
+      "size_bytes": 75108549
+    },
+    "numeric_review": {
+      "mtime_ns": 1779707831208416444,
+      "path": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/turnout_numeric_qa_review.jsonl",
+      "size_bytes": 58575250
+    }
+  },
+  "known_risks": [
+    "SFT must not start for official candidate until base generation gate passes.",
+    "Domain grounded SFT remains small; report this limitation rather than hiding it with blind duplication.",
+    "Maywell SFT quality varies and is capped.",
+    "Maywell preference is excluded by default because sample audit found label inversions.",
+    "GRPO numeric reward requires a trainer smoke before official use.",
+    "DPO train may share prompts with SFT train because DPO is a staged preference refinement after SFT; DPO val is filtered to avoid SFT prompt overlap."
+  ],
+  "outputs": {
+    "dpo_train": "data/05_datasets/posttrain/v0_0_8_posttrain_candidate_2026-06-06_1458/dpo/train.jsonl",
+    "dpo_val": "data/05_datasets/posttrain/v0_0_8_posttrain_candidate_2026-06-06_1458/dpo/val.jsonl",
+    "grpo_numeric_eval": "data/05_datasets/posttrain/v0_0_8_posttrain_candidate_2026-06-06_1458/grpo_numeric/eval.jsonl",
+    "grpo_numeric_train": "data/05_datasets/posttrain/v0_0_8_posttrain_candidate_2026-06-06_1458/grpo_numeric/train.jsonl",
+    "grpo_numeric_val": "data/05_datasets/posttrain/v0_0_8_posttrain_candidate_2026-06-06_1458/grpo_numeric/val.jsonl",
+    "sft_eval": "data/05_datasets/posttrain/v0_0_8_posttrain_candidate_2026-06-06_1458/sft/eval.jsonl",
+    "sft_train": "data/05_datasets/posttrain/v0_0_8_posttrain_candidate_2026-06-06_1458/sft/train.jsonl",
+    "sft_val": "data/05_datasets/posttrain/v0_0_8_posttrain_candidate_2026-06-06_1458/sft/val.jsonl"
+  },
+  "purpose": "v0.0.8 post-training candidate pack for Korean political/legal/policy chatbot LLM",
+  "sft_train_by_source_group": {
+    "aihub121_general_sft": 3989,
+    "current_fact_anchored": 2,
+    "domain_election_grounded": 2380,
+    "domain_numeric_turnout": 4665,
+    "format_control": 1200,
+    "grounded_refusal": 2200,
+    "maywell_sft_capped": 1000,
+    "short_qa_core": 5000
+  },
+  "source_decisions": [
+    {
+      "decision": "use_after_schema_quality_check",
+      "reason": "domain grounded core",
+      "rows_in": 2720,
+      "rows_out": 2720,
+      "source": "data/05_datasets/sft/election_grounded_v0_0_3/train.jsonl",
+      "target": "sft/train"
+    },
+    {
+      "decision": "use_after_schema_quality_check",
+      "reason": "domain grounded core",
+      "rows_in": 386,
+      "rows_out": 386,
+      "source": "data/05_datasets/sft/election_grounded_v0_0_3/val.jsonl",
+      "target": "sft/val"
+    },
+    {
+      "decision": "use_after_schema_quality_check",
+      "reason": "held-out grounded eval",
+      "rows_in": 211,
+      "rows_out": 211,
+      "source": "data/05_datasets/eval/election_grounded_v0_0_3/eval.jsonl",
+      "target": "sft/eval"
+    },
+    {
+      "caps": {
+        "eval": 1000,
+        "train": 6000,
+        "val": 1000
+      },
+      "decision": "use_numeric_split_policy:archive_holdout_existing",
+      "raw_rows": 36365,
+      "raw_split_counts": {
+        "eval": 9246,
+        "train": 14258,
+        "val": 12861
+      },
+      "reason": "official pack uses archive-level held-out numeric eval; source_table_id hash is reserved for reward smoke",
+      "source": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/turnout_numeric_qa_review.jsonl",
+      "target": "sft + grpo_numeric"
+    },
+    {
+      "cap": 4000,
+      "decision": "cap_use_after_schema_quality_check",
+      "reason": "general Korean instruction support",
+      "rows_in": 4000,
+      "rows_out": 3991,
+      "source": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/train.jsonl",
+      "target": "sft/train"
+    },
+    {
+      "cap": 600,
+      "decision": "cap_use_after_schema_quality_check",
+      "reason": "general Korean instruction support",
+      "rows_in": 600,
+      "rows_out": 600,
+      "source": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/val.jsonl",
+      "target": "sft/val"
+    },
+    {
+      "cap": 1000,
+      "decision": "reservoir_cap_use_after_schema_quality_check",
+      "reason": "chat diversity support; capped to avoid dominating domain objective",
+      "rows_in": 1000,
+      "rows_out": 1000,
+      "source": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/train.jsonl",
+      "target": "sft/train"
+    },
+    {
+      "cap": 150,
+      "decision": "reservoir_cap_use_after_schema_quality_check",
+      "reason": "chat diversity support; capped to avoid dominating domain objective",
+      "rows_in": 150,
+      "rows_out": 150,
+      "source": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/val.jsonl",
+      "target": "sft/val"
+    },
+    {
+      "caps": {
+        "eval": 600,
+        "train": 5000,
+        "val": 600
+      },
+      "decision": "generate_with_caps",
+      "reason": "short QA, arithmetic, and explicit EOS recovery",
+      "rows_generated": 6624,
+      "rows_out": {
+        "eval": 537,
+        "train": 5000,
+        "val": 538
+      },
+      "source": "purpose_built_synthetic",
+      "source_group": "short_qa_core",
+      "target": "sft/train+val+eval"
+    },
+    {
+      "caps": {
+        "eval": 160,
+        "train": 1200,
+        "val": 160
+      },
+      "decision": "generate_with_caps",
+      "reason": "strict JSON/label format control",
+      "rows_generated": 1440,
+      "rows_out": {
+        "eval": 106,
+        "train": 1200,
+        "val": 113
+      },
+      "source": "purpose_built_synthetic",
+      "source_group": "format_control",
+      "target": "sft/train+val+eval"
+    },
+    {
+      "caps": {
+        "eval": 300,
+        "train": 2200,
+        "val": 300
+      },
+      "decision": "generate_with_caps",
+      "reason": "refuse or express uncertainty when source evidence is absent",
+      "rows_generated": 2880,
+      "rows_out": {
+        "eval": 222,
+        "train": 2200,
+        "val": 246
+      },
+      "source": "purpose_built_synthetic",
+      "source_group": "grounded_refusal",
+      "target": "sft/train+val+eval"
+    },
+    {
+      "caps": {
+        "eval": 0,
+        "train": 3,
+        "val": 0
+      },
+      "decision": "generate_with_caps",
+      "reason": "small dated current-fact anchor; kept tiny because it ages",
+      "rows_generated": 3,
+      "rows_out": {
+        "eval": 0,
+        "train": 2,
+        "val": 0
+      },
+      "source": "purpose_built_synthetic",
+      "source_group": "current_fact_anchored",
+      "target": "sft/train+val+eval"
+    },
+    {
+      "decision": "use_after_preference_schema_quality_check",
+      "reason": "domain grounded preference core",
+      "rows_in": 2720,
+      "rows_out": 2570,
+      "source": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146/train.jsonl",
+      "target": "dpo/train"
+    },
+    {
+      "decision": "use_after_preference_schema_quality_check",
+      "reason": "domain grounded preference core",
+      "rows_in": 386,
+      "rows_out": 365,
+      "source": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146/val.jsonl",
+      "target": "dpo/val"
+    },
+    {
+      "cap": 1800,
+      "decision": "reservoir_quality_cap_use",
+      "reason": "general preference support after coarse quality filter",
+      "rows_in": 1800,
+      "rows_out": 1624,
+      "source": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/train.jsonl",
+      "target": "dpo/train"
+    },
+    {
+      "cap": 300,
+      "decision": "reservoir_quality_cap_use",
+      "reason": "general preference support after coarse quality filter",
+      "rows_in": 300,
+      "rows_out": 273,
+      "source": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/val.jsonl",
+      "target": "dpo/val"
+    },
+    {
+      "decision": "exclude_by_default",
+      "reason": "sample audit found chosen/rejected quality inversions; requires relabel/review before DPO",
+      "source": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference/train.jsonl",
+      "target": "dpo/train"
+    },
+    {
+      "caps": {
+        "train": 1400,
+        "val": 200
+      },
+      "decision": "generate_with_caps",
+      "reason": "preference data for concise answers, exact format, and evidence-absent refusal",
+      "rows_generated": 1500,
+      "rows_out": {
+        "train": 1268,
+        "val": 123
+      },
+      "source": "purpose_built_synthetic",
+      "source_group": "short_qa_preference + format_control_preference + grounded_refusal_preference",
+      "target": "dpo/train+val"
+    }
+  ],
+  "split_policy": {
+    "domain_grounded": "reuse existing v0.0.3 train/val/eval family split",
+    "dpo": "domain DPO all plus coarse-filtered AIHub121 preference; Maywell preference excluded by default",
+    "general_sft": "source-provided train/val split with caps",
+    "maywell_sft": "deterministic reservoir cap to avoid source-order bias",
+    "numeric": "archive-level held-out split for official eval"
+  },
+  "trainable_files": {
+    "dpo/train.jsonl": true,
+    "dpo/val.jsonl": false,
+    "grpo_numeric/eval.jsonl": false,
+    "grpo_numeric/train.jsonl": true,
+    "grpo_numeric/val.jsonl": false,
+    "sft/eval.jsonl": false,
+    "sft/train.jsonl": true,
+    "sft/val.jsonl": false
+  },
+  "training_glob_policy": "Training scripts must use explicit train files only. Recursive globs over this pack directory are forbidden."
+}

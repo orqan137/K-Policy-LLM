@@ -1,0 +1,41 @@
+{
+  "dataset": "HuggingFaceFW/fineweb-2",
+  "subset": "kor_Hang",
+  "split": "train",
+  "purpose": "v0.0.8 FineWeb2 Korean partial probe before selecting 9.5B-10.5B token sample",
+  "started_at_utc": "2026-06-06T13:41:56Z",
+  "completed_at_utc": "2026-06-06T13:56:14Z",
+  "local_dir": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset",
+  "snapshot_download_result": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset",
+  "selected_train_shards": [
+    {
+      "path": "data/kor_Hang/train/000_00000.parquet",
+      "size": 4844133014
+    },
+    {
+      "path": "data/kor_Hang/train/000_00001.parquet",
+      "size": 4844302261
+    }
+  ],
+  "selected_bytes": 9688435275,
+  "downloaded_files": [
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00000.parquet",
+      "expected_size": 4844133014,
+      "exists": true,
+      "actual_size": 4844133014
+    },
+    {
+      "path": "/DATA/castle/projects/make_llm/data/00_raw_external/huggingface/fineweb2_kor_hang_subset/data/kor_Hang/train/000_00001.parquet",
+      "expected_size": 4844302261,
+      "exists": true,
+      "actual_size": 4844302261
+    }
+  ],
+  "max_workers": 1,
+  "notes": [
+    "Only selected train parquet shards are downloaded.",
+    "The test split is intentionally excluded from pretraining download.",
+    "Token count must be estimated locally with the project tokenizer before deciding final shard count."
+  ]
+}

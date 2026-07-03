@@ -1,0 +1,1654 @@
+{
+  "run_stamp_utc": "2026-05-14_0554",
+  "raw_root": "/DATA/castle/projects/make_llm/data/00_raw_zips/023",
+  "inventory_csv": "/DATA/castle/projects/make_llm/results/00_data_audit/make_llm_2026-05-14_0554_023_raw_zip_inventory.csv",
+  "labels": {
+    "Training::TL_국정감사": {
+      "records": 14344,
+      "unique_pairs_in_zip": 14344,
+      "filename_pair_missing": 0,
+      "bad_answer_shape": 0,
+      "context_chars": {
+        "min": 26,
+        "p25": 1619,
+        "median": 2555,
+        "p75": 3393,
+        "p95": 5448,
+        "max": 47955,
+        "mean": 2690.3
+      },
+      "context_learn_chars": {
+        "min": 4,
+        "p25": 239,
+        "median": 411,
+        "p75": 509,
+        "p95": 754,
+        "max": 1354,
+        "mean": 402.22
+      },
+      "summary_q_chars": {
+        "min": 9,
+        "p25": 49,
+        "median": 68,
+        "p75": 91,
+        "p95": 132,
+        "max": 477,
+        "mean": 73.25
+      },
+      "summary_a_chars": {
+        "min": 2,
+        "p25": 89,
+        "median": 113,
+        "p75": 141,
+        "p95": 220,
+        "max": 944,
+        "mean": 121.31
+      },
+      "question_comment_chars": {
+        "min": 2,
+        "p25": 159,
+        "median": 299,
+        "p75": 544,
+        "p95": 1325,
+        "max": 5245,
+        "mean": 439.44
+      },
+      "question_keyword_count": {
+        "min": 0,
+        "p25": 3,
+        "median": 5,
+        "p75": 7,
+        "p95": 11,
+        "max": 52,
+        "mean": 5.49
+      },
+      "answer_comment_chars": {
+        "min": 2,
+        "p25": 73,
+        "median": 152,
+        "p75": 261,
+        "p95": 555,
+        "max": 10178,
+        "mean": 200.94
+      },
+      "answer_keyword_count": {
+        "min": 0,
+        "p25": 2,
+        "median": 4,
+        "p75": 6,
+        "p95": 10,
+        "max": 26,
+        "mean": 4.26
+      },
+      "qna_type": {
+        "추출형": 13198,
+        "단답형": 1146
+      },
+      "meeting_name": {
+        "국정감사": 14344
+      },
+      "generation_number_top": {
+        "20": 8197,
+        "21": 3323,
+        "16": 784,
+        "17": 738,
+        "18": 667,
+        "19": 635
+      },
+      "answerer_affiliation_position_top": {
+        "|증인": 220,
+        "보건복지부|장관": 191,
+        "국방부|장관": 182,
+        "산업통상자원부|장관": 167,
+        "외교부|장관": 166,
+        "기획재정부|부총리겸장관": 159,
+        "서울특별시|시장": 137,
+        "|참고인": 130,
+        "해양수산부|장관": 130,
+        "문화체육관광부|장관": 119,
+        "국토교통부|장관": 114,
+        "법무부|장관": 111,
+        "통일부|장관": 111,
+        "행정안전부|장관": 109,
+        "농림축산식품부|장관": 107,
+        "고용노동부|장관": 106,
+        "환경부|장관": 104,
+        "농촌진흥청|청장": 94,
+        "한국은행|총재": 91,
+        "과학기술정보통신부|장관": 89
+      },
+      "record_fields": {
+        "filename": 14344,
+        "original": 14344,
+        "id": 14344,
+        "date": 14344,
+        "conference_number": 14344,
+        "question_number": 14344,
+        "meeting_name": 14344,
+        "generation_number": 14344,
+        "committee_name": 14344,
+        "meeting_number": 14344,
+        "session_number": 14344,
+        "agenda": 14344,
+        "law": 14344,
+        "qna_type": 14344,
+        "context": 14344,
+        "context_learn": 14344,
+        "context_summary": 14344,
+        "questioner_name": 14344,
+        "questioner_ID": 14344,
+        "questioner_ISNI": 14344,
+        "questioner_affiliation": 14344,
+        "questioner_position": 14344,
+        "question": 14344,
+        "answerer_name": 14344,
+        "answerer_ID": 14344,
+        "answerer_ISNI": 14344,
+        "answerer_affiliation": 14344,
+        "answerer_position": 14344,
+        "answer": 14344
+      },
+      "answer_fields": {
+        "tag": 14344,
+        "comment": 14344,
+        "keyword": 14344
+      }
+    },
+    "Training::TL_본회의": {
+      "records": 1118,
+      "unique_pairs_in_zip": 1118,
+      "filename_pair_missing": 0,
+      "bad_answer_shape": 0,
+      "context_chars": {
+        "min": 31,
+        "p25": 1728,
+        "median": 3371,
+        "p75": 6457,
+        "p95": 11462,
+        "max": 82243,
+        "mean": 4980.61
+      },
+      "context_learn_chars": {
+        "min": 49,
+        "p25": 194,
+        "median": 293,
+        "p75": 431,
+        "p95": 540,
+        "max": 1099,
+        "mean": 318.45
+      },
+      "summary_q_chars": {
+        "min": 15,
+        "p25": 43,
+        "median": 62,
+        "p75": 82,
+        "p95": 118,
+        "max": 2338,
+        "mean": 67.72
+      },
+      "summary_a_chars": {
+        "min": 12,
+        "p25": 100,
+        "median": 127,
+        "p75": 160,
+        "p95": 239,
+        "max": 541,
+        "mean": 136.98
+      },
+      "question_comment_chars": {
+        "min": 10,
+        "p25": 112,
+        "median": 214,
+        "p75": 364,
+        "p95": 891,
+        "max": 9384,
+        "mean": 385.25
+      },
+      "question_keyword_count": {
+        "min": 0,
+        "p25": 3,
+        "median": 5,
+        "p75": 7,
+        "p95": 10,
+        "max": 21,
+        "mean": 5.42
+      },
+      "answer_comment_chars": {
+        "min": 2,
+        "p25": 136,
+        "median": 226,
+        "p75": 355,
+        "p95": 652,
+        "max": 16401,
+        "mean": 308.58
+      },
+      "answer_keyword_count": {
+        "min": 0,
+        "p25": 3,
+        "median": 5,
+        "p75": 7,
+        "p95": 10,
+        "max": 29,
+        "mean": 4.92
+      },
+      "qna_type": {
+        "추출형": 1034,
+        "단답형": 84
+      },
+      "meeting_name": {
+        "본회의": 1118
+      },
+      "generation_number_top": {
+        "20": 519,
+        "21": 396,
+        "18": 50,
+        "16": 47,
+        "17": 44,
+        "19": 41,
+        "15": 21
+      },
+      "answerer_affiliation_position_top": {
+        "|국무총리": 502,
+        "국방부|장관": 67,
+        "법무부|장관": 57,
+        "|국무총리직무대행": 42,
+        "기획재정부|부총리겸장관": 40,
+        "외교부|장관": 39,
+        "통일부|장관": 34,
+        "교육부|부총리겸장관": 29,
+        "행정안전부|장관": 27,
+        "기획재정부|부총리겸기획재정부장관": 26,
+        "산업통상자원부|장관": 19,
+        "국토교통부|장관": 17,
+        "부총리겸기획재정부|장관": 14,
+        "환경부|장관": 10,
+        "보건복지부|장관": 10,
+        "|부총리겸기획재정부장관": 10,
+        "재정경제부|부총리겸장관": 9,
+        "고용노동부|장관": 8,
+        "교육부|부총리겸교육부장관": 7,
+        "행정자치부|장관": 6
+      },
+      "record_fields": {
+        "filename": 1118,
+        "original": 1118,
+        "id": 1118,
+        "date": 1118,
+        "conference_number": 1118,
+        "question_number": 1118,
+        "meeting_name": 1118,
+        "generation_number": 1118,
+        "committee_name": 1118,
+        "meeting_number": 1118,
+        "session_number": 1118,
+        "agenda": 1118,
+        "law": 1118,
+        "qna_type": 1118,
+        "context": 1118,
+        "context_learn": 1118,
+        "context_summary": 1118,
+        "questioner_name": 1118,
+        "questioner_ID": 1118,
+        "questioner_ISNI": 1118,
+        "questioner_affiliation": 1118,
+        "questioner_position": 1118,
+        "question": 1118,
+        "answerer_name": 1118,
+        "answerer_ID": 1118,
+        "answerer_ISNI": 1118,
+        "answerer_affiliation": 1118,
+        "answerer_position": 1118,
+        "answer": 1118
+      },
+      "answer_fields": {
+        "tag": 1118,
+        "comment": 1118,
+        "keyword": 1118
+      }
+    },
+    "Training::TL_소위원회": {
+      "records": 14413,
+      "unique_pairs_in_zip": 14413,
+      "filename_pair_missing": 0,
+      "bad_answer_shape": 0,
+      "context_chars": {
+        "min": 16,
+        "p25": 584,
+        "median": 1135,
+        "p75": 2101,
+        "p95": 5550,
+        "max": 71596,
+        "mean": 1888.85
+      },
+      "context_learn_chars": {
+        "min": 17,
+        "p25": 407,
+        "median": 477,
+        "p75": 559,
+        "p95": 850,
+        "max": 2066,
+        "mean": 494.81
+      },
+      "summary_q_chars": {
+        "min": 10,
+        "p25": 42,
+        "median": 60,
+        "p75": 82,
+        "p95": 122,
+        "max": 592,
+        "mean": 65.11
+      },
+      "summary_a_chars": {
+        "min": 1,
+        "p25": 88,
+        "median": 116,
+        "p75": 151,
+        "p95": 252,
+        "max": 1497,
+        "mean": 128.53
+      },
+      "question_comment_chars": {
+        "min": 2,
+        "p25": 59,
+        "median": 126,
+        "p75": 254,
+        "p95": 620,
+        "max": 3396,
+        "mean": 199.28
+      },
+      "question_keyword_count": {
+        "min": 0,
+        "p25": 2,
+        "median": 4,
+        "p75": 5,
+        "p95": 9,
+        "max": 34,
+        "mean": 4.11
+      },
+      "answer_comment_chars": {
+        "min": 1,
+        "p25": 82,
+        "median": 171,
+        "p75": 298,
+        "p95": 595,
+        "max": 3328,
+        "mean": 223.69
+      },
+      "answer_keyword_count": {
+        "min": 0,
+        "p25": 2,
+        "median": 4,
+        "p75": 6,
+        "p95": 10,
+        "max": 35,
+        "mean": 4.41
+      },
+      "qna_type": {
+        "추출형": 13324,
+        "단답형": 1089
+      },
+      "meeting_name": {
+        "소위원회": 14413
+      },
+      "generation_number_top": {
+        "20": 8069,
+        "21": 3996,
+        "18": 726,
+        "17": 713,
+        "19": 708,
+        "16": 201
+      },
+      "answerer_affiliation_position_top": {
+        "교육부|차관": 474,
+        "|위원": 465,
+        "|수석전문위원": 387,
+        "환경부|차관": 343,
+        "고용노동부|차관": 329,
+        "기획재정부|제1차관": 326,
+        "국토교통부|제1차관": 317,
+        "기획재정부|세제실장": 308,
+        "농림축산식품부|차관": 306,
+        "보건복지부|차관": 293,
+        "중소벤처기업부|차관": 279,
+        "|전문위원": 267,
+        "행정안전부|차관": 261,
+        "|진술인": 232,
+        "금융위원회|부위원장": 229,
+        "중앙선거관리위원회|사무차장": 227,
+        "해양수산부|차관": 223,
+        "법무부|차관": 219,
+        "산업통상자원부|차관": 219,
+        "법원행정처|차장": 211
+      },
+      "record_fields": {
+        "filename": 14413,
+        "original": 14413,
+        "id": 14413,
+        "date": 14413,
+        "conference_number": 14413,
+        "question_number": 14413,
+        "meeting_name": 14413,
+        "generation_number": 14413,
+        "committee_name": 14413,
+        "meeting_number": 14413,
+        "session_number": 14413,
+        "agenda": 14413,
+        "law": 14413,
+        "qna_type": 14413,
+        "context": 14413,
+        "context_learn": 14413,
+        "context_summary": 14413,
+        "questioner_name": 14413,
+        "questioner_ID": 14413,
+        "questioner_ISNI": 14413,
+        "questioner_affiliation": 14413,
+        "questioner_position": 14413,
+        "question": 14413,
+        "answerer_name": 14413,
+        "answerer_ID": 14413,
+        "answerer_ISNI": 14413,
+        "answerer_affiliation": 14413,
+        "answerer_position": 14413,
+        "answer": 14413
+      },
+      "answer_fields": {
+        "tag": 14413,
+        "comment": 14413,
+        "keyword": 14413
+      }
+    },
+    "Training::TL_예산결산특별위원회": {
+      "records": 1846,
+      "unique_pairs_in_zip": 1846,
+      "filename_pair_missing": 0,
+      "bad_answer_shape": 0,
+      "context_chars": {
+        "min": 41,
+        "p25": 1192,
+        "median": 2386,
+        "p75": 4690,
+        "p95": 7713,
+        "max": 18898,
+        "mean": 3112.92
+      },
+      "context_learn_chars": {
+        "min": 69,
+        "p25": 424,
+        "median": 524,
+        "p75": 764,
+        "p95": 989,
+        "max": 1225,
+        "mean": 590.02
+      },
+      "summary_q_chars": {
+        "min": 16,
+        "p25": 49,
+        "median": 70,
+        "p75": 93,
+        "p95": 137,
+        "max": 252,
+        "mean": 74.12
+      },
+      "summary_a_chars": {
+        "min": 8,
+        "p25": 93,
+        "median": 115,
+        "p75": 145,
+        "p95": 224,
+        "max": 416,
+        "mean": 124.77
+      },
+      "question_comment_chars": {
+        "min": 7,
+        "p25": 150,
+        "median": 277,
+        "p75": 476,
+        "p95": 1093,
+        "max": 3156,
+        "mean": 379.5
+      },
+      "question_keyword_count": {
+        "min": 0,
+        "p25": 3,
+        "median": 5,
+        "p75": 7,
+        "p95": 10,
+        "max": 28,
+        "mean": 5.46
+      },
+      "answer_comment_chars": {
+        "min": 2,
+        "p25": 108,
+        "median": 195,
+        "p75": 326,
+        "p95": 628,
+        "max": 2849,
+        "mean": 249.03
+      },
+      "answer_keyword_count": {
+        "min": 0,
+        "p25": 3,
+        "median": 5,
+        "p75": 7,
+        "p95": 10,
+        "max": 25,
+        "mean": 4.95
+      },
+      "qna_type": {
+        "추출형": 1763,
+        "단답형": 83
+      },
+      "meeting_name": {
+        "예산결산특별위원회": 1846
+      },
+      "generation_number_top": {
+        "20": 1084,
+        "21": 474,
+        "16": 76,
+        "15": 59,
+        "18": 53,
+        "17": 52,
+        "19": 48
+      },
+      "answerer_affiliation_position_top": {
+        "|국무총리": 308,
+        "기획재정부|부총리겸장관": 189,
+        "|진술인": 116,
+        "부총리겸기획재정부|장관": 65,
+        "기획재정부|제2차관": 61,
+        "국토교통부|장관": 50,
+        "기획재정부|부총리겸기획재정부장관": 49,
+        "산업통상자원부|장관": 48,
+        "법무부|장관": 47,
+        "국방부|장관": 41,
+        "행정안전부|장관": 34,
+        "보건복지부|장관": 33,
+        "고용노동부|장관": 27,
+        "문화체육관광부|장관": 27,
+        "통일부|장관": 26,
+        "기획예산처|장관": 24,
+        "외교부|장관": 24,
+        "교육부|부총리겸장관": 22,
+        "농림축산식품부|장관": 19,
+        "|국무총리직무대행": 17
+      },
+      "record_fields": {
+        "filename": 1846,
+        "original": 1846,
+        "id": 1846,
+        "date": 1846,
+        "conference_number": 1846,
+        "question_number": 1846,
+        "meeting_name": 1846,
+        "generation_number": 1846,
+        "committee_name": 1846,
+        "meeting_number": 1846,
+        "session_number": 1846,
+        "agenda": 1846,
+        "qna_type": 1846,
+        "context": 1846,
+        "context_learn": 1846,
+        "context_summary": 1846,
+        "questioner_name": 1846,
+        "questioner_ID": 1846,
+        "questioner_ISNI": 1846,
+        "questioner_affiliation": 1846,
+        "questioner_position": 1846,
+        "question": 1846,
+        "answerer_name": 1846,
+        "answerer_ID": 1846,
+        "answerer_ISNI": 1846,
+        "answerer_affiliation": 1846,
+        "answerer_position": 1846,
+        "answer": 1846,
+        "law": 1845
+      },
+      "answer_fields": {
+        "tag": 1846,
+        "comment": 1846,
+        "keyword": 1846
+      }
+    },
+    "Training::TL_특별위원회": {
+      "records": 3512,
+      "unique_pairs_in_zip": 3512,
+      "filename_pair_missing": 0,
+      "bad_answer_shape": 0,
+      "context_chars": {
+        "min": 38,
+        "p25": 1527,
+        "median": 2410,
+        "p75": 3192,
+        "p95": 5866,
+        "max": 52263,
+        "mean": 2748.62
+      },
+      "context_learn_chars": {
+        "min": 49,
+        "p25": 408,
+        "median": 463,
+        "p75": 524,
+        "p95": 635,
+        "max": 2931,
+        "mean": 469.9
+      },
+      "summary_q_chars": {
+        "min": 11,
+        "p25": 53,
+        "median": 75,
+        "p75": 100,
+        "p95": 145,
+        "max": 355,
+        "mean": 79.71
+      },
+      "summary_a_chars": {
+        "min": 2,
+        "p25": 95,
+        "median": 118,
+        "p75": 144,
+        "p95": 213,
+        "max": 604,
+        "mean": 125.56
+      },
+      "question_comment_chars": {
+        "min": 6,
+        "p25": 166,
+        "median": 306,
+        "p75": 539,
+        "p95": 1481,
+        "max": 4365,
+        "mean": 453.59
+      },
+      "question_keyword_count": {
+        "min": 0,
+        "p25": 4,
+        "median": 6,
+        "p75": 8,
+        "p95": 13,
+        "max": 72,
+        "mean": 6.27
+      },
+      "answer_comment_chars": {
+        "min": 2,
+        "p25": 102,
+        "median": 206,
+        "p75": 363,
+        "p95": 838,
+        "max": 4971,
+        "mean": 288.22
+      },
+      "answer_keyword_count": {
+        "min": 0,
+        "p25": 3,
+        "median": 5,
+        "p75": 7,
+        "p95": 11,
+        "max": 50,
+        "mean": 5.2
+      },
+      "qna_type": {
+        "추출형": 3258,
+        "단답형": 254
+      },
+      "meeting_name": {
+        "특별위원회": 3512
+      },
+      "generation_number_top": {
+        "20": 2359,
+        "21": 550,
+        "19": 186,
+        "18": 147,
+        "17": 138,
+        "16": 88,
+        "15": 44
+      },
+      "answerer_affiliation_position_top": {
+        "|진술인": 422,
+        "|대법관후보자": 388,
+        "|국무총리후보자": 259,
+        "|참고인": 143,
+        "통일부|장관": 84,
+        "중앙선거관리위원회|사무총장": 77,
+        "중앙선거관리위원회|위원후보자": 75,
+        "문화체육관광부|장관": 75,
+        "헌법재판소|소장후보자": 71,
+        "|대법원장후보자": 69,
+        "|증인": 55,
+        "|헌법재판소재판관후보자": 53,
+        "법무부|장관": 52,
+        "기획재정부|제1차관": 51,
+        "경찰청|청장": 42,
+        "교육부|차관": 38,
+        "산업통상자원부|차관": 36,
+        "|위원": 33,
+        "산업통상자원부|장관": 33,
+        "|헌법재판소소장후보자": 32
+      },
+      "record_fields": {
+        "filename": 3512,
+        "original": 3512,
+        "id": 3512,
+        "date": 3512,
+        "conference_number": 3512,
+        "question_number": 3512,
+        "meeting_name": 3512,
+        "generation_number": 3512,
+        "committee_name": 3512,
+        "meeting_number": 3512,
+        "session_number": 3512,
+        "agenda": 3512,
+        "law": 3512,
+        "qna_type": 3512,
+        "context": 3512,
+        "context_learn": 3512,
+        "context_summary": 3512,
+        "questioner_name": 3512,
+        "questioner_ID": 3512,
+        "questioner_ISNI": 3512,
+        "questioner_affiliation": 3512,
+        "questioner_position": 3512,
+        "question": 3512,
+        "answerer_name": 3512,
+        "answerer_ID": 3512,
+        "answerer_ISNI": 3512,
+        "answerer_affiliation": 3512,
+        "answerer_position": 3512,
+        "answer": 3512
+      },
+      "answer_fields": {
+        "tag": 3512,
+        "comment": 3512,
+        "keyword": 3512
+      }
+    },
+    "Validation::VL_국정감사": {
+      "records": 1792,
+      "unique_pairs_in_zip": 1792,
+      "filename_pair_missing": 0,
+      "bad_answer_shape": 0,
+      "context_chars": {
+        "min": 31,
+        "p25": 1599,
+        "median": 2465,
+        "p75": 3351,
+        "p95": 5262,
+        "max": 16523,
+        "mean": 2637.63
+      },
+      "context_learn_chars": {
+        "min": 43,
+        "p25": 230,
+        "median": 406,
+        "p75": 508,
+        "p95": 757,
+        "max": 1262,
+        "mean": 399.12
+      },
+      "summary_q_chars": {
+        "min": 12,
+        "p25": 50,
+        "median": 68,
+        "p75": 90,
+        "p95": 129,
+        "max": 263,
+        "mean": 72.27
+      },
+      "summary_a_chars": {
+        "min": 8,
+        "p25": 89,
+        "median": 112,
+        "p75": 140,
+        "p95": 217,
+        "max": 526,
+        "mean": 120.0
+      },
+      "question_comment_chars": {
+        "min": 5,
+        "p25": 153,
+        "median": 288,
+        "p75": 538,
+        "p95": 1388,
+        "max": 4272,
+        "mean": 438.87
+      },
+      "question_keyword_count": {
+        "min": 0,
+        "p25": 3,
+        "median": 5,
+        "p75": 7,
+        "p95": 11,
+        "max": 46,
+        "mean": 5.53
+      },
+      "answer_comment_chars": {
+        "min": 2,
+        "p25": 71,
+        "median": 147,
+        "p75": 245,
+        "p95": 522,
+        "max": 1527,
+        "mean": 190.16
+      },
+      "answer_keyword_count": {
+        "min": 0,
+        "p25": 2,
+        "median": 4,
+        "p75": 6,
+        "p95": 9,
+        "max": 27,
+        "mean": 4.31
+      },
+      "qna_type": {
+        "추출형": 1639,
+        "단답형": 153
+      },
+      "meeting_name": {
+        "국정감사": 1792
+      },
+      "generation_number_top": {
+        "20": 1028,
+        "21": 429,
+        "17": 104,
+        "16": 83,
+        "18": 77,
+        "19": 71
+      },
+      "answerer_affiliation_position_top": {
+        "보건복지부|장관": 26,
+        "|증인": 24,
+        "국방부|장관": 23,
+        "법무부|장관": 21,
+        "|참고인": 20,
+        "산업통상자원부|장관": 18,
+        "고용노동부|장관": 18,
+        "통일부|장관": 17,
+        "국토교통부|장관": 17,
+        "기획재정부|부총리겸장관": 17,
+        "해양수산부|장관": 16,
+        "국세청|청장": 15,
+        "문화체육관광부|장관": 13,
+        "행정안전부|장관": 13,
+        "해양경찰청|청장": 12,
+        "여성가족부|장관": 12,
+        "환경부|장관": 12,
+        "방송문화진흥회|이사장": 12,
+        "농촌진흥청|청장": 12,
+        "한국은행|총재": 11
+      },
+      "record_fields": {
+        "filename": 1792,
+        "original": 1792,
+        "id": 1792,
+        "date": 1792,
+        "conference_number": 1792,
+        "question_number": 1792,
+        "meeting_name": 1792,
+        "generation_number": 1792,
+        "committee_name": 1792,
+        "meeting_number": 1792,
+        "session_number": 1792,
+        "agenda": 1792,
+        "law": 1792,
+        "qna_type": 1792,
+        "context": 1792,
+        "context_learn": 1792,
+        "context_summary": 1792,
+        "questioner_name": 1792,
+        "questioner_ID": 1792,
+        "questioner_ISNI": 1792,
+        "questioner_affiliation": 1792,
+        "questioner_position": 1792,
+        "question": 1792,
+        "answerer_name": 1792,
+        "answerer_ID": 1792,
+        "answerer_ISNI": 1792,
+        "answerer_affiliation": 1792,
+        "answerer_position": 1792,
+        "answer": 1792
+      },
+      "answer_fields": {
+        "tag": 1792,
+        "comment": 1792,
+        "keyword": 1792
+      }
+    },
+    "Validation::VL_본회의": {
+      "records": 139,
+      "unique_pairs_in_zip": 139,
+      "filename_pair_missing": 0,
+      "bad_answer_shape": 0,
+      "context_chars": {
+        "min": 103,
+        "p25": 1932,
+        "median": 3565,
+        "p75": 6660,
+        "p95": 10443,
+        "max": 73836,
+        "mean": 6134.02
+      },
+      "context_learn_chars": {
+        "min": 89,
+        "p25": 199,
+        "median": 295,
+        "p75": 419,
+        "p95": 583,
+        "max": 1026,
+        "mean": 323.3
+      },
+      "summary_q_chars": {
+        "min": 21,
+        "p25": 46,
+        "median": 61,
+        "p75": 81,
+        "p95": 123,
+        "max": 180,
+        "mean": 67.81
+      },
+      "summary_a_chars": {
+        "min": 29,
+        "p25": 103,
+        "median": 133,
+        "p75": 158,
+        "p95": 217,
+        "max": 442,
+        "mean": 136.42
+      },
+      "question_comment_chars": {
+        "min": 17,
+        "p25": 141,
+        "median": 259,
+        "p75": 421,
+        "p95": 1190,
+        "max": 9106,
+        "mean": 587.55
+      },
+      "question_keyword_count": {
+        "min": 1,
+        "p25": 4,
+        "median": 5,
+        "p75": 8,
+        "p95": 10,
+        "max": 26,
+        "mean": 5.79
+      },
+      "answer_comment_chars": {
+        "min": 2,
+        "p25": 113,
+        "median": 219,
+        "p75": 329,
+        "p95": 697,
+        "max": 4679,
+        "mean": 308.14
+      },
+      "answer_keyword_count": {
+        "min": 0,
+        "p25": 3,
+        "median": 5,
+        "p75": 7,
+        "p95": 10,
+        "max": 11,
+        "mean": 5.01
+      },
+      "qna_type": {
+        "추출형": 129,
+        "단답형": 10
+      },
+      "meeting_name": {
+        "본회의": 139
+      },
+      "generation_number_top": {
+        "20": 64,
+        "21": 54,
+        "15": 6,
+        "16": 5,
+        "17": 5,
+        "19": 3,
+        "18": 2
+      },
+      "answerer_affiliation_position_top": {
+        "|국무총리": 67,
+        "법무부|장관": 13,
+        "외교부|장관": 7,
+        "국방부|장관": 6,
+        "부총리겸기획재정부|장관": 5,
+        "보건복지부|장관": 4,
+        "|국무총리직무대행": 4,
+        "기획재정부|부총리겸기획재정부장관": 3,
+        "국토교통부|장관": 3,
+        "행정안전부|장관": 3,
+        "재정경제부|부총리겸장관": 2,
+        "재정경제부|장관": 2,
+        "기획재정부|부총리겸장관": 2,
+        "중소벤처기업부|장관": 2,
+        "통일원|부총리겸장관": 1,
+        "과학기술부|장관": 1,
+        "노동부|장관": 1,
+        "정보통신부|장관": 1,
+        "문화관광부|장관": 1,
+        "교육부|부총리겸장관": 1
+      },
+      "record_fields": {
+        "filename": 139,
+        "original": 139,
+        "id": 139,
+        "date": 139,
+        "conference_number": 139,
+        "question_number": 139,
+        "meeting_name": 139,
+        "generation_number": 139,
+        "committee_name": 139,
+        "meeting_number": 139,
+        "session_number": 139,
+        "agenda": 139,
+        "law": 139,
+        "qna_type": 139,
+        "context": 139,
+        "context_learn": 139,
+        "context_summary": 139,
+        "questioner_name": 139,
+        "questioner_ID": 139,
+        "questioner_ISNI": 139,
+        "questioner_affiliation": 139,
+        "questioner_position": 139,
+        "question": 139,
+        "answerer_name": 139,
+        "answerer_ID": 139,
+        "answerer_ISNI": 139,
+        "answerer_affiliation": 139,
+        "answerer_position": 139,
+        "answer": 139
+      },
+      "answer_fields": {
+        "tag": 139,
+        "comment": 139,
+        "keyword": 139
+      }
+    },
+    "Validation::VL_소위원회": {
+      "records": 1801,
+      "unique_pairs_in_zip": 1801,
+      "filename_pair_missing": 0,
+      "bad_answer_shape": 0,
+      "context_chars": {
+        "min": 27,
+        "p25": 565,
+        "median": 1136,
+        "p75": 2117,
+        "p95": 5778,
+        "max": 56085,
+        "mean": 1897.85
+      },
+      "context_learn_chars": {
+        "min": 54,
+        "p25": 406,
+        "median": 475,
+        "p75": 555,
+        "p95": 837,
+        "max": 1407,
+        "mean": 491.38
+      },
+      "summary_q_chars": {
+        "min": 12,
+        "p25": 41,
+        "median": 60,
+        "p75": 83,
+        "p95": 123,
+        "max": 288,
+        "mean": 65.44
+      },
+      "summary_a_chars": {
+        "min": 1,
+        "p25": 85,
+        "median": 115,
+        "p75": 150,
+        "p95": 257,
+        "max": 451,
+        "mean": 126.64
+      },
+      "question_comment_chars": {
+        "min": 3,
+        "p25": 59,
+        "median": 121,
+        "p75": 245,
+        "p95": 600,
+        "max": 2296,
+        "mean": 196.55
+      },
+      "question_keyword_count": {
+        "min": 0,
+        "p25": 2,
+        "median": 4,
+        "p75": 6,
+        "p95": 9,
+        "max": 29,
+        "mean": 4.16
+      },
+      "answer_comment_chars": {
+        "min": 2,
+        "p25": 80,
+        "median": 168,
+        "p75": 296,
+        "p95": 652,
+        "max": 2233,
+        "mean": 227.9
+      },
+      "answer_keyword_count": {
+        "min": 0,
+        "p25": 2,
+        "median": 4,
+        "p75": 6,
+        "p95": 10,
+        "max": 22,
+        "mean": 4.46
+      },
+      "qna_type": {
+        "추출형": 1666,
+        "단답형": 135
+      },
+      "meeting_name": {
+        "소위원회": 1801
+      },
+      "generation_number_top": {
+        "20": 996,
+        "21": 512,
+        "18": 111,
+        "19": 84,
+        "17": 74,
+        "16": 24
+      },
+      "answerer_affiliation_position_top": {
+        "|위원": 66,
+        "기획재정부|세제실장": 51,
+        "기획재정부|제1차관": 48,
+        "교육부|차관": 48,
+        "국토교통부|제1차관": 47,
+        "|수석전문위원": 44,
+        "|전문위원": 41,
+        "고용노동부|차관": 41,
+        "환경부|차관": 40,
+        "농림축산식품부|차관": 38,
+        "기획재정부|제2차관": 34,
+        "행정안전부|차관": 32,
+        "법원행정처|차장": 28,
+        "|진술인": 27,
+        "보건복지부|차관": 26,
+        "금융위원회|부위원장": 25,
+        "중앙선거관리위원회|사무차장": 25,
+        "문화체육관광부|제1차관": 24,
+        "법무부|차관": 24,
+        "산업통상자원부|차관": 24
+      },
+      "record_fields": {
+        "filename": 1801,
+        "original": 1801,
+        "id": 1801,
+        "date": 1801,
+        "conference_number": 1801,
+        "question_number": 1801,
+        "meeting_name": 1801,
+        "generation_number": 1801,
+        "committee_name": 1801,
+        "meeting_number": 1801,
+        "session_number": 1801,
+        "agenda": 1801,
+        "law": 1801,
+        "qna_type": 1801,
+        "context": 1801,
+        "context_learn": 1801,
+        "context_summary": 1801,
+        "questioner_name": 1801,
+        "questioner_ID": 1801,
+        "questioner_ISNI": 1801,
+        "questioner_affiliation": 1801,
+        "questioner_position": 1801,
+        "question": 1801,
+        "answerer_name": 1801,
+        "answerer_ID": 1801,
+        "answerer_ISNI": 1801,
+        "answerer_affiliation": 1801,
+        "answerer_position": 1801,
+        "answer": 1801
+      },
+      "answer_fields": {
+        "tag": 1801,
+        "comment": 1801,
+        "keyword": 1801
+      }
+    },
+    "Validation::VL_예산결산특별위원회": {
+      "records": 230,
+      "unique_pairs_in_zip": 230,
+      "filename_pair_missing": 0,
+      "bad_answer_shape": 0,
+      "context_chars": {
+        "min": 82,
+        "p25": 1263,
+        "median": 2516,
+        "p75": 4228,
+        "p95": 7484,
+        "max": 12144,
+        "mean": 3043.66
+      },
+      "context_learn_chars": {
+        "min": 85,
+        "p25": 427,
+        "median": 517,
+        "p75": 800,
+        "p95": 1014,
+        "max": 1223,
+        "mean": 599.77
+      },
+      "summary_q_chars": {
+        "min": 20,
+        "p25": 49,
+        "median": 66,
+        "p75": 93,
+        "p95": 146,
+        "max": 248,
+        "mean": 74.69
+      },
+      "summary_a_chars": {
+        "min": 26,
+        "p25": 93,
+        "median": 117,
+        "p75": 143,
+        "p95": 231,
+        "max": 703,
+        "mean": 127.34
+      },
+      "question_comment_chars": {
+        "min": 18,
+        "p25": 144,
+        "median": 264,
+        "p75": 425,
+        "p95": 1075,
+        "max": 3370,
+        "mean": 372.99
+      },
+      "question_keyword_count": {
+        "min": 0,
+        "p25": 4,
+        "median": 5,
+        "p75": 8,
+        "p95": 10,
+        "max": 16,
+        "mean": 5.57
+      },
+      "answer_comment_chars": {
+        "min": 2,
+        "p25": 100,
+        "median": 206,
+        "p75": 329,
+        "p95": 609,
+        "max": 1140,
+        "mean": 239.99
+      },
+      "answer_keyword_count": {
+        "min": 0,
+        "p25": 3,
+        "median": 5,
+        "p75": 7,
+        "p95": 10,
+        "max": 20,
+        "mean": 5.03
+      },
+      "qna_type": {
+        "추출형": 214,
+        "단답형": 16
+      },
+      "meeting_name": {
+        "예산결산특별위원회": 230
+      },
+      "generation_number_top": {
+        "20": 136,
+        "21": 56,
+        "15": 10,
+        "16": 8,
+        "18": 8,
+        "17": 6,
+        "19": 6
+      },
+      "answerer_affiliation_position_top": {
+        "|국무총리": 42,
+        "기획재정부|부총리겸장관": 20,
+        "기획재정부|제2차관": 16,
+        "|진술인": 13,
+        "부총리겸기획재정부|장관": 10,
+        "기획예산처|장관": 8,
+        "국토교통부|장관": 8,
+        "국방부|장관": 6,
+        "보건복지부|장관": 5,
+        "교육부|부총리겸장관": 5,
+        "기획재정부|부총리겸기획재정부장관": 4,
+        "농림축산식품부|장관": 4,
+        "고용노동부|장관": 4,
+        "문화체육관광부|장관": 4,
+        "통일부|장관": 4,
+        "재정경제부|장관": 3,
+        "산업통상자원부|장관": 3,
+        "행정자치부|장관": 3,
+        "기획재정부|장관": 3,
+        "행정안전부|장관": 3
+      },
+      "record_fields": {
+        "filename": 230,
+        "original": 230,
+        "id": 230,
+        "date": 230,
+        "conference_number": 230,
+        "question_number": 230,
+        "meeting_name": 230,
+        "generation_number": 230,
+        "committee_name": 230,
+        "meeting_number": 230,
+        "session_number": 230,
+        "agenda": 230,
+        "law": 230,
+        "qna_type": 230,
+        "context": 230,
+        "context_learn": 230,
+        "context_summary": 230,
+        "questioner_name": 230,
+        "questioner_ID": 230,
+        "questioner_ISNI": 230,
+        "questioner_affiliation": 230,
+        "questioner_position": 230,
+        "question": 230,
+        "answerer_name": 230,
+        "answerer_ID": 230,
+        "answerer_ISNI": 230,
+        "answerer_affiliation": 230,
+        "answerer_position": 230,
+        "answer": 230
+      },
+      "answer_fields": {
+        "tag": 230,
+        "comment": 230,
+        "keyword": 230
+      }
+    },
+    "Validation::VL_특별위원회": {
+      "records": 438,
+      "unique_pairs_in_zip": 438,
+      "filename_pair_missing": 0,
+      "bad_answer_shape": 0,
+      "context_chars": {
+        "min": 149,
+        "p25": 1498,
+        "median": 2427,
+        "p75": 3199,
+        "p95": 6566,
+        "max": 32173,
+        "mean": 2752.89
+      },
+      "context_learn_chars": {
+        "min": 150,
+        "p25": 400,
+        "median": 458,
+        "p75": 521,
+        "p95": 618,
+        "max": 1004,
+        "mean": 462.93
+      },
+      "summary_q_chars": {
+        "min": 22,
+        "p25": 52,
+        "median": 70,
+        "p75": 99,
+        "p95": 136,
+        "max": 249,
+        "mean": 77.32
+      },
+      "summary_a_chars": {
+        "min": 23,
+        "p25": 94,
+        "median": 118,
+        "p75": 144,
+        "p95": 226,
+        "max": 538,
+        "mean": 127.66
+      },
+      "question_comment_chars": {
+        "min": 13,
+        "p25": 162,
+        "median": 306,
+        "p75": 554,
+        "p95": 1148,
+        "max": 3880,
+        "mean": 439.01
+      },
+      "question_keyword_count": {
+        "min": 0,
+        "p25": 3,
+        "median": 5,
+        "p75": 8,
+        "p95": 11,
+        "max": 28,
+        "mean": 5.99
+      },
+      "answer_comment_chars": {
+        "min": 2,
+        "p25": 94,
+        "median": 199,
+        "p75": 350,
+        "p95": 790,
+        "max": 2314,
+        "mean": 273.04
+      },
+      "answer_keyword_count": {
+        "min": 0,
+        "p25": 2,
+        "median": 5,
+        "p75": 7,
+        "p95": 10,
+        "max": 27,
+        "mean": 5.07
+      },
+      "qna_type": {
+        "추출형": 398,
+        "단답형": 40
+      },
+      "meeting_name": {
+        "특별위원회": 438
+      },
+      "generation_number_top": {
+        "20": 282,
+        "21": 77,
+        "19": 24,
+        "17": 22,
+        "18": 17,
+        "16": 9,
+        "15": 7
+      },
+      "answerer_affiliation_position_top": {
+        "|대법관후보자": 52,
+        "|진술인": 50,
+        "|국무총리후보자": 21,
+        "통일부|장관": 15,
+        "헌법재판소|소장후보자": 14,
+        "|참고인": 14,
+        "|대법원장후보자": 14,
+        "중앙선거관리위원회|사무총장": 13,
+        "중앙선거관리위원회|위원후보자": 12,
+        "문화체육관광부|장관": 7,
+        "기획재정부|제1차관": 7,
+        "|헌법재판소소장후보자": 7,
+        "|헌법재판소재판관후보자": 7,
+        "법무부|장관": 6,
+        "행정자치부|차관": 5,
+        "보건복지부|장관": 5,
+        "|헌법재판소장후보자": 5,
+        "감사원|감사원장후보자": 5,
+        "|증인": 4,
+        "경찰청|청장": 4
+      },
+      "record_fields": {
+        "filename": 438,
+        "original": 438,
+        "id": 438,
+        "date": 438,
+        "conference_number": 438,
+        "question_number": 438,
+        "meeting_name": 438,
+        "generation_number": 438,
+        "committee_name": 438,
+        "meeting_number": 438,
+        "session_number": 438,
+        "agenda": 438,
+        "law": 438,
+        "qna_type": 438,
+        "context": 438,
+        "context_learn": 438,
+        "context_summary": 438,
+        "questioner_name": 438,
+        "questioner_ID": 438,
+        "questioner_ISNI": 438,
+        "questioner_affiliation": 438,
+        "questioner_position": 438,
+        "question": 438,
+        "answerer_name": 438,
+        "answerer_ID": 438,
+        "answerer_ISNI": 438,
+        "answerer_affiliation": 438,
+        "answerer_position": 438,
+        "answer": 438
+      },
+      "answer_fields": {
+        "tag": 438,
+        "comment": 438,
+        "keyword": 438
+      }
+    },
+    "_all_labels": {
+      "records": 39633,
+      "unique_conference_question_pairs": 39633,
+      "duplicate_pair_count": 0
+    }
+  },
+  "sources": {
+    "Training::TS_국정감사": {
+      "files": 14344,
+      "unique_filename_pairs": 14344,
+      "extensions": {
+        ".xlsx": 14344
+      }
+    },
+    "Training::TS_본회의": {
+      "files": 1118,
+      "unique_filename_pairs": 1118,
+      "extensions": {
+        ".xlsx": 1118
+      }
+    },
+    "Training::TS_소위원회": {
+      "files": 14413,
+      "unique_filename_pairs": 14413,
+      "extensions": {
+        ".xlsx": 14413
+      }
+    },
+    "Training::TS_예산결산특별위원회": {
+      "files": 1846,
+      "unique_filename_pairs": 1846,
+      "extensions": {
+        ".xlsx": 1846
+      }
+    },
+    "Training::TS_특별위원회": {
+      "files": 3512,
+      "unique_filename_pairs": 3512,
+      "extensions": {
+        ".xlsx": 3512
+      }
+    },
+    "Validation::VS_국정감사": {
+      "files": 1792,
+      "unique_filename_pairs": 1792,
+      "extensions": {
+        ".xlsx": 1792
+      }
+    },
+    "Validation::VS_본회의": {
+      "files": 139,
+      "unique_filename_pairs": 139,
+      "extensions": {
+        ".xlsx": 139
+      }
+    },
+    "Validation::VS_소위원회": {
+      "files": 1801,
+      "unique_filename_pairs": 1801,
+      "extensions": {
+        ".xlsx": 1801
+      }
+    },
+    "Validation::VS_예산결산특별위원회": {
+      "files": 230,
+      "unique_filename_pairs": 230,
+      "extensions": {
+        ".xlsx": 230
+      }
+    },
+    "Validation::VS_특별위원회": {
+      "files": 438,
+      "unique_filename_pairs": 438,
+      "extensions": {
+        ".xlsx": 438
+      }
+    },
+    "_all_sources": {
+      "files": 39633,
+      "unique_filename_pairs": 39633
+    }
+  },
+  "sublabel": {
+    "records": 11827,
+    "token_count": {
+      "min": 4,
+      "p25": 9128,
+      "median": 16666,
+      "p75": 30613,
+      "p95": 45454,
+      "max": 698602,
+      "mean": 20071.53
+    },
+    "speaking_count": {
+      "min": 1,
+      "p25": 242,
+      "median": 566,
+      "p75": 1125,
+      "p95": 1989,
+      "max": 5469,
+      "mean": 744.48
+    },
+    "meeting_name": {
+      "소위원회": 4867,
+      "국정감사": 4492,
+      "특별위원회": 1556,
+      "예산결산특별위원회": 543,
+      "본회의": 369
+    },
+    "generation_number_top": {
+      "17": 2274,
+      "18": 2220,
+      "19": 2183,
+      "20": 1994,
+      "16": 1586,
+      "21": 1321,
+      "15": 249
+    },
+    "fields": {
+      "id": 11827,
+      "date": 11827,
+      "meeting_name": 11827,
+      "conference_number": 11827,
+      "generation_number": 11827,
+      "committee_name": 11827,
+      "meeting_number": 11827,
+      "session_number": 11827,
+      "agenda": 11827,
+      "speaking_count": 11827,
+      "token_count": 11827
+    }
+  }
+}

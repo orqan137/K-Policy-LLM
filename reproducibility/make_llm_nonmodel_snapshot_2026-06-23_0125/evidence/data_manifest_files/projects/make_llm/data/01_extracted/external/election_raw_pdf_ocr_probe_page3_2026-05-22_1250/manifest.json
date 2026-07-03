@@ -1,0 +1,84 @@
+{
+  "schema_version": "election_raw_pdf_extraction_manifest_v1",
+  "created_at_utc": "2026-05-22T12:50:13Z",
+  "ended_at_utc": "2026-05-22T12:50:21Z",
+  "script": "scripts/extract_election_raw_pdf.py",
+  "input_dir": "data/00_raw_external/raw_pdf",
+  "output_dir": "data/01_extracted/external/election_raw_pdf_ocr_probe_page3_2026-05-22_1250",
+  "max_pdfs": 1,
+  "max_pages_per_pdf": 4,
+  "max_zip_files": null,
+  "max_xlsx_per_zip": null,
+  "pdf_glob": "정당정책_모음집(지선).pdf",
+  "ocr_garbled": true,
+  "ocr_model_dir": "data/cache/easyocr",
+  "ocr_gpu": true,
+  "ocr_scale": 2.0,
+  "chunk_max_chars": 2400,
+  "chunk_min_chars": 120,
+  "pdf_summary": {
+    "pdf_files": 1,
+    "root_pdf_files": 1,
+    "zip_pdf_files": 0,
+    "ocr_enabled": true,
+    "ocr_pages": 2,
+    "garbled_pages_detected": 2,
+    "pdf_documents_jsonl": "data/01_extracted/external/election_raw_pdf_ocr_probe_page3_2026-05-22_1250/pdf_documents.jsonl",
+    "pdf_pages_jsonl": "data/01_extracted/external/election_raw_pdf_ocr_probe_page3_2026-05-22_1250/pdf_pages.jsonl",
+    "pdf_chunks_jsonl": "data/01_extracted/external/election_raw_pdf_ocr_probe_page3_2026-05-22_1250/pdf_chunks.jsonl",
+    "document_records": 1,
+    "page_records": 4,
+    "chunk_records": 1,
+    "document_stats": [
+      {
+        "doc_id": "election_pdf_c47b2b780b6b",
+        "source_type": "pdf",
+        "source_path": "data/00_raw_external/raw_pdf/정당정책_모음집(지선).pdf",
+        "source_file_name": "정당정책_모음집(지선).pdf",
+        "page_count": 222,
+        "pages_extracted": 4,
+        "empty_pages": 2,
+        "garbled_pages_detected": 2,
+        "ocr_pages": 2,
+        "chars": 295,
+        "chunks": 1,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 8,
+        "election_round_start": 8,
+        "election_round_end": 8,
+        "election_rounds": [
+          8
+        ],
+        "election_type": "local_election",
+        "material_type": "party_policy_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 8,
+          "election_round_start": 8,
+          "election_round_end": 8,
+          "election_rounds": [
+            8
+          ],
+          "election_type": "local_election",
+          "material_type": "party_policy_collection"
+        }
+      }
+    ]
+  },
+  "xlsx_summary": {
+    "zip_files": 0,
+    "xlsx_sheet_records": 0,
+    "archive_stats": [],
+    "skipped": true
+  },
+  "material_type_counts": {
+    "party_policy_collection": 1
+  },
+  "election_type_counts": {
+    "local_election": 1
+  }
+}

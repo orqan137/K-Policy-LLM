@@ -1,0 +1,118 @@
+build_id: pretrain_corpus_full_v1
+goal:
+  description: Korean political/legal/policy domain base pretraining corpus.
+  tokenizer_vocab_size: 64000
+  sequence_length: 4096
+  split_policy: group_split_before_tokenizer
+
+available_sources:
+  - source_dataset: "030"
+    source_type: general_korean_web
+    pretrain_fields: ["title", "subtitle", "content"]
+    use_for_tokenizer: true
+    use_for_pretrain: true
+    use_for_sft: false
+    initial_sampling_weight: 0.20
+    notes: "General Korean web text. Needs boilerplate and duplicate filtering."
+  - source_dataset: nikl_newspaper
+    source_type: news_article
+    pretrain_fields: ["title", "paragraph.form"]
+    use_for_tokenizer: true
+    use_for_pretrain: true
+    use_for_sft: false
+    initial_sampling_weight: 0.35
+    notes: "NIKL newspaper 2020-2024 plus v2.0. Keep separate from 030 for quota and dedup."
+  - source_dataset: "022"
+    source_type: bill_review
+    pretrain_fields: ["source_text"]
+    task_only_fields: ["ext_summary", "gen_summary"]
+    use_for_tokenizer: true
+    use_for_pretrain: true
+    use_for_sft: true
+    initial_sampling_weight: 0.10
+    notes: "Summaries are preserved for SFT/eval, not mixed into pretrain text."
+  - source_dataset: "023"
+    source_type: assembly_qa
+    pretrain_fields: ["context"]
+    task_only_fields: ["question.comment", "answer.comment", "context_summary"]
+    use_for_tokenizer: true
+    use_for_pretrain: true
+    use_for_sft: true
+    initial_sampling_weight: 0.10
+    notes: "Question/answer fields are excluded from pretrain to reduce QA leakage."
+  - source_dataset: nikl_kparlty_2021
+    source_type: assembly_minutes
+    pretrain_fields: ["utterance.form"]
+    use_for_tokenizer: true
+    use_for_pretrain: true
+    use_for_sft: false
+    initial_sampling_weight: 0.20
+    notes: "Raw National Assembly minutes. Direct SFT target is absent."
+  - source_dataset: nikl_assembly_summary
+    source_type: assembly_summary_analysis
+    pretrain_fields: ["sentence.form"]
+    task_only_fields: ["SC.main_summary", "SC.issue_summary"]
+    use_for_tokenizer: true
+    use_for_pretrain: true
+    use_for_sft: true
+    initial_sampling_weight: 0.05
+    notes: "Sentence text can feed pretrain; summaries/references are SFT/eval fields."
+  - source_dataset: korea_policy_rss
+    source_type: government_policy_rss
+    pretrain_fields: ["title", "text"]
+    use_for_tokenizer: true
+    use_for_pretrain: true
+    use_for_sft: false
+    initial_sampling_weight: 0.01
+    local_latest_manifest: "data/01_extracted/external/korea_policy_rss/2026-05-15_054036/manifest.json"
+    notes: "Small official policy/news seed fetched from korea.kr RSS. Use after dedup/split; expand only if source terms and crawl scope are reviewed."
+
+missing_high_priority_sources:
+  - source_dataset: election_pledges
+    source_type: pledge
+    intended_role: "SFT/eval core plus limited pretrain as policy documents"
+    candidate_source: "National Election Commission pledge data/API or official pledge books"
+  - source_dataset: party_policy
+    source_type: party_policy
+    intended_role: "party stance comparison and ideology interpretation"
+    candidate_source: "official party platforms, policy committee documents, party policy APIs/pages"
+  - source_dataset: laws
+    source_type: law
+    intended_role: "legal grounding and bill-law linkage"
+    candidate_source: "Korean law text sources such as 국가법령정보센터"
+  - source_dataset: local_council
+    source_type: local_council_minutes
+    intended_role: "local politics and local council QA"
+    candidate_source: "local council minutes/bill APIs"
+  - source_dataset: government_policy
+    source_type: policy
+    intended_role: "policy background, ministry positions, white papers"
+    candidate_source: "official ministry policy reports and press releases"
+
+access_requirements:
+  - source_dataset: election_pledges
+    status: needs_data_go_kr_service_key
+    required_env: DATA_GO_KR_SERVICE_KEY
+    note: "Public Data Portal utilization request is free/auto-approved for development, but no service key is currently present in /DATA/castle/.env."
+  - source_dataset: party_policy
+    status: needs_data_go_kr_service_key
+    required_env: DATA_GO_KR_SERVICE_KEY
+    note: "Public Data Portal service key is required before automated download."
+  - source_dataset: laws
+    status: needs_law_open_api_oc
+    required_env: LAW_OPEN_API_OC
+    note: "law.go.kr rejected OC=test; add an issued OC key to fetch law text."
+  - source_dataset: local_council
+    status: needs_nanet_open_api_key
+    required_env: NANET_OPEN_API_KEY
+    note: "Local council portal API requires an issued key."
+
+must_do_before_quality_pretrain:
+  - add_clean_record_iterators_for_nikl_sources
+  - build_common_assembly_meeting_key_for_023_kparlty_summary
+  - exact_and_near_dedup_before_split
+  - train_val_eval_group_split_before_tokenizer
+  - train_sentencepiece_64k_on_train_approved_only
+  - export_weighted_pretrain_jsonl_or_manifest
+  - pack_as_sharded_memmap_or_binary_tokens
+  - keep_val_eval_out_of_tokenizer_pretrain_sft_dpo

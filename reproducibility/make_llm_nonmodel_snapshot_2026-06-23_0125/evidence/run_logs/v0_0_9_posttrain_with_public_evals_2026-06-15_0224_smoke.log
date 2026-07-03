@@ -1,0 +1,61 @@
+run_stamp=2026-06-15_0224_smoke
+base_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_base/checkpoint
+train_gpu=0
+eval_gpus=1,2,3
+pipe_log=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_posttrain_with_public_evals_2026-06-15_0224_smoke.log
+summary_path=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_posttrain_with_public_evals_2026-06-15_0224_smoke.summary.json
+
+== free -h ==
+               total        used        free      shared  buff/cache   available
+Mem:           235Gi        36Gi       6.2Gi       5.0Mi       193Gi       197Gi
+Swap:             0B          0B          0B
+
+== nvidia-smi ==
+0, NVIDIA RTX A6000, 0 MiB, 48551 MiB, 49140 MiB, 0 %
+1, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20029 MiB, 20475 MiB, 2 %
+2, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20029 MiB, 20475 MiB, 0 %
+3, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20029 MiB, 20475 MiB, 0 %
+4, NVIDIA RTX 4000 Ada Generation, 0 MiB, 20029 MiB, 20475 MiB, 0 %
+
+gpu=0 free_mib=48551 min_mib=43008
+public_eval stage=base checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_base/checkpoint tier=full_public_eval benchmarks=kmmlu_pro,kobalt_700,click
+gpu=1 free_mib=20029 min_mib=12288
+public_eval launch benchmark=kmmlu_pro gpu=1 log=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_base_kmmlu_pro_full_public_eval_2026-06-15_0224_smoke.memory_guard.log
+[2026-06-15T02:23:11Z] wrap mode start threshold_gib=96 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-15T02:23:11Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/evaluate_public_benchmarks.py --checkpoint-dir /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_base/checkpoint --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --benchmark kmmlu_pro --run-alias v0_0_9_base --checkpoint-alias checkpoint_step_00236925_imported --eval-tier full_public_eval_base_kmmlu_pro --device cuda:0 --max-length 4096 --dtype bf16 --pair-batch-size 16 --max-examples-per-benchmark 5 
+[2026-06-15T02:23:11Z] launched child_pid=3545089 process_group=3545089
+[2026-06-15T02:23:11Z] mem_available_gib=198 threshold_gib=96
+gpu=2 free_mib=20029 min_mib=12288
+public_eval launch benchmark=kobalt_700 gpu=2 log=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_base_kobalt_700_full_public_eval_2026-06-15_0224_smoke.memory_guard.log
+[2026-06-15T02:23:18Z] wrap mode start threshold_gib=96 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-15T02:23:18Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/evaluate_public_benchmarks.py --checkpoint-dir /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_base/checkpoint --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --benchmark kobalt_700 --run-alias v0_0_9_base --checkpoint-alias checkpoint_step_00236925_imported --eval-tier full_public_eval_base_kobalt_700 --device cuda:0 --max-length 4096 --dtype bf16 --pair-batch-size 16 --max-examples-per-benchmark 5 
+[2026-06-15T02:23:18Z] launched child_pid=3545267 process_group=3545267
+[2026-06-15T02:23:18Z] mem_available_gib=197 threshold_gib=96
+[2026-06-15T02:23:21Z] mem_available_gib=197 threshold_gib=96
+gpu=3 free_mib=20029 min_mib=12288
+public_eval launch benchmark=click gpu=3 log=/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_base_click_full_public_eval_2026-06-15_0224_smoke.memory_guard.log
+[2026-06-15T02:23:24Z] wrap mode start threshold_gib=96 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-15T02:23:24Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/evaluate_public_benchmarks.py --checkpoint-dir /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_base/checkpoint --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --benchmark click --run-alias v0_0_9_base --checkpoint-alias checkpoint_step_00236925_imported --eval-tier full_public_eval_base_click --device cuda:0 --max-length 4096 --dtype bf16 --pair-batch-size 16 --max-examples-per-benchmark 5 
+[2026-06-15T02:23:24Z] launched child_pid=3545442 process_group=3545442
+[2026-06-15T02:23:24Z] mem_available_gib=197 threshold_gib=96
+[2026-06-15T02:23:28Z] mem_available_gib=196 threshold_gib=96
+[2026-06-15T02:23:31Z] mem_available_gib=194 threshold_gib=96
+[2026-06-15T02:23:34Z] wrap mode finished child_pid=3545442 exit_code=0
+[2026-06-15T02:23:38Z] wrap mode finished child_pid=3545267 exit_code=0
+[2026-06-15T02:23:41Z] wrap mode finished child_pid=3545089 exit_code=0
+public_eval stage=base status=completed
+target_eval stage=base checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_base/checkpoint out_dir=/DATA/castle/projects/make_llm/results/03_evals/target_posttrain_tasks/v0_0_9_base_target_eval_2026-06-15_0224_smoke
+[2026-06-15T02:23:41Z] wrap mode start threshold_gib=96 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-15T02:23:41Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/evaluate_target_posttrain_tasks.py --target-eval-dir /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/target_eval --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --checkpoint-dir /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_base/checkpoint --output-dir /DATA/castle/projects/make_llm/results/03_evals/target_posttrain_tasks/v0_0_9_base_target_eval_2026-06-15_0224_smoke --device cuda:0 --dtype bf16 --max-input-tokens 4096 --max-new-tokens 420 --temperature 0.0 --repetition-penalty 1.05 --limit-per-task 1 
+[2026-06-15T02:23:41Z] launched child_pid=3545651 process_group=3545651
+[2026-06-15T02:23:41Z] mem_available_gib=198 threshold_gib=96
+[2026-06-15T02:23:51Z] mem_available_gib=197 threshold_gib=96
+[2026-06-15T02:24:01Z] mem_available_gib=197 threshold_gib=96
+[2026-06-15T02:24:11Z] mem_available_gib=196 threshold_gib=96
+[2026-06-15T02:24:21Z] mem_available_gib=196 threshold_gib=96
+[2026-06-15T02:24:31Z] wrap mode finished child_pid=3545651 exit_code=0
+target_eval stage=base status=completed
+posttrain status=skipped
+public_eval stage=final status=skipped
+target_eval stage=final status=skipped
+summary_path=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_posttrain_with_public_evals_2026-06-15_0224_smoke.summary.json

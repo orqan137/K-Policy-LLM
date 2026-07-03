@@ -1,0 +1,44 @@
+{
+  "created_at_utc": "2026-05-15T08:47:28Z",
+  "script": "scripts/assign_splits.py",
+  "input": "data/02_clean/clean_records/integration_smoke_v3/records.jsonl",
+  "output": "data/02_clean/clean_records/integration_smoke_v3/records.split.jsonl",
+  "group_manifest": "data/02_clean/clean_records/integration_smoke_v3/split_group_manifest_v1.jsonl",
+  "records": 21,
+  "groups": 19,
+  "split_counts": {
+    "022": {
+      "val": 1,
+      "train": 1,
+      "eval": 1
+    },
+    "023": {
+      "eval": 1,
+      "val": 1,
+      "train": 1
+    },
+    "030": {
+      "eval": 1,
+      "val": 1,
+      "train": 1
+    },
+    "nikl_newspaper": {
+      "train": 3
+    },
+    "nikl_kparlty_2021": {
+      "eval": 1,
+      "train": 1,
+      "val": 1
+    },
+    "nikl_assembly_summary": {
+      "eval": 1,
+      "val": 1,
+      "train": 1
+    },
+    "korea_policy_rss": {
+      "train": 1,
+      "eval": 1,
+      "val": 1
+    }
+  }
+}

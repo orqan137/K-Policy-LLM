@@ -1,0 +1,20 @@
+{
+  "created_at_utc": "2026-06-13T12:28:00Z",
+  "pack": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210",
+  "broad_regex_alerts": {
+    "phone_like": 437,
+    "rrn_like": 321,
+    "email": 0,
+    "replacement_character": 0,
+    "mojibake_latin_pattern": 2
+  },
+  "manual_sample_review": {
+    "phone_like": "false_positive: election table numeric columns and publication registration numbers such as 34-9761225",
+    "rrn_like": "false_positive: population/voter count sequences in turnout tables",
+    "mojibake_latin_pattern": "false_positive: valid foreign names/words such as Família and Gaudí in general instruction rows",
+    "email": "no hits",
+    "replacement_character": "no hits"
+  },
+  "final_pii_mojibake_judgement": "PASS_WITH_FALSE_POSITIVE_NOTED",
+  "action": "No JSONL data changes. Keep existing validated pack; document broad-regex false positives in final note."
+}

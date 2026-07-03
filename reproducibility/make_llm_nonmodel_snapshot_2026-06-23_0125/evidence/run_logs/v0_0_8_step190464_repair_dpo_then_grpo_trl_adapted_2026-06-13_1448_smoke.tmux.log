@@ -1,0 +1,28 @@
+run_stamp=2026-06-13_1448_smoke
+cuda_visible_devices=3
+sft_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_cpt_sft_repair64k_adapted_2026-06-12_080927/checkpoint_final
+posttrain_pack=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210
+dpo_train=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dpo/train.jsonl
+dpo_val=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dpo/val.jsonl
+grpo_train=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/train.jsonl
+grpo_val=/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/val.jsonl
+dpo_max_steps=2
+grpo_max_steps=1
+grpo_num_generations=2
+grpo_per_device_batch=2
+pipe_log=/DATA/castle/projects/make_llm/results/run_logs/v0_0_8_step190464_repair_dpo_then_grpo_trl_adapted_2026-06-13_1448_smoke.tmux.log
+guard_log=/DATA/castle/projects/make_llm/results/run_logs/v0_0_8_step190464_repair_dpo_then_grpo_trl_adapted_2026-06-13_1448_smoke.memory_guard.log
+[2026-06-13T14:50:14Z] wrap mode start threshold_gib=64 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-13T14:50:14Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/train_reasoning_dpo.py --train-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dpo/train.jsonl --eval-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dpo/val.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --policy-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_cpt_sft_repair64k_adapted_2026-06-12_080927/checkpoint_final --reference-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_cpt_sft_repair64k_adapted_2026-06-12_080927/checkpoint_final --output-root /DATA/castle/projects/make_llm/results/02_training_runs --device cuda:0 --seq-len 1536 --micro-batch-size 1 --gradient-accumulation-steps 8 --learning-rate 5e-6 --weight-decay 0.0 --beta 0.1 --max-steps 2 --max-eval-batches 64 --gradient-checkpointing --run-id-prefix v0_0_8_step190464_repair_dpo_full_adapted --run-type v0_0_8_repair_dpo_full_adapted --seed 42 
+[2026-06-13T14:50:14Z] launched child_pid=3484418 process_group=3484418
+[2026-06-13T14:50:14Z] mem_available_gib=190 threshold_gib=64
+[2026-06-13T14:50:24Z] mem_available_gib=189 threshold_gib=64
+[2026-06-13T14:50:34Z] mem_available_gib=189 threshold_gib=64
+[2026-06-13T14:50:44Z] mem_available_gib=188 threshold_gib=64
+[2026-06-13T14:50:54Z] wrap mode finished child_pid=3484418 exit_code=0
+dpo_checkpoint=/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_repair_dpo_full_adapted_2026-06-13_145037/checkpoint_final
+[2026-06-13T14:50:54Z] wrap mode start threshold_gib=64 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-13T14:50:54Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/train_grpo_numeric_trl.py --train-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/train.jsonl --eval-jsonl /DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/val.jsonl --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --policy-checkpoint /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_8_step190464_repair_dpo_full_adapted_2026-06-13_145037/checkpoint_final --output-root /DATA/castle/projects/make_llm/results/02_training_runs --run-id-prefix v0_0_8_step190464_repair_dpo_then_grpo_trl_numeric_adapted --run-type v0_0_8_repair_dpo_then_grpo_trl_numeric_adapted --max-eval-examples 4 --max-steps 1 --per-device-train-batch-size 2 --per-device-eval-batch-size 2 --gradient-accumulation-steps 1 --num-generations 2 --max-prompt-length 512 --max-completion-length 64 --learning-rate 2e-6 --weight-decay 0.0 --beta 0.03 --epsilon 0.2 --loss-type grpo --temperature 0.8 --top-p 0.9 --top-k 50 --repetition-penalty 1.08 --logging-steps 1 --save-steps 0 --bf16 --gradient-checkpointing --seed 42 --max-train-examples 4 
+[2026-06-13T14:50:54Z] launched child_pid=3484618 process_group=3484618
+[2026-06-13T14:50:54Z] mem_available_gib=190 threshold_gib=64
+[2026-06-13T14:51:04Z] wrap mode finished child_pid=3484618 exit_code=1

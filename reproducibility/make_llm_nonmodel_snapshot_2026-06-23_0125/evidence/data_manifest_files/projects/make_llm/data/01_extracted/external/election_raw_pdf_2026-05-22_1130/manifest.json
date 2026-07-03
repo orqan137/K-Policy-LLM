@@ -1,0 +1,479 @@
+{
+  "schema_version": "election_raw_pdf_extraction_manifest_v1",
+  "created_at_utc": "2026-05-22T11:45:55Z",
+  "ended_at_utc": "2026-05-22T11:46:27Z",
+  "script": "scripts/extract_election_raw_pdf.py",
+  "input_dir": "data/00_raw_external/raw_pdf",
+  "output_dir": "data/01_extracted/external/election_raw_pdf_2026-05-22_1130",
+  "max_pdfs": null,
+  "max_pages_per_pdf": null,
+  "max_zip_files": null,
+  "max_xlsx_per_zip": null,
+  "chunk_max_chars": 2400,
+  "chunk_min_chars": 120,
+  "pdf_summary": {
+    "pdf_files": 10,
+    "pdf_documents_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1130/pdf_documents.jsonl",
+    "pdf_pages_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1130/pdf_pages.jsonl",
+    "pdf_chunks_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1130/pdf_chunks.jsonl",
+    "document_records": 10,
+    "page_records": 7181,
+    "chunk_records": 2809,
+    "document_stats": [
+      {
+        "doc_id": "election_pdf_703c0e24bdee",
+        "source_file_name": "[결과보고서] 제21대 국회의원선거 투표율 분석.pdf",
+        "page_count": 164,
+        "pages_extracted": 164,
+        "empty_pages": 14,
+        "chars": 235687,
+        "chunks": 111,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_5cfb7b934e28",
+        "source_file_name": "대통령선거__정당·후보자_정책공약_모음집(제15대~제21대).pdf",
+        "page_count": 1038,
+        "pages_extracted": 1038,
+        "empty_pages": 38,
+        "chars": 570837,
+        "chunks": 258,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": null,
+        "election_round_start": 15,
+        "election_round_end": 21,
+        "election_rounds": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "election_type": "presidential_election",
+        "material_type": "candidate_or_party_pledge_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round_start": 15,
+          "election_round_end": 21,
+          "election_rounds": [
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "election_type": "presidential_election",
+          "material_type": "candidate_or_party_pledge_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_66647bf802e4",
+        "source_file_name": "제21대_대통령선거_선거여론조사_백서_게시용.pdf",
+        "page_count": 191,
+        "pages_extracted": 191,
+        "empty_pages": 7,
+        "chars": 137857,
+        "chunks": 63,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "presidential_election",
+        "material_type": "election_survey_report",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "presidential_election",
+          "material_type": "election_survey_report"
+        }
+      },
+      {
+        "doc_id": "election_pdf_ccd3271d44e2",
+        "source_file_name": "제21대_대통령선거_투표율_분석.pdf",
+        "page_count": 204,
+        "pages_extracted": 204,
+        "empty_pages": 18,
+        "chars": 335209,
+        "chunks": 155,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "presidential_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "presidential_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_e758287aea4e",
+        "source_file_name": "제22대_국회의원선거_정당정책_모음집.pdf",
+        "page_count": 541,
+        "pages_extracted": 541,
+        "empty_pages": 23,
+        "chars": 312122,
+        "chunks": 141,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 22,
+        "election_round_start": 22,
+        "election_round_end": 22,
+        "election_rounds": [
+          22
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "party_policy_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 22,
+          "election_round_start": 22,
+          "election_round_end": 22,
+          "election_rounds": [
+            22
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "party_policy_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_8442b587973f",
+        "source_file_name": "제22대_국회의원선거_총람.pdf",
+        "page_count": 1514,
+        "pages_extracted": 1514,
+        "empty_pages": 17,
+        "chars": 2050234,
+        "chunks": 931,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 22,
+        "election_round_start": 22,
+        "election_round_end": 22,
+        "election_rounds": [
+          22
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "election_compendium",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 22,
+          "election_round_start": 22,
+          "election_round_end": 22,
+          "election_rounds": [
+            22
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "election_compendium"
+        }
+      },
+      {
+        "doc_id": "election_pdf_79a8b0352e98",
+        "source_file_name": "제22대_국회의원선거_투표율_분석.pdf",
+        "page_count": 190,
+        "pages_extracted": 190,
+        "empty_pages": 15,
+        "chars": 342487,
+        "chunks": 168,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 22,
+        "election_round_start": 22,
+        "election_round_end": 22,
+        "election_rounds": [
+          22
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 22,
+          "election_round_start": 22,
+          "election_round_end": 22,
+          "election_rounds": [
+            22
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "doc_id": "election_pdf_c25262a3695f",
+        "source_file_name": "제6회 지방선거 당선인 선거공약 모음집(최종).pdf",
+        "page_count": 1209,
+        "pages_extracted": 1209,
+        "empty_pages": 25,
+        "chars": 746597,
+        "chunks": 338,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 6,
+        "election_round_start": 6,
+        "election_round_end": 6,
+        "election_rounds": [
+          6
+        ],
+        "election_type": "local_election",
+        "material_type": "winner_pledge_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 6,
+          "election_round_start": 6,
+          "election_round_end": 6,
+          "election_rounds": [
+            6
+          ],
+          "election_type": "local_election",
+          "material_type": "winner_pledge_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_d40f2c404262",
+        "source_file_name": "제7회지선_당선인공약집_최종 파일.pdf",
+        "page_count": 1044,
+        "pages_extracted": 1044,
+        "empty_pages": 25,
+        "chars": 741680,
+        "chunks": 324,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 7,
+        "election_round_start": 7,
+        "election_round_end": 7,
+        "election_rounds": [
+          7
+        ],
+        "election_type": "local_election",
+        "material_type": "winner_pledge_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 7,
+          "election_round_start": 7,
+          "election_round_end": 7,
+          "election_rounds": [
+            7
+          ],
+          "election_type": "local_election",
+          "material_type": "winner_pledge_collection"
+        }
+      },
+      {
+        "doc_id": "election_pdf_960f66484dac",
+        "source_file_name": "제8회_전국동시지방선거_당선인공약집.pdf",
+        "page_count": 1086,
+        "pages_extracted": 1086,
+        "empty_pages": 23,
+        "chars": 701711,
+        "chunks": 320,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 8,
+        "election_round_start": 8,
+        "election_round_end": 8,
+        "election_rounds": [
+          8
+        ],
+        "election_type": "local_election",
+        "material_type": "winner_pledge_collection",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 8,
+          "election_round_start": 8,
+          "election_round_end": 8,
+          "election_rounds": [
+            8
+          ],
+          "election_type": "local_election",
+          "material_type": "winner_pledge_collection"
+        }
+      }
+    ]
+  },
+  "xlsx_summary": {
+    "zip_files": 3,
+    "xlsx_sheets_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1130/xlsx_sheets.jsonl",
+    "xlsx_sheet_records": 783,
+    "archive_stats": [
+      {
+        "archive_id": "election_zip_42bfa1825d46",
+        "archive_file_name": "[DATA] 제21대 국회의원선거 투표율 분석.zip",
+        "xlsx_files": 75,
+        "sheet_records": 303,
+        "errors": 0,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "archive_id": "election_zip_3551be43607b",
+        "archive_file_name": "[DATA]_제21대_대통령선거_투표율_분석_통계자료.zip",
+        "xlsx_files": 72,
+        "sheet_records": 216,
+        "errors": 0,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_round_start": 21,
+        "election_round_end": 21,
+        "election_rounds": [
+          21
+        ],
+        "election_type": "presidential_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_round_start": 21,
+          "election_round_end": 21,
+          "election_rounds": [
+            21
+          ],
+          "election_type": "presidential_election",
+          "material_type": "turnout_analysis"
+        }
+      },
+      {
+        "archive_id": "election_zip_70676583aa4c",
+        "archive_file_name": "[DATA]_제22대_국회의원선거_투표율_분석_통계_자료.zip",
+        "xlsx_files": 72,
+        "sheet_records": 264,
+        "errors": 0,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 22,
+        "election_round_start": 22,
+        "election_round_end": 22,
+        "election_rounds": [
+          22
+        ],
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 22,
+          "election_round_start": 22,
+          "election_round_end": 22,
+          "election_rounds": [
+            22
+          ],
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      }
+    ]
+  },
+  "material_type_counts": {
+    "turnout_analysis": 3,
+    "candidate_or_party_pledge_collection": 1,
+    "election_survey_report": 1,
+    "party_policy_collection": 1,
+    "election_compendium": 1,
+    "winner_pledge_collection": 3
+  },
+  "election_type_counts": {
+    "national_assembly_election": 4,
+    "presidential_election": 3,
+    "local_election": 3
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "run_stamp": "2026-06-15_0224_smoke",
+  "stage": "v0.0.9_posttrain_with_public_evals",
+  "start_time_utc": "2026-06-15T02:23:05Z",
+  "project": "/DATA/castle/projects/make_llm",
+  "canonical_env": "/DATA/castle/envs/make_llm/.venv/bin/python",
+  "base_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_base/checkpoint",
+  "tokenizer": "/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "train_gpu": "0",
+  "eval_gpus_csv": "1,2,3",
+  "min_train_gpu_free_gib": 42,
+  "min_eval_gpu_free_gib": 12,
+  "min_mem_available_gib": 96,
+  "public_eval_benchmarks_csv": "kmmlu_pro,kobalt_700,click",
+  "public_eval_tier": "full_public_eval",
+  "public_eval_max_examples": "5",
+  "target_eval_dir": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_targeted_opendataloader_improvement_2026-06-15_0130/target_eval",
+  "posttrain_launcher": "/DATA/castle/projects/make_llm/scripts/run_v0_0_9_targeted_posttrain_cpt_sft_dpo_grpo.sh",
+  "pipeline_log": "/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_posttrain_with_public_evals_2026-06-15_0224_smoke.log",
+  "launch_manifest": "/DATA/castle/projects/make_llm/results/run_manifests/v0_0_9_posttrain_with_public_evals_2026-06-15_0224_smoke.launch.json",
+  "summary_path": "/DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_posttrain_with_public_evals_2026-06-15_0224_smoke.summary.json"
+}

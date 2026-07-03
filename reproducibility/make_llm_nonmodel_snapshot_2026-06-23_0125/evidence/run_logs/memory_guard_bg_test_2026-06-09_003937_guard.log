@@ -1,0 +1,7 @@
+[2026-06-09T00:39:37Z] wrap mode start threshold_gib=96 poll_seconds=2 breach_count=3 term_grace_seconds=15
+[2026-06-09T00:39:37Z] wrap command=/bin/sleep 5 
+[2026-06-09T00:39:37Z] launched child_pid=3277323 process_group=3277323
+[2026-06-09T00:39:37Z] mem_available_gib=191 threshold_gib=96
+[2026-06-09T00:39:39Z] mem_available_gib=191 threshold_gib=96
+[2026-06-09T00:39:41Z] mem_available_gib=191 threshold_gib=96
+[2026-06-09T00:39:43Z] wrap mode finished child_pid=3277323 exit_code=0

@@ -1,0 +1,181 @@
+{
+  "counts": {
+    "documents_in": 350,
+    "drop_exact_duplicate_chunk": 5,
+    "drop_low_hangul_ratio": 6,
+    "drop_validation_or_eval_row_hash_overlap": 214,
+    "kept_train": 116,
+    "kept_val": 11
+  },
+  "created_at": "2026-06-11T05:28:48Z",
+  "dataset_id": "v0_0_9_legal_cpt_smoke_2026-06-11_052710",
+  "errors": [],
+  "excluded_sources": {
+    "paper": "broad academic text; lower priority than legal/parliament/policy source text",
+    "patent": "off-target for current political/legal/policy assistant unless a patent branch is needed",
+    "validation_zips": "held out for validation/hash audit"
+  },
+  "known_risks": [
+    "This is CPT data, not instruction alignment data.",
+    "Validation zips are held out and not used for training.",
+    "Exact row/chunk overlap with validation and existing posttrain val/eval hashes is removed.",
+    "Full raw-content overlap with the v0.0.9 pretrain token pack cannot be claimed because the pretrain pack is tokenized.",
+    "Synthetic SFT/DPO should be generated separately from source-grounded templates only."
+  ],
+  "max_token_length": 3600,
+  "output_dir": "data/05_datasets/cpt/v0_0_9_legal_cpt_smoke_2026-06-11_052710",
+  "posttrain_eval_val_hashes_loaded": 842976,
+  "pretrain_manifest": "data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25/manifest.json",
+  "pretrain_manifest_source_path_overlap_checked": true,
+  "pretrain_raw_content_overlap_checked": "not_full; token pack does not retain raw text",
+  "schema_label": "v0_0_9",
+  "source_audit": {
+    "cpt_admin_rule_revision_text": {
+      "counts": {
+        "documents_in": 50,
+        "drop_validation_or_eval_row_hash_overlap": 45,
+        "kept_train": 5
+      },
+      "doc_type": "행정규칙_제개정문",
+      "members_processed": 1,
+      "path": "data/Training/[라벨]training_행정규칙_제개정문.zip",
+      "source_dataset": "aihub_admin_rule_revision_text"
+    },
+    "cpt_bill": {
+      "counts": {
+        "documents_in": 50,
+        "kept_train": 46,
+        "kept_val": 4
+      },
+      "doc_type": "의안",
+      "members_processed": 1,
+      "path": "data/Training/[라벨]training_의안.zip",
+      "source_dataset": "aihub_legal_bill"
+    },
+    "cpt_case_law": {
+      "counts": {
+        "documents_in": 50,
+        "drop_validation_or_eval_row_hash_overlap": 50
+      },
+      "doc_type": "판례",
+      "members_processed": 1,
+      "path": "data/Training/[라벨]training_판례.zip",
+      "source_dataset": "aihub_legal_case_law"
+    },
+    "cpt_law_revision": {
+      "counts": {
+        "documents_in": 50,
+        "drop_validation_or_eval_row_hash_overlap": 35,
+        "kept_train": 13,
+        "kept_val": 2
+      },
+      "doc_type": "법령제개정",
+      "members_processed": 1,
+      "path": "data/Training/[라벨]training_법령제개정.zip",
+      "source_dataset": "aihub_legal_law_revision"
+    },
+    "cpt_local_admin_rule": {
+      "counts": {
+        "documents_in": 50,
+        "drop_exact_duplicate_chunk": 2,
+        "drop_validation_or_eval_row_hash_overlap": 43,
+        "kept_train": 5
+      },
+      "doc_type": "자치법규_행정규칙",
+      "members_processed": 1,
+      "path": "data/Training/[라벨]training_자치법규_행정규칙.zip",
+      "source_dataset": "aihub_local_admin_rule"
+    },
+    "cpt_local_ordinance": {
+      "counts": {
+        "documents_in": 50,
+        "drop_exact_duplicate_chunk": 3,
+        "drop_low_hangul_ratio": 6,
+        "drop_validation_or_eval_row_hash_overlap": 40,
+        "kept_train": 3
+      },
+      "doc_type": "자치법규_조례",
+      "members_processed": 1,
+      "path": "data/Training/[라벨]training_자치법규_조례.zip",
+      "source_dataset": "aihub_local_ordinance"
+    },
+    "cpt_local_revision_text": {
+      "counts": {
+        "documents_in": 50,
+        "drop_validation_or_eval_row_hash_overlap": 1,
+        "kept_train": 44,
+        "kept_val": 5
+      },
+      "doc_type": "자치법규_제개정문",
+      "members_processed": 1,
+      "path": "data/Training/[라벨]training_자치법규_제개정문.zip",
+      "source_dataset": "aihub_local_revision_text"
+    }
+  },
+  "source_group_counts": {
+    "cpt_admin_rule_revision_text": 5,
+    "cpt_bill": 50,
+    "cpt_law_revision": 15,
+    "cpt_local_admin_rule": 5,
+    "cpt_local_ordinance": 3,
+    "cpt_local_revision_text": 49
+  },
+  "splits": {
+    "train": {
+      "rows": 116,
+      "token_length": {
+        "gt_max_token_length": 0,
+        "max": 2110,
+        "p50": 333,
+        "p90": 1158,
+        "p95": 1620,
+        "p99": 1859
+      },
+      "tokens": 62527
+    },
+    "val": {
+      "rows": 11,
+      "token_length": {
+        "gt_max_token_length": 0,
+        "max": 2796,
+        "p50": 193,
+        "p90": 1024,
+        "p95": 1024,
+        "p99": 1024
+      },
+      "tokens": 5842
+    }
+  },
+  "status": "pass",
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+  "tokenizer_vocab_size": 80000,
+  "validation_hash_audit": {
+    "errors": [],
+    "sources": {
+      "data/Validation/[라벨]validation_법령제개정.zip": {
+        "documents": 10000,
+        "row_text_hashes": 287687
+      },
+      "data/Validation/[라벨]validation_의안.zip": {
+        "documents": 5000,
+        "row_text_hashes": 29402
+      },
+      "data/Validation/[라벨]validation_자치법규_제개정문.zip": {},
+      "data/Validation/[라벨]validation_자치법규_조례.zip": {
+        "documents": 5000,
+        "row_text_hashes": 285441
+      },
+      "data/Validation/[라벨]validation_자치법규_행정규칙.zip": {
+        "documents": 5000,
+        "row_text_hashes": 326585
+      },
+      "data/Validation/[라벨]validation_판례.zip": {
+        "documents": 6174,
+        "row_text_hashes": 168294
+      },
+      "data/Validation/[라벨]validation_행정규칙_제개정문.zip": {}
+    },
+    "total_hashes": 826187
+  }
+}

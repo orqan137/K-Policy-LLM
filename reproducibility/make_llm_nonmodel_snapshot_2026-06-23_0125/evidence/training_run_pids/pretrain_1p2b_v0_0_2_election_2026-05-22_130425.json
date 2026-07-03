@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-05-22T13:04:25+00:00",
+  "launcher_pid": 2044074,
+  "run_log": "/DATA/castle/projects/make_llm/results/02_training_runs/logs/pretrain_1p2b_v0_0_2_election_launcher_2026-05-22_130425.log",
+  "memory_guard_log": "/DATA/castle/projects/make_llm/results/02_training_runs/logs/pretrain_1p2b_v0_0_2_election_memory_guard_2026-05-22_130425.log",
+  "pid_file": "/DATA/castle/projects/make_llm/results/02_training_runs/pids/pretrain_1p2b_v0_0_2_election_2026-05-22_130425.pid",
+  "command": "/DATA/castle/projects/workspace/scripts/memory_guard.sh wrap -- /DATA/castle/projects/make_llm/scripts/run_pretrain_1p2b_v0_0_2_election.sh",
+  "project": "/DATA/castle/projects/make_llm",
+  "config": "/DATA/castle/projects/make_llm/configs/03_train/pretrain_1p2b_v0_0_2_election.yaml",
+  "dataset": "/DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_350m_election5p_2026-05-22_1300",
+  "resume_from": "/DATA/castle/projects/make_llm/results/02_training_runs/pretrain_1p2b_phase1_monday_2026-05-18_092651/checkpoint_final",
+  "resume_model_only": true,
+  "min_mem_available_gib": 64,
+  "poll_seconds": 30,
+  "breach_count": 2,
+  "term_grace_seconds": 60,
+  "stop_after_seconds": 286000
+}

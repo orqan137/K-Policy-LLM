@@ -1,0 +1,19 @@
+html_cleanup: true
+boilerplate_cleanup: true
+normalize_whitespace: true
+deduplicate_exact: true
+deduplicate_near: false
+mask_personal_info: true
+flag_toxic_or_hateful: true
+flag_political_risk: true
+min_chars: 200
+max_chars: 200000
+risk_flags:
+  - copyright
+  - personal_info
+  - defamation
+  - hate
+  - political_bias
+  - low_quality
+  - duplicate
+  - unknown_source

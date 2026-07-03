@@ -1,0 +1,10 @@
+{
+  "session": "v008_cpt_rtx_20260612_051702",
+  "log": "/DATA/castle/projects/make_llm/results/02_training_runs/logs/v008_cpt_rtx_20260612_051702.log",
+  "script": "/DATA/castle/projects/make_llm/scripts/run_v0_0_8_recent_checkpoint_cpt_rtx.sh",
+  "cuda_visible_devices": "1",
+  "started_utc": "2026-06-12T05:17:02Z",
+  "stage": "CPT before SFT",
+  "base_checkpoint": "/DATA/castle/projects/make_llm/results/02_training_runs/pretrain_1p2b_v0_0_8_14shard_official_flash_compile_max_autotune_nocg_b4_accum3_2026-06-08_020728/checkpoint_step_00190464",
+  "cpt_dataset": "/DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_8_step190464_64k_cpt_2026-06-12_051505/combined_2048_shuffle"
+}

@@ -1,0 +1,2599 @@
+{
+  "created_at_utc": "2026-06-05T05:27:03Z",
+  "script": "scripts/audit_029_purchased_books.py",
+  "root": "/DATA/castle/projects/make_llm/data/029.대규모 구매도서 기반 한국어 말뭉치 데이터",
+  "output_dir": "results/01_data_preprocessing/029_purchased_books/audit_2026-06-05_0525_120s",
+  "stability_wait_seconds": 120.0,
+  "upload_stable": true,
+  "snapshot_before_wait": {
+    "created_at_utc": "2026-06-05T05:25:02Z",
+    "root": "/DATA/castle/projects/make_llm/data/029.대규모 구매도서 기반 한국어 말뭉치 데이터",
+    "file_count": 158,
+    "zip_count": 158,
+    "total_bytes": 18103513163,
+    "latest_mtime_utc": "2026-06-05T05:23:59Z",
+    "counts_by_bucket": {
+      "train:label": 58,
+      "train:source": 58,
+      "validation:label": 21,
+      "validation:source": 21
+    },
+    "bytes_by_bucket": {
+      "train:label": 8861817914,
+      "train:source": 6645341170,
+      "validation:label": 1465005039,
+      "validation:source": 1131349040
+    },
+    "extension_counts": {
+      ".zip": 158
+    },
+    "files": [
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_320.zip",
+        "bytes": 1233420055,
+        "mtime_utc": "2026-06-05T05:17:45Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_360.zip",
+        "bytes": 230696106,
+        "mtime_utc": "2026-06-05T05:09:03Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_370.zip",
+        "bytes": 171987700,
+        "mtime_utc": "2026-06-05T05:07:55Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_380.zip",
+        "bytes": 56675704,
+        "mtime_utc": "2026-06-05T05:03:25Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_390.zip",
+        "bytes": 35632784,
+        "mtime_utc": "2026-06-05T05:01:50Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_400.zip",
+        "bytes": 55149236,
+        "mtime_utc": "2026-06-05T05:03:19Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_410.zip",
+        "bytes": 22935859,
+        "mtime_utc": "2026-06-05T05:00:34Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_420.zip",
+        "bytes": 33320050,
+        "mtime_utc": "2026-06-05T05:01:38Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_430.zip",
+        "bytes": 7564154,
+        "mtime_utc": "2026-06-05T04:58:27Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_440.zip",
+        "bytes": 20947804,
+        "mtime_utc": "2026-06-05T05:00:21Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_450.zip",
+        "bytes": 12583546,
+        "mtime_utc": "2026-06-05T04:59:18Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_470.zip",
+        "bytes": 44632290,
+        "mtime_utc": "2026-06-05T05:02:36Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_480.zip",
+        "bytes": 8585063,
+        "mtime_utc": "2026-06-05T04:58:38Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_490.zip",
+        "bytes": 15366288,
+        "mtime_utc": "2026-06-05T04:59:40Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_500.zip",
+        "bytes": 9146771,
+        "mtime_utc": "2026-06-05T04:58:44Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_510.zip",
+        "bytes": 187123148,
+        "mtime_utc": "2026-06-05T05:08:17Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_520.zip",
+        "bytes": 28028814,
+        "mtime_utc": "2026-06-05T05:01:06Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_530.zip",
+        "bytes": 33587284,
+        "mtime_utc": "2026-06-05T05:01:40Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_540.zip",
+        "bytes": 12466887,
+        "mtime_utc": "2026-06-05T04:59:16Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_550.zip",
+        "bytes": 24802267,
+        "mtime_utc": "2026-06-05T05:00:46Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_560.zip",
+        "bytes": 12480555,
+        "mtime_utc": "2026-06-05T04:59:16Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_570.zip",
+        "bytes": 15615416,
+        "mtime_utc": "2026-06-05T04:59:42Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_580.zip",
+        "bytes": 3556462,
+        "mtime_utc": "2026-06-05T04:57:44Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_590.zip",
+        "bytes": 179940505,
+        "mtime_utc": "2026-06-05T05:08:07Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_600.zip",
+        "bytes": 50634280,
+        "mtime_utc": "2026-06-05T05:03:02Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_610.zip",
+        "bytes": 11471163,
+        "mtime_utc": "2026-06-05T04:59:07Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_620.zip",
+        "bytes": 1121474,
+        "mtime_utc": "2026-06-05T04:57:16Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_630.zip",
+        "bytes": 3672134,
+        "mtime_utc": "2026-06-05T04:57:47Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_640.zip",
+        "bytes": 1789043,
+        "mtime_utc": "2026-06-05T04:57:22Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_650.zip",
+        "bytes": 45483944,
+        "mtime_utc": "2026-06-05T05:02:40Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_660.zip",
+        "bytes": 9653241,
+        "mtime_utc": "2026-06-05T04:58:49Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_670.zip",
+        "bytes": 61264296,
+        "mtime_utc": "2026-06-05T05:03:40Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_680.zip",
+        "bytes": 59649822,
+        "mtime_utc": "2026-06-05T05:03:35Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_690.zip",
+        "bytes": 58126919,
+        "mtime_utc": "2026-06-05T05:03:29Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_700.zip",
+        "bytes": 23007416,
+        "mtime_utc": "2026-06-05T05:00:35Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_710.zip",
+        "bytes": 122227199,
+        "mtime_utc": "2026-06-05T05:06:27Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_730.zip",
+        "bytes": 112369,
+        "mtime_utc": "2026-06-05T04:57:02Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_740.zip",
+        "bytes": 1699439,
+        "mtime_utc": "2026-06-05T04:57:22Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_800.zip",
+        "bytes": 189513627,
+        "mtime_utc": "2026-06-05T05:08:20Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_810.zip",
+        "bytes": 3451195843,
+        "mtime_utc": "2026-06-05T05:23:59Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_820.zip",
+        "bytes": 18983882,
+        "mtime_utc": "2026-06-05T05:00:08Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_830.zip",
+        "bytes": 24512775,
+        "mtime_utc": "2026-06-05T05:00:45Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_840.zip",
+        "bytes": 48267049,
+        "mtime_utc": "2026-06-05T05:02:53Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_850.zip",
+        "bytes": 19864060,
+        "mtime_utc": "2026-06-05T05:00:14Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_860.zip",
+        "bytes": 12723110,
+        "mtime_utc": "2026-06-05T04:59:19Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_870.zip",
+        "bytes": 883454,
+        "mtime_utc": "2026-06-05T04:57:13Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_880.zip",
+        "bytes": 804371,
+        "mtime_utc": "2026-06-05T04:57:13Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_890.zip",
+        "bytes": 11536647,
+        "mtime_utc": "2026-06-05T04:59:09Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_900.zip",
+        "bytes": 96860625,
+        "mtime_utc": "2026-06-05T05:05:26Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_910.zip",
+        "bytes": 429774446,
+        "mtime_utc": "2026-06-05T05:11:29Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_920.zip",
+        "bytes": 68314222,
+        "mtime_utc": "2026-06-05T05:04:03Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_930.zip",
+        "bytes": 2271036,
+        "mtime_utc": "2026-06-05T04:57:29Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_940.zip",
+        "bytes": 18591177,
+        "mtime_utc": "2026-06-05T05:00:04Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_950.zip",
+        "bytes": 1895422,
+        "mtime_utc": "2026-06-05T04:57:26Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_960.zip",
+        "bytes": 106170,
+        "mtime_utc": "2026-06-05T04:57:03Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_980.zip",
+        "bytes": 130993201,
+        "mtime_utc": "2026-06-05T05:06:45Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_990.zip",
+        "bytes": 56055593,
+        "mtime_utc": "2026-06-05T05:03:22Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_unscramble.zip",
+        "bytes": 1372513717,
+        "mtime_utc": "2026-06-05T05:18:21Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_320.zip",
+        "bytes": 939841065,
+        "mtime_utc": "2026-06-05T05:15:51Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_360.zip",
+        "bytes": 184777709,
+        "mtime_utc": "2026-06-05T05:08:14Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_370.zip",
+        "bytes": 130869424,
+        "mtime_utc": "2026-06-05T05:06:45Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_380.zip",
+        "bytes": 44090506,
+        "mtime_utc": "2026-06-05T05:02:34Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_390.zip",
+        "bytes": 28563463,
+        "mtime_utc": "2026-06-05T05:01:10Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_400.zip",
+        "bytes": 43247701,
+        "mtime_utc": "2026-06-05T05:02:29Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_410.zip",
+        "bytes": 17625727,
+        "mtime_utc": "2026-06-05T04:59:59Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_420.zip",
+        "bytes": 26171959,
+        "mtime_utc": "2026-06-05T05:00:55Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_430.zip",
+        "bytes": 6009707,
+        "mtime_utc": "2026-06-05T04:58:12Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_440.zip",
+        "bytes": 16623112,
+        "mtime_utc": "2026-06-05T04:59:51Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_450.zip",
+        "bytes": 10052975,
+        "mtime_utc": "2026-06-05T04:58:55Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_470.zip",
+        "bytes": 35623806,
+        "mtime_utc": "2026-06-05T05:01:51Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_480.zip",
+        "bytes": 6676139,
+        "mtime_utc": "2026-06-05T04:58:20Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_490.zip",
+        "bytes": 12054302,
+        "mtime_utc": "2026-06-05T04:59:12Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_500.zip",
+        "bytes": 7146673,
+        "mtime_utc": "2026-06-05T04:58:26Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_510.zip",
+        "bytes": 143356400,
+        "mtime_utc": "2026-06-05T05:07:08Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_520.zip",
+        "bytes": 21696865,
+        "mtime_utc": "2026-06-05T05:00:27Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_530.zip",
+        "bytes": 26203698,
+        "mtime_utc": "2026-06-05T05:00:55Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_540.zip",
+        "bytes": 9860782,
+        "mtime_utc": "2026-06-05T04:58:52Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_550.zip",
+        "bytes": 19166931,
+        "mtime_utc": "2026-06-05T05:00:11Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_560.zip",
+        "bytes": 9973213,
+        "mtime_utc": "2026-06-05T04:58:55Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_570.zip",
+        "bytes": 11897745,
+        "mtime_utc": "2026-06-05T04:59:12Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_580.zip",
+        "bytes": 2913315,
+        "mtime_utc": "2026-06-05T04:57:40Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_590.zip",
+        "bytes": 133301444,
+        "mtime_utc": "2026-06-05T05:06:50Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_600.zip",
+        "bytes": 40124070,
+        "mtime_utc": "2026-06-05T05:02:15Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_610.zip",
+        "bytes": 8922797,
+        "mtime_utc": "2026-06-05T04:58:45Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_620.zip",
+        "bytes": 953538,
+        "mtime_utc": "2026-06-05T04:57:13Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_630.zip",
+        "bytes": 2884124,
+        "mtime_utc": "2026-06-05T04:57:40Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_640.zip",
+        "bytes": 1426132,
+        "mtime_utc": "2026-06-05T04:57:20Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_650.zip",
+        "bytes": 35347281,
+        "mtime_utc": "2026-06-05T05:01:49Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_660.zip",
+        "bytes": 7475557,
+        "mtime_utc": "2026-06-05T04:58:29Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_670.zip",
+        "bytes": 47324795,
+        "mtime_utc": "2026-06-05T05:02:48Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_680.zip",
+        "bytes": 46584785,
+        "mtime_utc": "2026-06-05T05:02:45Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_690.zip",
+        "bytes": 44202060,
+        "mtime_utc": "2026-06-05T05:02:35Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_700.zip",
+        "bytes": 18521950,
+        "mtime_utc": "2026-06-05T05:00:05Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_710.zip",
+        "bytes": 93445943,
+        "mtime_utc": "2026-06-05T05:05:17Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_730.zip",
+        "bytes": 75505,
+        "mtime_utc": "2026-06-05T04:57:04Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_740.zip",
+        "bytes": 1355023,
+        "mtime_utc": "2026-06-05T04:57:20Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_800.zip",
+        "bytes": 140025993,
+        "mtime_utc": "2026-06-05T05:07:03Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_810.zip",
+        "bytes": 2439177745,
+        "mtime_utc": "2026-06-05T05:21:26Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_820.zip",
+        "bytes": 14754117,
+        "mtime_utc": "2026-06-05T04:59:37Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_830.zip",
+        "bytes": 17877690,
+        "mtime_utc": "2026-06-05T05:00:01Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_840.zip",
+        "bytes": 37219951,
+        "mtime_utc": "2026-06-05T05:01:59Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_850.zip",
+        "bytes": 15167580,
+        "mtime_utc": "2026-06-05T04:59:39Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_860.zip",
+        "bytes": 9933635,
+        "mtime_utc": "2026-06-05T04:58:53Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_870.zip",
+        "bytes": 662062,
+        "mtime_utc": "2026-06-05T04:57:10Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_880.zip",
+        "bytes": 626481,
+        "mtime_utc": "2026-06-05T04:57:11Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_890.zip",
+        "bytes": 8714427,
+        "mtime_utc": "2026-06-05T04:58:43Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_900.zip",
+        "bytes": 77922650,
+        "mtime_utc": "2026-06-05T05:04:33Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_910.zip",
+        "bytes": 339443074,
+        "mtime_utc": "2026-06-05T05:10:32Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_920.zip",
+        "bytes": 55497565,
+        "mtime_utc": "2026-06-05T05:03:21Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_930.zip",
+        "bytes": 1840918,
+        "mtime_utc": "2026-06-05T04:57:27Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_940.zip",
+        "bytes": 15046360,
+        "mtime_utc": "2026-06-05T04:59:39Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_950.zip",
+        "bytes": 1526146,
+        "mtime_utc": "2026-06-05T04:57:20Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_960.zip",
+        "bytes": 85156,
+        "mtime_utc": "2026-06-05T04:57:04Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_980.zip",
+        "bytes": 103063777,
+        "mtime_utc": "2026-06-05T05:05:42Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_990.zip",
+        "bytes": 44053681,
+        "mtime_utc": "2026-06-05T05:02:35Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_unscramble.zip",
+        "bytes": 1086313941,
+        "mtime_utc": "2026-06-05T05:16:55Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_000.zip",
+        "bytes": 111266743,
+        "mtime_utc": "2026-06-05T05:06:03Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_010.zip",
+        "bytes": 21648617,
+        "mtime_utc": "2026-06-05T05:00:27Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_020.zip",
+        "bytes": 70987045,
+        "mtime_utc": "2026-06-05T05:04:11Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_030.zip",
+        "bytes": 13826742,
+        "mtime_utc": "2026-06-05T04:59:28Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_040.zip",
+        "bytes": 21078512,
+        "mtime_utc": "2026-06-05T05:00:24Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_050.zip",
+        "bytes": 289721,
+        "mtime_utc": "2026-06-05T04:57:08Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_060.zip",
+        "bytes": 135875,
+        "mtime_utc": "2026-06-05T04:57:04Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_070.zip",
+        "bytes": 45548427,
+        "mtime_utc": "2026-06-05T05:02:41Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_080.zip",
+        "bytes": 16212050,
+        "mtime_utc": "2026-06-05T04:59:48Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_100.zip",
+        "bytes": 47762604,
+        "mtime_utc": "2026-06-05T05:02:51Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_110.zip",
+        "bytes": 9717182,
+        "mtime_utc": "2026-06-05T04:58:53Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_120.zip",
+        "bytes": 6195839,
+        "mtime_utc": "2026-06-05T04:58:16Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_130.zip",
+        "bytes": 4268781,
+        "mtime_utc": "2026-06-05T04:57:55Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_140.zip",
+        "bytes": 38584966,
+        "mtime_utc": "2026-06-05T05:02:08Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_150.zip",
+        "bytes": 109789244,
+        "mtime_utc": "2026-06-05T05:05:59Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_160.zip",
+        "bytes": 113620697,
+        "mtime_utc": "2026-06-05T05:06:08Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_170.zip",
+        "bytes": 3758049,
+        "mtime_utc": "2026-06-05T04:57:49Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_180.zip",
+        "bytes": 376699478,
+        "mtime_utc": "2026-06-05T05:10:58Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_190.zip",
+        "bytes": 191973357,
+        "mtime_utc": "2026-06-05T05:08:23Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_200.zip",
+        "bytes": 15248656,
+        "mtime_utc": "2026-06-05T04:59:42Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_unscramble.zip",
+        "bytes": 246392454,
+        "mtime_utc": "2026-06-05T05:09:18Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_000.zip",
+        "bytes": 86763100,
+        "mtime_utc": "2026-06-05T05:04:59Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_010.zip",
+        "bytes": 16921633,
+        "mtime_utc": "2026-06-05T04:59:54Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_020.zip",
+        "bytes": 54415362,
+        "mtime_utc": "2026-06-05T05:03:17Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_030.zip",
+        "bytes": 11135547,
+        "mtime_utc": "2026-06-05T04:59:06Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_040.zip",
+        "bytes": 16626217,
+        "mtime_utc": "2026-06-05T04:59:52Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_050.zip",
+        "bytes": 231983,
+        "mtime_utc": "2026-06-05T04:57:05Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_060.zip",
+        "bytes": 103230,
+        "mtime_utc": "2026-06-05T04:57:05Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_070.zip",
+        "bytes": 36409815,
+        "mtime_utc": "2026-06-05T05:01:55Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_080.zip",
+        "bytes": 12063815,
+        "mtime_utc": "2026-06-05T04:59:15Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_100.zip",
+        "bytes": 37312931,
+        "mtime_utc": "2026-06-05T05:02:01Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_110.zip",
+        "bytes": 7924616,
+        "mtime_utc": "2026-06-05T04:58:35Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_120.zip",
+        "bytes": 5004660,
+        "mtime_utc": "2026-06-05T04:58:05Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_130.zip",
+        "bytes": 3528783,
+        "mtime_utc": "2026-06-05T04:57:46Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_140.zip",
+        "bytes": 29652038,
+        "mtime_utc": "2026-06-05T05:01:18Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_150.zip",
+        "bytes": 85213068,
+        "mtime_utc": "2026-06-05T05:04:55Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_160.zip",
+        "bytes": 90654682,
+        "mtime_utc": "2026-06-05T05:05:10Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_170.zip",
+        "bytes": 2936138,
+        "mtime_utc": "2026-06-05T04:57:40Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_180.zip",
+        "bytes": 283496310,
+        "mtime_utc": "2026-06-05T05:09:49Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_190.zip",
+        "bytes": 139479316,
+        "mtime_utc": "2026-06-05T05:07:02Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_200.zip",
+        "bytes": 12306445,
+        "mtime_utc": "2026-06-05T04:59:16Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_unscramble.zip",
+        "bytes": 199169351,
+        "mtime_utc": "2026-06-05T05:08:31Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      }
+    ]
+  },
+  "snapshot_after_wait": {
+    "created_at_utc": "2026-06-05T05:27:03Z",
+    "root": "/DATA/castle/projects/make_llm/data/029.대규모 구매도서 기반 한국어 말뭉치 데이터",
+    "file_count": 158,
+    "zip_count": 158,
+    "total_bytes": 18103513163,
+    "latest_mtime_utc": "2026-06-05T05:23:59Z",
+    "counts_by_bucket": {
+      "train:label": 58,
+      "train:source": 58,
+      "validation:label": 21,
+      "validation:source": 21
+    },
+    "bytes_by_bucket": {
+      "train:label": 8861817914,
+      "train:source": 6645341170,
+      "validation:label": 1465005039,
+      "validation:source": 1131349040
+    },
+    "extension_counts": {
+      ".zip": 158
+    },
+    "files": [
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_320.zip",
+        "bytes": 1233420055,
+        "mtime_utc": "2026-06-05T05:17:45Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_360.zip",
+        "bytes": 230696106,
+        "mtime_utc": "2026-06-05T05:09:03Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_370.zip",
+        "bytes": 171987700,
+        "mtime_utc": "2026-06-05T05:07:55Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_380.zip",
+        "bytes": 56675704,
+        "mtime_utc": "2026-06-05T05:03:25Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_390.zip",
+        "bytes": 35632784,
+        "mtime_utc": "2026-06-05T05:01:50Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_400.zip",
+        "bytes": 55149236,
+        "mtime_utc": "2026-06-05T05:03:19Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_410.zip",
+        "bytes": 22935859,
+        "mtime_utc": "2026-06-05T05:00:34Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_420.zip",
+        "bytes": 33320050,
+        "mtime_utc": "2026-06-05T05:01:38Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_430.zip",
+        "bytes": 7564154,
+        "mtime_utc": "2026-06-05T04:58:27Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_440.zip",
+        "bytes": 20947804,
+        "mtime_utc": "2026-06-05T05:00:21Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_450.zip",
+        "bytes": 12583546,
+        "mtime_utc": "2026-06-05T04:59:18Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_470.zip",
+        "bytes": 44632290,
+        "mtime_utc": "2026-06-05T05:02:36Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_480.zip",
+        "bytes": 8585063,
+        "mtime_utc": "2026-06-05T04:58:38Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_490.zip",
+        "bytes": 15366288,
+        "mtime_utc": "2026-06-05T04:59:40Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_500.zip",
+        "bytes": 9146771,
+        "mtime_utc": "2026-06-05T04:58:44Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_510.zip",
+        "bytes": 187123148,
+        "mtime_utc": "2026-06-05T05:08:17Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_520.zip",
+        "bytes": 28028814,
+        "mtime_utc": "2026-06-05T05:01:06Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_530.zip",
+        "bytes": 33587284,
+        "mtime_utc": "2026-06-05T05:01:40Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_540.zip",
+        "bytes": 12466887,
+        "mtime_utc": "2026-06-05T04:59:16Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_550.zip",
+        "bytes": 24802267,
+        "mtime_utc": "2026-06-05T05:00:46Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_560.zip",
+        "bytes": 12480555,
+        "mtime_utc": "2026-06-05T04:59:16Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_570.zip",
+        "bytes": 15615416,
+        "mtime_utc": "2026-06-05T04:59:42Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_580.zip",
+        "bytes": 3556462,
+        "mtime_utc": "2026-06-05T04:57:44Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_590.zip",
+        "bytes": 179940505,
+        "mtime_utc": "2026-06-05T05:08:07Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_600.zip",
+        "bytes": 50634280,
+        "mtime_utc": "2026-06-05T05:03:02Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_610.zip",
+        "bytes": 11471163,
+        "mtime_utc": "2026-06-05T04:59:07Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_620.zip",
+        "bytes": 1121474,
+        "mtime_utc": "2026-06-05T04:57:16Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_630.zip",
+        "bytes": 3672134,
+        "mtime_utc": "2026-06-05T04:57:47Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_640.zip",
+        "bytes": 1789043,
+        "mtime_utc": "2026-06-05T04:57:22Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_650.zip",
+        "bytes": 45483944,
+        "mtime_utc": "2026-06-05T05:02:40Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_660.zip",
+        "bytes": 9653241,
+        "mtime_utc": "2026-06-05T04:58:49Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_670.zip",
+        "bytes": 61264296,
+        "mtime_utc": "2026-06-05T05:03:40Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_680.zip",
+        "bytes": 59649822,
+        "mtime_utc": "2026-06-05T05:03:35Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_690.zip",
+        "bytes": 58126919,
+        "mtime_utc": "2026-06-05T05:03:29Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_700.zip",
+        "bytes": 23007416,
+        "mtime_utc": "2026-06-05T05:00:35Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_710.zip",
+        "bytes": 122227199,
+        "mtime_utc": "2026-06-05T05:06:27Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_730.zip",
+        "bytes": 112369,
+        "mtime_utc": "2026-06-05T04:57:02Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_740.zip",
+        "bytes": 1699439,
+        "mtime_utc": "2026-06-05T04:57:22Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_800.zip",
+        "bytes": 189513627,
+        "mtime_utc": "2026-06-05T05:08:20Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_810.zip",
+        "bytes": 3451195843,
+        "mtime_utc": "2026-06-05T05:23:59Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_820.zip",
+        "bytes": 18983882,
+        "mtime_utc": "2026-06-05T05:00:08Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_830.zip",
+        "bytes": 24512775,
+        "mtime_utc": "2026-06-05T05:00:45Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_840.zip",
+        "bytes": 48267049,
+        "mtime_utc": "2026-06-05T05:02:53Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_850.zip",
+        "bytes": 19864060,
+        "mtime_utc": "2026-06-05T05:00:14Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_860.zip",
+        "bytes": 12723110,
+        "mtime_utc": "2026-06-05T04:59:19Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_870.zip",
+        "bytes": 883454,
+        "mtime_utc": "2026-06-05T04:57:13Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_880.zip",
+        "bytes": 804371,
+        "mtime_utc": "2026-06-05T04:57:13Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_890.zip",
+        "bytes": 11536647,
+        "mtime_utc": "2026-06-05T04:59:09Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_900.zip",
+        "bytes": 96860625,
+        "mtime_utc": "2026-06-05T05:05:26Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_910.zip",
+        "bytes": 429774446,
+        "mtime_utc": "2026-06-05T05:11:29Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_920.zip",
+        "bytes": 68314222,
+        "mtime_utc": "2026-06-05T05:04:03Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_930.zip",
+        "bytes": 2271036,
+        "mtime_utc": "2026-06-05T04:57:29Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_940.zip",
+        "bytes": 18591177,
+        "mtime_utc": "2026-06-05T05:00:04Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_950.zip",
+        "bytes": 1895422,
+        "mtime_utc": "2026-06-05T04:57:26Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_960.zip",
+        "bytes": 106170,
+        "mtime_utc": "2026-06-05T04:57:03Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_980.zip",
+        "bytes": 130993201,
+        "mtime_utc": "2026-06-05T05:06:45Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_990.zip",
+        "bytes": 56055593,
+        "mtime_utc": "2026-06-05T05:03:22Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/라벨링데이터/TL_unscramble.zip",
+        "bytes": 1372513717,
+        "mtime_utc": "2026-06-05T05:18:21Z",
+        "split": "train",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_320.zip",
+        "bytes": 939841065,
+        "mtime_utc": "2026-06-05T05:15:51Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_360.zip",
+        "bytes": 184777709,
+        "mtime_utc": "2026-06-05T05:08:14Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_370.zip",
+        "bytes": 130869424,
+        "mtime_utc": "2026-06-05T05:06:45Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_380.zip",
+        "bytes": 44090506,
+        "mtime_utc": "2026-06-05T05:02:34Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_390.zip",
+        "bytes": 28563463,
+        "mtime_utc": "2026-06-05T05:01:10Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_400.zip",
+        "bytes": 43247701,
+        "mtime_utc": "2026-06-05T05:02:29Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_410.zip",
+        "bytes": 17625727,
+        "mtime_utc": "2026-06-05T04:59:59Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_420.zip",
+        "bytes": 26171959,
+        "mtime_utc": "2026-06-05T05:00:55Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_430.zip",
+        "bytes": 6009707,
+        "mtime_utc": "2026-06-05T04:58:12Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_440.zip",
+        "bytes": 16623112,
+        "mtime_utc": "2026-06-05T04:59:51Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_450.zip",
+        "bytes": 10052975,
+        "mtime_utc": "2026-06-05T04:58:55Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_470.zip",
+        "bytes": 35623806,
+        "mtime_utc": "2026-06-05T05:01:51Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_480.zip",
+        "bytes": 6676139,
+        "mtime_utc": "2026-06-05T04:58:20Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_490.zip",
+        "bytes": 12054302,
+        "mtime_utc": "2026-06-05T04:59:12Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_500.zip",
+        "bytes": 7146673,
+        "mtime_utc": "2026-06-05T04:58:26Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_510.zip",
+        "bytes": 143356400,
+        "mtime_utc": "2026-06-05T05:07:08Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_520.zip",
+        "bytes": 21696865,
+        "mtime_utc": "2026-06-05T05:00:27Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_530.zip",
+        "bytes": 26203698,
+        "mtime_utc": "2026-06-05T05:00:55Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_540.zip",
+        "bytes": 9860782,
+        "mtime_utc": "2026-06-05T04:58:52Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_550.zip",
+        "bytes": 19166931,
+        "mtime_utc": "2026-06-05T05:00:11Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_560.zip",
+        "bytes": 9973213,
+        "mtime_utc": "2026-06-05T04:58:55Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_570.zip",
+        "bytes": 11897745,
+        "mtime_utc": "2026-06-05T04:59:12Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_580.zip",
+        "bytes": 2913315,
+        "mtime_utc": "2026-06-05T04:57:40Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_590.zip",
+        "bytes": 133301444,
+        "mtime_utc": "2026-06-05T05:06:50Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_600.zip",
+        "bytes": 40124070,
+        "mtime_utc": "2026-06-05T05:02:15Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_610.zip",
+        "bytes": 8922797,
+        "mtime_utc": "2026-06-05T04:58:45Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_620.zip",
+        "bytes": 953538,
+        "mtime_utc": "2026-06-05T04:57:13Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_630.zip",
+        "bytes": 2884124,
+        "mtime_utc": "2026-06-05T04:57:40Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_640.zip",
+        "bytes": 1426132,
+        "mtime_utc": "2026-06-05T04:57:20Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_650.zip",
+        "bytes": 35347281,
+        "mtime_utc": "2026-06-05T05:01:49Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_660.zip",
+        "bytes": 7475557,
+        "mtime_utc": "2026-06-05T04:58:29Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_670.zip",
+        "bytes": 47324795,
+        "mtime_utc": "2026-06-05T05:02:48Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_680.zip",
+        "bytes": 46584785,
+        "mtime_utc": "2026-06-05T05:02:45Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_690.zip",
+        "bytes": 44202060,
+        "mtime_utc": "2026-06-05T05:02:35Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_700.zip",
+        "bytes": 18521950,
+        "mtime_utc": "2026-06-05T05:00:05Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_710.zip",
+        "bytes": 93445943,
+        "mtime_utc": "2026-06-05T05:05:17Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_730.zip",
+        "bytes": 75505,
+        "mtime_utc": "2026-06-05T04:57:04Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_740.zip",
+        "bytes": 1355023,
+        "mtime_utc": "2026-06-05T04:57:20Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_800.zip",
+        "bytes": 140025993,
+        "mtime_utc": "2026-06-05T05:07:03Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_810.zip",
+        "bytes": 2439177745,
+        "mtime_utc": "2026-06-05T05:21:26Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_820.zip",
+        "bytes": 14754117,
+        "mtime_utc": "2026-06-05T04:59:37Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_830.zip",
+        "bytes": 17877690,
+        "mtime_utc": "2026-06-05T05:00:01Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_840.zip",
+        "bytes": 37219951,
+        "mtime_utc": "2026-06-05T05:01:59Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_850.zip",
+        "bytes": 15167580,
+        "mtime_utc": "2026-06-05T04:59:39Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_860.zip",
+        "bytes": 9933635,
+        "mtime_utc": "2026-06-05T04:58:53Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_870.zip",
+        "bytes": 662062,
+        "mtime_utc": "2026-06-05T04:57:10Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_880.zip",
+        "bytes": 626481,
+        "mtime_utc": "2026-06-05T04:57:11Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_890.zip",
+        "bytes": 8714427,
+        "mtime_utc": "2026-06-05T04:58:43Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_900.zip",
+        "bytes": 77922650,
+        "mtime_utc": "2026-06-05T05:04:33Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_910.zip",
+        "bytes": 339443074,
+        "mtime_utc": "2026-06-05T05:10:32Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_920.zip",
+        "bytes": 55497565,
+        "mtime_utc": "2026-06-05T05:03:21Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_930.zip",
+        "bytes": 1840918,
+        "mtime_utc": "2026-06-05T04:57:27Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_940.zip",
+        "bytes": 15046360,
+        "mtime_utc": "2026-06-05T04:59:39Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_950.zip",
+        "bytes": 1526146,
+        "mtime_utc": "2026-06-05T04:57:20Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_960.zip",
+        "bytes": 85156,
+        "mtime_utc": "2026-06-05T04:57:04Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_980.zip",
+        "bytes": 103063777,
+        "mtime_utc": "2026-06-05T05:05:42Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_990.zip",
+        "bytes": 44053681,
+        "mtime_utc": "2026-06-05T05:02:35Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/1.Training/원천데이터/TS_unscramble.zip",
+        "bytes": 1086313941,
+        "mtime_utc": "2026-06-05T05:16:55Z",
+        "split": "train",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_000.zip",
+        "bytes": 111266743,
+        "mtime_utc": "2026-06-05T05:06:03Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_010.zip",
+        "bytes": 21648617,
+        "mtime_utc": "2026-06-05T05:00:27Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_020.zip",
+        "bytes": 70987045,
+        "mtime_utc": "2026-06-05T05:04:11Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_030.zip",
+        "bytes": 13826742,
+        "mtime_utc": "2026-06-05T04:59:28Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_040.zip",
+        "bytes": 21078512,
+        "mtime_utc": "2026-06-05T05:00:24Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_050.zip",
+        "bytes": 289721,
+        "mtime_utc": "2026-06-05T04:57:08Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_060.zip",
+        "bytes": 135875,
+        "mtime_utc": "2026-06-05T04:57:04Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_070.zip",
+        "bytes": 45548427,
+        "mtime_utc": "2026-06-05T05:02:41Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_080.zip",
+        "bytes": 16212050,
+        "mtime_utc": "2026-06-05T04:59:48Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_100.zip",
+        "bytes": 47762604,
+        "mtime_utc": "2026-06-05T05:02:51Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_110.zip",
+        "bytes": 9717182,
+        "mtime_utc": "2026-06-05T04:58:53Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_120.zip",
+        "bytes": 6195839,
+        "mtime_utc": "2026-06-05T04:58:16Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_130.zip",
+        "bytes": 4268781,
+        "mtime_utc": "2026-06-05T04:57:55Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_140.zip",
+        "bytes": 38584966,
+        "mtime_utc": "2026-06-05T05:02:08Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_150.zip",
+        "bytes": 109789244,
+        "mtime_utc": "2026-06-05T05:05:59Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_160.zip",
+        "bytes": 113620697,
+        "mtime_utc": "2026-06-05T05:06:08Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_170.zip",
+        "bytes": 3758049,
+        "mtime_utc": "2026-06-05T04:57:49Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_180.zip",
+        "bytes": 376699478,
+        "mtime_utc": "2026-06-05T05:10:58Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_190.zip",
+        "bytes": 191973357,
+        "mtime_utc": "2026-06-05T05:08:23Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_200.zip",
+        "bytes": 15248656,
+        "mtime_utc": "2026-06-05T04:59:42Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/라벨링데이터/VL_unscramble.zip",
+        "bytes": 246392454,
+        "mtime_utc": "2026-06-05T05:09:18Z",
+        "split": "validation",
+        "kind": "label",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_000.zip",
+        "bytes": 86763100,
+        "mtime_utc": "2026-06-05T05:04:59Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_010.zip",
+        "bytes": 16921633,
+        "mtime_utc": "2026-06-05T04:59:54Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_020.zip",
+        "bytes": 54415362,
+        "mtime_utc": "2026-06-05T05:03:17Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_030.zip",
+        "bytes": 11135547,
+        "mtime_utc": "2026-06-05T04:59:06Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_040.zip",
+        "bytes": 16626217,
+        "mtime_utc": "2026-06-05T04:59:52Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_050.zip",
+        "bytes": 231983,
+        "mtime_utc": "2026-06-05T04:57:05Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_060.zip",
+        "bytes": 103230,
+        "mtime_utc": "2026-06-05T04:57:05Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_070.zip",
+        "bytes": 36409815,
+        "mtime_utc": "2026-06-05T05:01:55Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_080.zip",
+        "bytes": 12063815,
+        "mtime_utc": "2026-06-05T04:59:15Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_100.zip",
+        "bytes": 37312931,
+        "mtime_utc": "2026-06-05T05:02:01Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_110.zip",
+        "bytes": 7924616,
+        "mtime_utc": "2026-06-05T04:58:35Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_120.zip",
+        "bytes": 5004660,
+        "mtime_utc": "2026-06-05T04:58:05Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_130.zip",
+        "bytes": 3528783,
+        "mtime_utc": "2026-06-05T04:57:46Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_140.zip",
+        "bytes": 29652038,
+        "mtime_utc": "2026-06-05T05:01:18Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_150.zip",
+        "bytes": 85213068,
+        "mtime_utc": "2026-06-05T05:04:55Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_160.zip",
+        "bytes": 90654682,
+        "mtime_utc": "2026-06-05T05:05:10Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_170.zip",
+        "bytes": 2936138,
+        "mtime_utc": "2026-06-05T04:57:40Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_180.zip",
+        "bytes": 283496310,
+        "mtime_utc": "2026-06-05T05:09:49Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_190.zip",
+        "bytes": 139479316,
+        "mtime_utc": "2026-06-05T05:07:02Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_200.zip",
+        "bytes": 12306445,
+        "mtime_utc": "2026-06-05T04:59:16Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      },
+      {
+        "path": "01.데이터/2.Validation/원천데이터/VS_unscramble.zip",
+        "bytes": 199169351,
+        "mtime_utc": "2026-06-05T05:08:31Z",
+        "split": "validation",
+        "kind": "source",
+        "suffix": ".zip"
+      }
+    ]
+  },
+  "zip_test_requested": false,
+  "allow_unstable_zip_test": false,
+  "zip_summary": {
+    "tested_zips": 0,
+    "status_counts": {},
+    "member_extensions_by_bucket": {}
+  },
+  "zip_audits": [],
+  "notes": [
+    "This audit records file structure and zip integrity only.",
+    "It does not extract or publish raw book text.",
+    "Run preprocessing only after upload_stable=true and all required zip files pass integrity checks."
+  ]
+}

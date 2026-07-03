@@ -1,0 +1,43 @@
+{
+  "created_at_utc": "2026-05-28T11:52:03Z",
+  "script": "scripts/export_election_grounded_dpo_v0_0_3.py",
+  "sft_dir": "data/05_datasets/sft/election_grounded_v0_0_3",
+  "output_dir": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146",
+  "schema_version": "election_grounded_preference_dpo_v0_0_3",
+  "preference_source": "heuristic_task_specific_groundedness_degradation",
+  "splits": {
+    "train": {
+      "examples": 2720,
+      "task:grounded_summary": 626,
+      "rejected_reason:generic_ungrounded_answer": 806,
+      "task:policy_classification": 787,
+      "rejected_reason:underspecified_single_label_without_evidence": 787,
+      "task:grounding_limits": 787,
+      "rejected_reason:overclaiming_beyond_context": 787,
+      "task:general_policy_instruction": 180,
+      "task:insufficient_evidence_refusal": 160,
+      "rejected_reason:unsupported_answer_instead_of_refusal": 160,
+      "task:table_numeric_qa": 180,
+      "rejected_reason:wrong_or_uncomputed_numeric_answer": 180
+    },
+    "val": {
+      "examples": 386,
+      "task:policy_classification": 113,
+      "rejected_reason:underspecified_single_label_without_evidence": 113,
+      "task:grounding_limits": 113,
+      "rejected_reason:overclaiming_beyond_context": 113,
+      "task:grounded_summary": 60,
+      "rejected_reason:generic_ungrounded_answer": 80,
+      "task:general_policy_instruction": 20,
+      "task:insufficient_evidence_refusal": 20,
+      "rejected_reason:unsupported_answer_instead_of_refusal": 20,
+      "task:table_numeric_qa": 60,
+      "rejected_reason:wrong_or_uncomputed_numeric_answer": 60
+    }
+  },
+  "notes": [
+    "Chosen completions come from election_grounded_v0_0_3 SFT targets.",
+    "Rejected completions are task-specific degraded answers, not human preference labels.",
+    "Use as an offline preference optimization candidate, and select only by held-out/public eval gates."
+  ]
+}

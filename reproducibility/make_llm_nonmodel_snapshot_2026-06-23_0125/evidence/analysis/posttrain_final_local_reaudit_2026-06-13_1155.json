@@ -1,0 +1,1153 @@
+{
+  "pack": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210",
+  "files": {
+    "cpt_lawbook/train.jsonl": {
+      "rows": 2550,
+      "size_mb": 35.39,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 0,
+      "top_source_groups": [
+        [
+          "lawbook_general_law_code",
+          1464
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          810
+        ],
+        [
+          "lawbook_local_council",
+          147
+        ],
+        [
+          "lawbook_political_law",
+          95
+        ],
+        [
+          "lawbook_constitution",
+          24
+        ],
+        [
+          "lawbook_local_subsidy",
+          10
+        ]
+      ],
+      "top_task_types": [
+        [
+          "continued_pretraining_lawbook",
+          2550
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_cpt_lawbook_v0_0_9",
+          2550
+        ]
+      ]
+    },
+    "cpt_lawbook/val.jsonl": {
+      "rows": 141,
+      "size_mb": 2.0,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 0,
+      "top_source_groups": [
+        [
+          "lawbook_general_law_code",
+          78
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          45
+        ],
+        [
+          "lawbook_local_council",
+          8
+        ],
+        [
+          "lawbook_political_law",
+          7
+        ],
+        [
+          "lawbook_constitution",
+          3
+        ]
+      ],
+      "top_task_types": [
+        [
+          "continued_pretraining_lawbook",
+          141
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_cpt_lawbook_v0_0_9",
+          141
+        ]
+      ]
+    },
+    "dapt/train.jsonl": {
+      "rows": 311,
+      "size_mb": 1.08,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 1,
+      "top_source_groups": [
+        [
+          "dapt_election_policy_holdin",
+          311
+        ]
+      ],
+      "top_task_types": [
+        [
+          "domain_adaptive_continued_pretraining",
+          311
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_dapt_v0_0_9",
+          311
+        ]
+      ]
+    },
+    "dapt/val.jsonl": {
+      "rows": 34,
+      "size_mb": 0.12,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 0,
+      "top_source_groups": [
+        [
+          "dapt_election_policy_holdin",
+          34
+        ]
+      ],
+      "top_task_types": [
+        [
+          "domain_adaptive_continued_pretraining",
+          34
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_dapt_v0_0_9",
+          34
+        ]
+      ]
+    },
+    "dpo/train.jsonl": {
+      "rows": 13802,
+      "size_mb": 71.6,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 186,
+      "top_source_groups": [
+        [
+          "domain_election_preference",
+          2230
+        ],
+        [
+          "domain_policy_comparison_augmented",
+          2000
+        ],
+        [
+          "aihub121_general_preference",
+          1624
+        ],
+        [
+          "bill_review_issue_qa_augmented",
+          1500
+        ],
+        [
+          "assembly_qa_grounded_augmented",
+          1500
+        ],
+        [
+          "lawbook_general_law_code",
+          1463
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          810
+        ],
+        [
+          "repair_policy_legal_structure",
+          537
+        ]
+      ],
+      "top_task_types": [
+        [
+          "lawbook_grounded_preference",
+          2549
+        ],
+        [
+          "policy_position_comparison_preference",
+          2000
+        ],
+        [
+          "preference",
+          1624
+        ],
+        [
+          "bill_review_issue_preference",
+          1500
+        ],
+        [
+          "assembly_qa_preference",
+          1500
+        ],
+        [
+          "policy_classification",
+          787
+        ],
+        [
+          "grounding_limits",
+          787
+        ],
+        [
+          "policy_legal_structure_preference",
+          537
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_dpo_v0_0_9",
+          7671
+        ],
+        [
+          "make_llm_posttrain_augmented_v0_0_9",
+          5000
+        ],
+        [
+          "make_llm_posttrain_repair_v0_0_9",
+          1131
+        ]
+      ]
+    },
+    "dpo/val.jsonl": {
+      "rows": 1117,
+      "size_mb": 6.03,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 0,
+      "top_source_groups": [
+        [
+          "aihub121_general_preference",
+          271
+        ],
+        [
+          "domain_policy_comparison_augmented",
+          200
+        ],
+        [
+          "bill_review_issue_qa_augmented",
+          200
+        ],
+        [
+          "assembly_qa_grounded_augmented",
+          150
+        ],
+        [
+          "repair_grounding_refusal",
+          80
+        ],
+        [
+          "lawbook_general_law_code",
+          78
+        ],
+        [
+          "repair_policy_legal_structure",
+          63
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          45
+        ]
+      ],
+      "top_task_types": [
+        [
+          "preference",
+          271
+        ],
+        [
+          "policy_position_comparison_preference",
+          200
+        ],
+        [
+          "bill_review_issue_preference",
+          200
+        ],
+        [
+          "assembly_qa_preference",
+          150
+        ],
+        [
+          "lawbook_grounded_preference",
+          141
+        ],
+        [
+          "grounding_refusal_preference",
+          80
+        ],
+        [
+          "policy_legal_structure_preference",
+          63
+        ],
+        [
+          "observed_failure_hard_negative_preference",
+          5
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_augmented_v0_0_9",
+          550
+        ],
+        [
+          "make_llm_posttrain_dpo_v0_0_9",
+          419
+        ],
+        [
+          "make_llm_posttrain_repair_v0_0_9",
+          148
+        ]
+      ]
+    },
+    "grpo_numeric/eval.jsonl": {
+      "rows": 750,
+      "size_mb": 1.6,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 0,
+      "top_source_groups": [
+        [
+          "domain_numeric_turnout",
+          750
+        ]
+      ],
+      "top_task_types": [
+        [
+          "turnout_numeric_difference",
+          750
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_grpo_prompt_v0_0_9",
+          750
+        ]
+      ]
+    },
+    "grpo_numeric/train.jsonl": {
+      "rows": 4663,
+      "size_mb": 9.96,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 0,
+      "top_source_groups": [
+        [
+          "domain_numeric_turnout",
+          4663
+        ]
+      ],
+      "top_task_types": [
+        [
+          "turnout_numeric_difference",
+          4663
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_grpo_prompt_v0_0_9",
+          4663
+        ]
+      ]
+    },
+    "grpo_numeric/val.jsonl": {
+      "rows": 778,
+      "size_mb": 1.68,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 0,
+      "top_source_groups": [
+        [
+          "domain_numeric_turnout",
+          778
+        ]
+      ],
+      "top_task_types": [
+        [
+          "turnout_numeric_difference",
+          778
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_grpo_prompt_v0_0_9",
+          778
+        ]
+      ]
+    },
+    "ppo_grounded/eval.jsonl": {
+      "rows": 139,
+      "size_mb": 0.84,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 0,
+      "top_source_groups": [
+        [
+          "lawbook_general_law_code",
+          83
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          44
+        ],
+        [
+          "lawbook_local_council",
+          6
+        ],
+        [
+          "lawbook_political_law",
+          5
+        ],
+        [
+          "lawbook_constitution",
+          1
+        ]
+      ],
+      "top_task_types": [
+        [
+          "lawbook_grounded_reward_prompt",
+          139
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_ppo_grounded_v0_0_9",
+          139
+        ]
+      ]
+    },
+    "ppo_grounded/train.jsonl": {
+      "rows": 2549,
+      "size_mb": 15.49,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 0,
+      "top_source_groups": [
+        [
+          "lawbook_general_law_code",
+          1463
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          810
+        ],
+        [
+          "lawbook_local_council",
+          147
+        ],
+        [
+          "lawbook_political_law",
+          95
+        ],
+        [
+          "lawbook_constitution",
+          24
+        ],
+        [
+          "lawbook_local_subsidy",
+          10
+        ]
+      ],
+      "top_task_types": [
+        [
+          "lawbook_grounded_reward_prompt",
+          2549
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_ppo_grounded_v0_0_9",
+          2549
+        ]
+      ]
+    },
+    "ppo_grounded/val.jsonl": {
+      "rows": 141,
+      "size_mb": 0.85,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 0,
+      "top_source_groups": [
+        [
+          "lawbook_general_law_code",
+          78
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          45
+        ],
+        [
+          "lawbook_local_council",
+          8
+        ],
+        [
+          "lawbook_political_law",
+          7
+        ],
+        [
+          "lawbook_constitution",
+          3
+        ]
+      ],
+      "top_task_types": [
+        [
+          "lawbook_grounded_reward_prompt",
+          141
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_ppo_grounded_v0_0_9",
+          141
+        ]
+      ]
+    },
+    "sft/eval.jsonl": {
+      "rows": 3762,
+      "size_mb": 19.78,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 5,
+      "top_source_groups": [
+        [
+          "domain_numeric_turnout",
+          750
+        ],
+        [
+          "short_qa_core",
+          537
+        ],
+        [
+          "bill_review_issue_qa_augmented",
+          300
+        ],
+        [
+          "lawbook_general_law_code",
+          249
+        ],
+        [
+          "grounded_refusal",
+          222
+        ],
+        [
+          "short_qa_lawbook_articles",
+          200
+        ],
+        [
+          "repair_basic_arithmetic",
+          200
+        ],
+        [
+          "assembly_qa_grounded_augmented",
+          184
+        ]
+      ],
+      "top_task_types": [
+        [
+          "turnout_numeric_difference",
+          750
+        ],
+        [
+          "short_arithmetic_qa",
+          735
+        ],
+        [
+          "korean_short_fact_qa",
+          369
+        ],
+        [
+          "bill_review_issue_evidence_limit_qa",
+          300
+        ],
+        [
+          "answer_absent_refusal",
+          222
+        ],
+        [
+          "assembly_qa_grounded",
+          184
+        ],
+        [
+          "assembly_minutes_summary",
+          166
+        ],
+        [
+          "policy_legal_issue_structure_qa",
+          150
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_sft_v0_0_9",
+          2201
+        ],
+        [
+          "make_llm_posttrain_augmented_v0_0_9",
+          1100
+        ],
+        [
+          "make_llm_posttrain_repair_v0_0_9",
+          461
+        ]
+      ]
+    },
+    "sft/train.jsonl": {
+      "rows": 45248,
+      "size_mb": 271.98,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 187,
+      "top_source_groups": [
+        [
+          "short_qa_core",
+          5000
+        ],
+        [
+          "domain_numeric_turnout",
+          4663
+        ],
+        [
+          "lawbook_general_law_code",
+          4386
+        ],
+        [
+          "aihub121_general_sft",
+          3989
+        ],
+        [
+          "short_qa_lawbook_articles",
+          3000
+        ],
+        [
+          "bill_review_issue_qa_augmented",
+          2500
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          2430
+        ],
+        [
+          "domain_election_grounded",
+          2380
+        ]
+      ],
+      "top_task_types": [
+        [
+          "short_arithmetic_qa",
+          6775
+        ],
+        [
+          "turnout_numeric_difference",
+          4663
+        ],
+        [
+          "korean_short_fact_qa",
+          4426
+        ],
+        [
+          "general_instruction",
+          3996
+        ],
+        [
+          "assembly_minutes_summary",
+          2550
+        ],
+        [
+          "lawbook_grounded_refusal",
+          2549
+        ],
+        [
+          "lawbook_grounded_summary",
+          2549
+        ],
+        [
+          "lawbook_article_lookup",
+          2546
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_sft_v0_0_9",
+          28078
+        ],
+        [
+          "make_llm_posttrain_augmented_v0_0_9",
+          13000
+        ],
+        [
+          "make_llm_posttrain_repair_v0_0_9",
+          4170
+        ]
+      ]
+    },
+    "sft/val.jsonl": {
+      "rows": 4889,
+      "size_mb": 25.36,
+      "parse_errors": 0,
+      "duplicate_ids_within_file": 0,
+      "duplicate_visible_hashes_within_file": 0,
+      "empty_visible": 0,
+      "pii_mojibake_rows": 60,
+      "top_source_groups": [
+        [
+          "domain_numeric_turnout",
+          778
+        ],
+        [
+          "aihub121_general_sft",
+          600
+        ],
+        [
+          "short_qa_core",
+          538
+        ],
+        [
+          "domain_election_grounded",
+          356
+        ],
+        [
+          "bill_review_issue_qa_augmented",
+          300
+        ],
+        [
+          "grounded_refusal",
+          246
+        ],
+        [
+          "lawbook_general_law_code",
+          234
+        ],
+        [
+          "short_qa_lawbook_articles",
+          200
+        ]
+      ],
+      "top_task_types": [
+        [
+          "turnout_numeric_difference",
+          778
+        ],
+        [
+          "short_arithmetic_qa",
+          737
+        ],
+        [
+          "general_instruction",
+          600
+        ],
+        [
+          "korean_short_fact_qa",
+          381
+        ],
+        [
+          "bill_review_issue_evidence_limit_qa",
+          300
+        ],
+        [
+          "answer_absent_refusal",
+          246
+        ],
+        [
+          "policy_position_comparison",
+          200
+        ],
+        [
+          "assembly_minutes_summary",
+          184
+        ]
+      ],
+      "schema_versions": [
+        [
+          "make_llm_posttrain_sft_v0_0_9",
+          3204
+        ],
+        [
+          "make_llm_posttrain_augmented_v0_0_9",
+          1200
+        ],
+        [
+          "make_llm_posttrain_repair_v0_0_9",
+          485
+        ]
+      ]
+    }
+  },
+  "family_totals": {
+    "cpt_lawbook": 2691,
+    "dapt": 345,
+    "dpo": 14919,
+    "grpo_numeric": 6191,
+    "ppo_grounded": 2829,
+    "sft": 53899
+  },
+  "source_groups_train": [
+    [
+      "domain_numeric_turnout",
+      9326
+    ],
+    [
+      "lawbook_general_law_code",
+      8776
+    ],
+    [
+      "short_qa_core",
+      5000
+    ],
+    [
+      "lawbook_local_admin_welfare",
+      4860
+    ],
+    [
+      "domain_policy_comparison_augmented",
+      4000
+    ],
+    [
+      "bill_review_issue_qa_augmented",
+      4000
+    ],
+    [
+      "aihub121_general_sft",
+      3989
+    ],
+    [
+      "assembly_qa_grounded_augmented",
+      3250
+    ],
+    [
+      "short_qa_lawbook_articles",
+      3000
+    ],
+    [
+      "domain_election_grounded",
+      2380
+    ],
+    [
+      "domain_election_preference",
+      2230
+    ],
+    [
+      "grounded_refusal",
+      2200
+    ],
+    [
+      "repair_basic_arithmetic",
+      1800
+    ],
+    [
+      "assembly_minutes_summary_augmented",
+      1750
+    ],
+    [
+      "repair_policy_legal_structure",
+      1737
+    ],
+    [
+      "aihub121_general_preference",
+      1624
+    ],
+    [
+      "repair_grounding_refusal",
+      1200
+    ],
+    [
+      "format_control",
+      1200
+    ],
+    [
+      "short_qa_bill_review_metadata",
+      1200
+    ],
+    [
+      "maywell_sft_capped",
+      1000
+    ],
+    [
+      "lawbook_local_council",
+      882
+    ],
+    [
+      "nikl_assembly_minutes_summary_augmented",
+      800
+    ],
+    [
+      "lawbook_political_law",
+      570
+    ],
+    [
+      "repair_basic_short_answer",
+      466
+    ],
+    [
+      "short_qa_preference",
+      427
+    ],
+    [
+      "format_control_preference",
+      423
+    ],
+    [
+      "grounded_refusal_preference",
+      418
+    ],
+    [
+      "dapt_election_policy_holdin",
+      311
+    ],
+    [
+      "lawbook_constitution",
+      144
+    ],
+    [
+      "repair_observed_generation_failure",
+      94
+    ],
+    [
+      "lawbook_local_subsidy",
+      60
+    ],
+    [
+      "repair_date_anchored_current_fact",
+      4
+    ],
+    [
+      "current_fact_anchored",
+      2
+    ]
+  ],
+  "task_types_train": [
+    [
+      "turnout_numeric_difference",
+      9326
+    ],
+    [
+      "short_arithmetic_qa",
+      6775
+    ],
+    [
+      "korean_short_fact_qa",
+      4426
+    ],
+    [
+      "general_instruction",
+      3996
+    ],
+    [
+      "continued_pretraining_lawbook",
+      2550
+    ],
+    [
+      "assembly_minutes_summary",
+      2550
+    ],
+    [
+      "lawbook_grounded_preference",
+      2549
+    ],
+    [
+      "lawbook_grounded_reward_prompt",
+      2549
+    ],
+    [
+      "lawbook_grounded_refusal",
+      2549
+    ],
+    [
+      "lawbook_grounded_summary",
+      2549
+    ],
+    [
+      "lawbook_article_lookup",
+      2546
+    ],
+    [
+      "bill_review_issue_evidence_limit_qa",
+      2500
+    ],
+    [
+      "answer_absent_refusal",
+      2200
+    ],
+    [
+      "policy_position_comparison_preference",
+      2000
+    ],
+    [
+      "policy_position_comparison",
+      2000
+    ],
+    [
+      "assembly_qa_grounded",
+      1750
+    ],
+    [
+      "preference",
+      1624
+    ],
+    [
+      "policy_classification",
+      1574
+    ],
+    [
+      "grounding_limits",
+      1574
+    ],
+    [
+      "bill_review_issue_preference",
+      1500
+    ],
+    [
+      "assembly_qa_preference",
+      1500
+    ],
+    [
+      "policy_legal_issue_structure_qa",
+      1200
+    ],
+    [
+      "grounded_summary",
+      1102
+    ],
+    [
+      "multi_turn_chat",
+      942
+    ],
+    [
+      "grounding_refusal_and_limitation",
+      700
+    ],
+    [
+      "json_format_control",
+      606
+    ],
+    [
+      "label_format_control",
+      594
+    ],
+    [
+      "policy_legal_structure_preference",
+      537
+    ],
+    [
+      "grounding_refusal_preference",
+      500
+    ],
+    [
+      "short_answer_preference",
+      427
+    ],
+    [
+      "format_control_preference",
+      423
+    ],
+    [
+      "answer_absent_refusal_preference",
+      418
+    ],
+    [
+      "table_numeric_qa",
+      360
+    ],
+    [
+      "domain_adaptive_continued_pretraining",
+      311
+    ],
+    [
+      "raw_qa_format_control",
+      240
+    ],
+    [
+      "observed_failure_hard_negative_preference",
+      94
+    ],
+    [
+      "wikidata_qa",
+      51
+    ],
+    [
+      "short_fact_qa",
+      25
+    ],
+    [
+      "current_fact_date_anchored_qa",
+      4
+    ],
+    [
+      "dated_current_fact",
+      2
+    ]
+  ],
+  "global_duplicate_ids": 0,
+  "global_duplicate_visible_hashes": 0,
+  "global_parse_errors": 0,
+  "global_pii_mojibake_rows": 0,
+  "strict_same_stage_train_eval_overlap": {
+    "cpt_lawbook/train_vs_val": 0,
+    "dapt/train_vs_val": 0,
+    "dpo/train_vs_val": 0,
+    "grpo_numeric/train_vs_val": 0,
+    "grpo_numeric/train_vs_eval": 0,
+    "ppo_grounded/train_vs_val": 0,
+    "ppo_grounded/train_vs_eval": 0,
+    "sft/train_vs_val": 0,
+    "sft/train_vs_eval": 0
+  },
+  "strict_cross_stage_reuse_top": {
+    "dpo/train <> sft/train": 4130,
+    "ppo_grounded/train <> sft/train": 2549,
+    "dpo/train <> ppo_grounded/train": 2549,
+    "grpo_numeric/train <> sft/train": 145,
+    "ppo_grounded/val <> sft/val": 141,
+    "dpo/val <> sft/val": 141,
+    "dpo/val <> ppo_grounded/val": 141,
+    "ppo_grounded/eval <> sft/eval": 139,
+    "grpo_numeric/val <> sft/val": 128,
+    "grpo_numeric/eval <> sft/eval": 91,
+    "dapt/train <> sft/train": 82,
+    "dapt/train <> dpo/train": 82,
+    "dapt/val <> sft/train": 16,
+    "dapt/val <> dpo/train": 16
+  }
+}

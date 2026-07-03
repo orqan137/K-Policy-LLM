@@ -1,0 +1,21 @@
+model_type: llama
+architecture: decoder_only
+vocab_size: 64000
+hidden_size: 1280
+intermediate_size: 3584
+num_hidden_layers: 20
+num_attention_heads: 10
+num_key_value_heads: 5
+head_dim: 128
+max_position_embeddings: 4096
+rope_theta: 10000.0
+rms_norm_eps: 1.0e-5
+attention_dropout: 0.0
+hidden_dropout: 0.0
+initializer_range: 0.02
+tie_word_embeddings: true
+precision: bf16
+notes:
+  - Clean-data official-candidate scale for about 350M pretraining tokens.
+  - Hidden 1280, GQA 10 query heads / 5 KV heads, head dim 128, 20 layers.
+  - Chosen to avoid over-sizing the model relative to the current clean token budget.

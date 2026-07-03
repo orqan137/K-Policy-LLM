@@ -1,0 +1,37 @@
+[2026-06-09T02:15:00Z] monitor start child=3283003
+[2026-06-09T02:15:00Z] mem_available_gib=184 threshold_gib=96
+[2026-06-09T02:15:30Z] mem_available_gib=184 threshold_gib=96
+[2026-06-09T02:16:00Z] mem_available_gib=183 threshold_gib=96
+[2026-06-09T02:16:30Z] mem_available_gib=183 threshold_gib=96
+[2026-06-09T02:17:00Z] mem_available_gib=184 threshold_gib=96
+[2026-06-09T02:17:30Z] mem_available_gib=182 threshold_gib=96
+[2026-06-09T02:18:00Z] mem_available_gib=182 threshold_gib=96
+[2026-06-09T02:18:30Z] mem_available_gib=182 threshold_gib=96
+[2026-06-09T02:19:00Z] mem_available_gib=182 threshold_gib=96
+[2026-06-09T02:19:30Z] mem_available_gib=181 threshold_gib=96
+[2026-06-09T02:20:00Z] mem_available_gib=182 threshold_gib=96
+[2026-06-09T02:20:30Z] mem_available_gib=182 threshold_gib=96
+[2026-06-09T02:21:00Z] mem_available_gib=181 threshold_gib=96
+[2026-06-09T02:21:30Z] mem_available_gib=180 threshold_gib=96
+[2026-06-09T02:22:00Z] mem_available_gib=180 threshold_gib=96
+[2026-06-09T02:22:30Z] mem_available_gib=179 threshold_gib=96
+[2026-06-09T02:23:00Z] mem_available_gib=179 threshold_gib=96
+[2026-06-09T02:23:30Z] mem_available_gib=178 threshold_gib=96
+[2026-06-09T02:24:00Z] mem_available_gib=178 threshold_gib=96
+[2026-06-09T02:24:30Z] mem_available_gib=178 threshold_gib=96
+[2026-06-09T02:25:00Z] mem_available_gib=178 threshold_gib=96
+[2026-06-09T02:25:30Z] mem_available_gib=177 threshold_gib=96
+[2026-06-09T02:26:00Z] mem_available_gib=177 threshold_gib=96
+[2026-06-09T02:26:30Z] mem_available_gib=176 threshold_gib=96
+[2026-06-09T02:27:00Z] mem_available_gib=177 threshold_gib=96
+[2026-06-09T02:27:30Z] mem_available_gib=178 threshold_gib=96
+[2026-06-09T02:28:00Z] mem_available_gib=179 threshold_gib=96
+[2026-06-09T02:28:30Z] mem_available_gib=180 threshold_gib=96
+[2026-06-09T02:29:00Z] mem_available_gib=181 threshold_gib=96
+[2026-06-09T02:29:30Z] mem_available_gib=181 threshold_gib=96
+[2026-06-09T02:30:00Z] mem_available_gib=180 threshold_gib=96
+[2026-06-09T02:30:30Z] mem_available_gib=180 threshold_gib=96
+[2026-06-09T02:31:00Z] mem_available_gib=181 threshold_gib=96
+[2026-06-09T02:31:30Z] mem_available_gib=181 threshold_gib=96
+[2026-06-09T02:32:00Z] mem_available_gib=180 threshold_gib=96
+[2026-06-09T02:32:30Z] monitor finished child=3283003

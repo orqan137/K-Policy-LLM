@@ -1,0 +1,116 @@
+Metadata-Version: 2.4
+Name: make-llm
+Version: 0.1.0
+Summary: Korean political-domain from-scratch LLM scaffold
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: accelerate<2,>=1.0
+Requires-Dist: datasets<5,>=3
+Requires-Dist: evaluate<0.5,>=0.4
+Requires-Dist: numpy<3,>=2
+Requires-Dist: orjson<4,>=3
+Requires-Dist: pandas<3,>=2
+Requires-Dist: pyarrow<23,>=17
+Requires-Dist: pyyaml<7,>=6
+Requires-Dist: sentencepiece<0.3,>=0.2
+Requires-Dist: safetensors<0.7,>=0.4
+Requires-Dist: scikit-learn<2,>=1.5
+Requires-Dist: tokenizers<0.23,>=0.20
+Requires-Dist: transformers<5,>=4.45
+Requires-Dist: trl<1,>=0.12
+Requires-Dist: zstandard<0.24,>=0.23
+
+# make_llm
+
+한국 정치/국회/정책 문서로 LLM을 만드는 프로젝트입니다. 폴더는 학습 과정 순서대로 읽히게 정리했습니다.
+
+## Quick Start
+
+```bash
+cd /DATA/castle/projects/make_llm
+bash validate_layout.sh
+bash scripts/sync_env.sh
+```
+
+## LLM Pipeline
+
+```text
+data/
+├─ 00_raw_zips/     # 받은 원본 zip
+├─ 01_extracted/    # 압축 해제본
+├─ 02_clean/        # 정제 JSONL
+├─ 03_reviewed/     # 검수/채택 JSONL
+├─ 04_tokenizer/    # tokenizer.model 등
+├─ 05_datasets/     # pretrain/sft/dpo/eval dataset
+├─ 06_checkpoints/  # 학습 체크포인트
+├─ 07_exports/      # 최종 export
+└─ manifests/       # 원본 hash, source manifest, 처리 이력
+```
+
+```text
+configs/
+├─ 00_data/         # raw/clean/reviewed/dataset 경로, 정제 규칙
+├─ 01_tokenizer/    # tokenizer 학습 설정
+├─ 02_model/        # tiny, 1.2B 모델 설정
+├─ 03_train/        # pretrain, SFT, DPO 설정
+└─ 04_eval/         # 평가 설정
+```
+
+```text
+results/
+├─ 00_data_audit/   # raw 분석, manifest 검토, profile 결과
+├─ 01_smoke_runs/   # 짧은 검증 실행 로그
+├─ 02_training_runs/# 본 학습/파인튜닝 로그
+├─ 03_evals/        # 평가 결과
+└─ 04_exports/      # 보고/공유용 산출물
+```
+
+## Current Data
+
+```text
+022 법률안 검토 보고서 요약
+  zip: data/00_raw_zips/022
+  extracted: data/01_extracted/022
+  use: summarization / SFT
+
+023 국회 회의록 기반 지식검색
+  zip: data/00_raw_zips/023
+  extracted: data/01_extracted/023
+  use: QA / SFT / assembly-domain pretrain text
+
+030 웹데이터 기반 한국어 말뭉치
+  zip: data/00_raw_zips/030
+  extracted: data/01_extracted/030
+  use: Korean web pretrain, optional NER auxiliary task
+```
+
+## Scripts
+
+```text
+scripts/sync_env.sh
+  canonical Python env sync.
+
+scripts/prepare_raw_archives.py
+  data/00_raw_zips/<id> -> data/01_extracted/<id>.
+
+scripts/analyze_023_raw.py
+  023 zip inventory and label profile.
+
+scripts/profile_extracted_raw.py
+  022/030 extracted data profile.
+```
+
+## Next Steps
+
+1. Build normalized JSONL into `data/02_clean`.
+2. Create review/accepted data in `data/03_reviewed`.
+3. Train tokenizer into `data/04_tokenizer`.
+4. Build packed datasets in `data/05_datasets`.
+5. Run smoke pretrain, then pilot train.
+
+Before long or memory-heavy work:
+
+```bash
+free -h
+nvidia-smi
+```

@@ -1,0 +1,13 @@
+[2026-06-05T07:38:19Z] wrap mode start threshold_gib=96 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-05T07:38:19Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/validate_029_purchased_books_output.py --output-dir data/02_clean/purchased_books_029/full_2026-06-05_0549_pretrain_only --report-dir results/01_data_preprocessing/purchased_books_029_validate_2026-06-05_0738 
+[2026-06-05T07:38:19Z] launched child_pid=2585529 process_group=2585529
+[2026-06-05T07:38:19Z] mem_available_gib=195 threshold_gib=96
+Traceback (most recent call last):
+  File "/DATA/castle/projects/make_llm/scripts/validate_029_purchased_books_output.py", line 278, in <module>
+    raise SystemExit(main())
+  File "/DATA/castle/projects/make_llm/scripts/validate_029_purchased_books_output.py", line 188, in main
+    report_dir.mkdir(parents=True, exist_ok=False)
+  File "/usr/lib/python3.10/pathlib.py", line 1175, in mkdir
+    self._accessor.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: 'results/01_data_preprocessing/purchased_books_029_validate_2026-06-05_0738'
+[2026-06-05T07:38:24Z] wrap mode finished child_pid=2585529 exit_code=1

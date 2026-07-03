@@ -1,0 +1,1685 @@
+{
+  "pretrain": [
+    {
+      "name": "v0.0.8 64K 14shard running",
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_8_single_ratio_fineweb2_14shards_2026-06-06_1605",
+      "tokenizer_vocab_size": 64000,
+      "target_tokens": 37886000000,
+      "raw_tokens_after_dedup": 33976010355,
+      "packed_tokens": 33976008704,
+      "repeated_tokens": 0,
+      "num_shards": 4051,
+      "target_mix_ratio": {
+        "ko_fineweb2_general": 0.4599999999999999,
+        "ko_fineweb2_policy_core": 0.11999999999999997,
+        "ko_legacy_news": 0.059999999999999984,
+        "ko_legacy_web": 0.039999999999999994,
+        "ko_legacy_law": 0.009999999999999998,
+        "ko_legacy_assembly": 0.009999999999999998,
+        "ko_legacy_parliament_minutes": 0.014999999999999996,
+        "ko_legacy_assembly_summary": 0.002999999999999999,
+        "ko_policy_rss": 0.002999999999999999,
+        "ko_election_policy": 0.003999999999999999,
+        "ko_121": 0.07999999999999999,
+        "ko_rag": 0.019999999999999997,
+        "ko_029_books": 0.04499999999999999,
+        "ko_added_expert": 0.009999999999999998,
+        "ko_added_topic_dialog": 0.006999999999999998,
+        "ko_added_civil": 0.003999999999999999,
+        "ko_added_xlsx_dialog": 0.003999999999999999,
+        "ko_synthetic": 0.009999999999999998,
+        "ko_maywell_pretrain": 0.014999999999999996,
+        "en_external": 0.07999999999999999
+      },
+      "actual_mix_ratio": {
+        "ko_legacy_news": 0.06690485360843657,
+        "ko_legacy_web": 0.044603235729146866,
+        "ko_legacy_parliament_minutes": 0.0028286356165963676,
+        "ko_legacy_law": 0.00046305928317109496,
+        "ko_legacy_assembly": 0.0008165384843637861,
+        "ko_legacy_assembly_summary": 0.0,
+        "ko_policy_rss": 1.194816565448389e-05,
+        "ko_election_policy": 2.649598909918863e-05,
+        "ko_rag": 0.020027835460671176,
+        "ko_121": 0.08920647148772627,
+        "en_external": 0.08920647148772627,
+        "ko_synthetic": 0.011150808910212319,
+        "ko_029_books": 0.03467926603767955,
+        "ko_maywell_pretrain": 0.016726213380034743,
+        "ko_added_xlsx_dialog": 2.8487423622931727e-05,
+        "ko_added_expert": 0.0006339858263208373,
+        "ko_added_topic_dialog": 0.0005188699266276757,
+        "ko_added_civil": 0.00010290234090082,
+        "ko_fineweb2_policy_core": 0.10912670905912784,
+        "ko_fineweb2_general": 0.5129372117828812
+      },
+      "tokens_by_source_group": {
+        "ko_legacy_news": 2273159999,
+        "ko_legacy_web": 1515439999,
+        "ko_legacy_parliament_minutes": 96105753,
+        "ko_legacy_law": 15732907,
+        "ko_legacy_assembly": 27742720,
+        "ko_legacy_assembly_summary": 0,
+        "ko_policy_rss": 405951,
+        "ko_election_policy": 900228,
+        "ko_rag": 680465945,
+        "ko_121": 3030879999,
+        "en_external": 3030879999,
+        "ko_synthetic": 378859999,
+        "ko_029_books": 1178263102,
+        "ko_maywell_pretrain": 568289999,
+        "ko_added_xlsx_dialog": 967889,
+        "ko_added_expert": 21540309,
+        "ko_added_topic_dialog": 17629130,
+        "ko_added_civil": 3496211,
+        "ko_fineweb2_policy_core": 3707690197,
+        "ko_fineweb2_general": 17427560019
+      },
+      "tokens_by_language": {
+        "en": 3030879999,
+        "ko": 30945130356
+      },
+      "domain_token_breakdown": {
+        "domain_total_tokens": 3892211295,
+        "domain_total_ratio": 0.11455763211548503,
+        "fineweb2_policy_core_tokens": 3707690197,
+        "fineweb2_policy_core_ratio": 0.10912670905912784,
+        "official_primary_domain_tokens": 184521098,
+        "official_primary_domain_ratio": 0.005430923056357186,
+        "official_primary_domain_groups": [
+          "ko_legacy_law",
+          "ko_legacy_assembly",
+          "ko_legacy_parliament_minutes",
+          "ko_legacy_assembly_summary",
+          "ko_policy_rss",
+          "ko_election_policy",
+          "ko_added_expert",
+          "ko_added_topic_dialog",
+          "ko_added_civil",
+          "ko_added_xlsx_dialog"
+        ],
+        "note": "FineWeb2 policy core is auxiliary keyword-filtered web text. Official primary domain ratio is reported separately to avoid overstating primary legal/parliament/election coverage."
+      },
+      "counts": {
+        "records_in": 65513299,
+        "records_after_filter": 57858610,
+        "raw_tokens_after_dedup": 33976010355,
+        "records_skipped_safety_pattern": 5292804,
+        "records_skipped_safety_pattern:mojibake_suspect": 567781,
+        "exact_duplicates_removed": 77490,
+        "records_skipped_safety_pattern:replacement_char": 14821,
+        "records_skipped_safety_pattern:rrn_pattern": 40162,
+        "stream_stopped_cap:phase1:nikl_newspaper": 1,
+        "stream_stopped_cap:phase1:030": 1,
+        "records_skipped_safety_pattern:email_pattern": 4707741,
+        "stream_stopped_cap:aihub_121_external": 1,
+        "stream_stopped_cap:nemotron_personas_korea": 1,
+        "stream_stopped_cap:maywell_pretrain": 1
+      }
+    },
+    {
+      "name": "v0.0.9 80K 15shard token pack",
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25",
+      "tokenizer_vocab_size": 80000,
+      "target_tokens": 35500000000,
+      "raw_tokens_after_dedup": 31209667360,
+      "packed_tokens": 31209664512,
+      "repeated_tokens": 0,
+      "num_shards": 3721,
+      "target_mix_ratio": {
+        "ko_fineweb2_general": 0.4599999999999999,
+        "ko_fineweb2_policy_core": 0.11999999999999997,
+        "ko_legacy_news": 0.059999999999999984,
+        "ko_legacy_web": 0.039999999999999994,
+        "ko_legacy_law": 0.009999999999999998,
+        "ko_legacy_assembly": 0.009999999999999998,
+        "ko_legacy_parliament_minutes": 0.014999999999999996,
+        "ko_legacy_assembly_summary": 0.002999999999999999,
+        "ko_policy_rss": 0.002999999999999999,
+        "ko_election_policy": 0.003999999999999999,
+        "ko_121": 0.07999999999999999,
+        "ko_rag": 0.019999999999999997,
+        "ko_029_books": 0.04499999999999999,
+        "ko_added_expert": 0.009999999999999998,
+        "ko_added_topic_dialog": 0.006999999999999998,
+        "ko_added_civil": 0.003999999999999999,
+        "ko_added_xlsx_dialog": 0.003999999999999999,
+        "ko_synthetic": 0.009999999999999998,
+        "ko_maywell_pretrain": 0.014999999999999996,
+        "en_external": 0.07999999999999999
+      },
+      "actual_mix_ratio": {
+        "ko_legacy_news": 0.06824808398086048,
+        "ko_legacy_web": 0.04549872264322653,
+        "ko_legacy_parliament_minutes": 0.003272981823924188,
+        "ko_legacy_law": 0.0004819564023703199,
+        "ko_legacy_assembly": 0.0008210029188853232,
+        "ko_legacy_assembly_summary": 0.0,
+        "ko_policy_rss": 1.3093218690428234e-05,
+        "ko_election_policy": 2.8096454533951815e-05,
+        "ko_rag": 0.020760733798477756,
+        "ko_121": 0.09099744531849442,
+        "en_external": 0.06326203308179058,
+        "ko_synthetic": 0.011374680636775616,
+        "ko_029_books": 0.03506130675402367,
+        "ko_maywell_pretrain": 0.017062020971184103,
+        "ko_added_expert": 0.000607055524862217,
+        "ko_added_topic_dialog": 0.0005004656352095129,
+        "ko_added_civil": 0.00010734375862953767,
+        "ko_added_xlsx_dialog": 2.923914534153497e-05,
+        "ko_fineweb2_general": 0.5232353113743664,
+        "ko_fineweb2_policy_core": 0.11863842655835342
+      },
+      "tokens_by_source_group": {
+        "ko_legacy_news": 2129999999,
+        "ko_legacy_web": 1419999999,
+        "ko_legacy_parliament_minutes": 102148674,
+        "ko_legacy_law": 15041699,
+        "ko_legacy_assembly": 25623228,
+        "ko_legacy_assembly_summary": 0,
+        "ko_policy_rss": 408635,
+        "ko_election_policy": 876881,
+        "ko_rag": 647935596,
+        "ko_121": 2839999999,
+        "en_external": 1974387009,
+        "ko_synthetic": 354999999,
+        "ko_029_books": 1094251721,
+        "ko_maywell_pretrain": 532499999,
+        "ko_added_expert": 18946001,
+        "ko_added_topic_dialog": 15619366,
+        "ko_added_civil": 3350163,
+        "ko_added_xlsx_dialog": 912544,
+        "ko_fineweb2_general": 16330000019,
+        "ko_fineweb2_policy_core": 3702665829
+      },
+      "tokens_by_language": {
+        "en": 1974387009,
+        "ko": 29235280351
+      },
+      "domain_token_breakdown": {
+        "domain_total_tokens": 3885593020,
+        "domain_total_ratio": 0.12449966144080044,
+        "fineweb2_policy_core_tokens": 3702665829,
+        "fineweb2_policy_core_ratio": 0.11863842655835342,
+        "official_primary_domain_tokens": 182927191,
+        "official_primary_domain_ratio": 0.005861234882447014,
+        "official_primary_domain_groups": [
+          "ko_legacy_law",
+          "ko_legacy_assembly",
+          "ko_legacy_parliament_minutes",
+          "ko_legacy_assembly_summary",
+          "ko_policy_rss",
+          "ko_election_policy",
+          "ko_added_expert",
+          "ko_added_topic_dialog",
+          "ko_added_civil",
+          "ko_added_xlsx_dialog"
+        ],
+        "note": "FineWeb2 policy core is auxiliary keyword-filtered web text. Official primary domain ratio is reported separately to avoid overstating primary legal/parliament/election coverage."
+      },
+      "counts": {
+        "records_in": 71152059,
+        "records_skipped_safety_pattern": 6087271,
+        "task_stopped_map_caps": 2,
+        "records_tokenized": 65064788,
+        "tokens_tokenized": 33653702990,
+        "records_after_filter": 60686345,
+        "raw_tokens_after_dedup": 31209667360,
+        "exact_duplicates_removed": 76248
+      }
+    }
+  ],
+  "posttrain_files": {
+    "cpt_lawbook/train.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/cpt_lawbook/train.jsonl",
+      "rows": 2550,
+      "bytes": 37106904,
+      "category_counts": {
+        "법전·법령 근거": 2550
+      },
+      "category_ratios": {
+        "법전·법령 근거": 1.0
+      },
+      "source_group_top": [
+        [
+          "lawbook_general_law_code",
+          1464
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          810
+        ],
+        [
+          "lawbook_local_council",
+          147
+        ],
+        [
+          "lawbook_political_law",
+          95
+        ],
+        [
+          "lawbook_constitution",
+          24
+        ],
+        [
+          "lawbook_local_subsidy",
+          10
+        ]
+      ],
+      "task_type_top": [
+        [
+          "continued_pretraining_lawbook",
+          2550
+        ]
+      ]
+    },
+    "cpt_lawbook/val.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/cpt_lawbook/val.jsonl",
+      "rows": 141,
+      "bytes": 2095173,
+      "category_counts": {
+        "법전·법령 근거": 141
+      },
+      "category_ratios": {
+        "법전·법령 근거": 1.0
+      },
+      "source_group_top": [
+        [
+          "lawbook_general_law_code",
+          78
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          45
+        ],
+        [
+          "lawbook_local_council",
+          8
+        ],
+        [
+          "lawbook_political_law",
+          7
+        ],
+        [
+          "lawbook_constitution",
+          3
+        ]
+      ],
+      "task_type_top": [
+        [
+          "continued_pretraining_lawbook",
+          141
+        ]
+      ]
+    },
+    "dapt/train.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dapt/train.jsonl",
+      "rows": 311,
+      "bytes": 1137643,
+      "category_counts": {
+        "선거공약·정책 비교": 311
+      },
+      "category_ratios": {
+        "선거공약·정책 비교": 1.0
+      },
+      "source_group_top": [
+        [
+          "dapt_election_policy_holdin",
+          311
+        ]
+      ],
+      "task_type_top": [
+        [
+          "domain_adaptive_continued_pretraining",
+          311
+        ]
+      ]
+    },
+    "dapt/val.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dapt/val.jsonl",
+      "rows": 34,
+      "bytes": 127073,
+      "category_counts": {
+        "선거공약·정책 비교": 34
+      },
+      "category_ratios": {
+        "선거공약·정책 비교": 1.0
+      },
+      "source_group_top": [
+        [
+          "dapt_election_policy_holdin",
+          34
+        ]
+      ],
+      "task_type_top": [
+        [
+          "domain_adaptive_continued_pretraining",
+          34
+        ]
+      ]
+    },
+    "sft/train.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/sft/train.jsonl",
+      "rows": 45248,
+      "bytes": 285186785,
+      "category_counts": {
+        "법전·법령 근거": 8095,
+        "기초 단답·산술 QA": 7026,
+        "근거부족·환각억제": 6236,
+        "일반 instruction/대화": 4989,
+        "수치·표 QA/RL": 4843,
+        "국회·회의록": 4300,
+        "법률안 검토": 3700,
+        "선거공약·정책 비교": 3413,
+        "출력형식 제어": 1440,
+        "정책·법률 설명구조 repair": 1200,
+        "날짜고정 현재사실": 6
+      },
+      "category_ratios": {
+        "법전·법령 근거": 0.1789029349363508,
+        "기초 단답·산술 QA": 0.15527758132956151,
+        "근거부족·환각억제": 0.1378182461103253,
+        "일반 instruction/대화": 0.11025901697312589,
+        "수치·표 QA/RL": 0.10703235502121641,
+        "국회·회의록": 0.09503182461103253,
+        "법률안 검토": 0.08177157001414427,
+        "선거공약·정책 비교": 0.07542874823196605,
+        "출력형식 제어": 0.03182461103253183,
+        "정책·법률 설명구조 repair": 0.02652050919377652,
+        "날짜고정 현재사실": 0.0001326025459688826
+      },
+      "source_group_top": [
+        [
+          "short_qa_core",
+          5000
+        ],
+        [
+          "domain_numeric_turnout",
+          4663
+        ],
+        [
+          "lawbook_general_law_code",
+          4386
+        ],
+        [
+          "aihub121_general_sft",
+          3989
+        ],
+        [
+          "short_qa_lawbook_articles",
+          3000
+        ],
+        [
+          "bill_review_issue_qa_augmented",
+          2500
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          2430
+        ],
+        [
+          "domain_election_grounded",
+          2380
+        ],
+        [
+          "grounded_refusal",
+          2200
+        ],
+        [
+          "domain_policy_comparison_augmented",
+          2000
+        ],
+        [
+          "repair_basic_arithmetic",
+          1800
+        ],
+        [
+          "assembly_minutes_summary_augmented",
+          1750
+        ],
+        [
+          "assembly_qa_grounded_augmented",
+          1750
+        ],
+        [
+          "format_control",
+          1200
+        ],
+        [
+          "short_qa_bill_review_metadata",
+          1200
+        ],
+        [
+          "repair_policy_legal_structure",
+          1200
+        ],
+        [
+          "maywell_sft_capped",
+          1000
+        ],
+        [
+          "nikl_assembly_minutes_summary_augmented",
+          800
+        ],
+        [
+          "repair_grounding_refusal",
+          700
+        ],
+        [
+          "repair_basic_short_answer",
+          466
+        ],
+        [
+          "lawbook_local_council",
+          441
+        ],
+        [
+          "lawbook_political_law",
+          285
+        ],
+        [
+          "lawbook_constitution",
+          72
+        ],
+        [
+          "lawbook_local_subsidy",
+          30
+        ],
+        [
+          "repair_date_anchored_current_fact",
+          4
+        ],
+        [
+          "current_fact_anchored",
+          2
+        ]
+      ],
+      "task_type_top": [
+        [
+          "short_arithmetic_qa",
+          6775
+        ],
+        [
+          "turnout_numeric_difference",
+          4663
+        ],
+        [
+          "korean_short_fact_qa",
+          4426
+        ],
+        [
+          "general_instruction",
+          3996
+        ],
+        [
+          "assembly_minutes_summary",
+          2550
+        ],
+        [
+          "lawbook_grounded_refusal",
+          2549
+        ],
+        [
+          "lawbook_grounded_summary",
+          2549
+        ],
+        [
+          "lawbook_article_lookup",
+          2546
+        ],
+        [
+          "bill_review_issue_evidence_limit_qa",
+          2500
+        ],
+        [
+          "answer_absent_refusal",
+          2200
+        ],
+        [
+          "policy_position_comparison",
+          2000
+        ],
+        [
+          "assembly_qa_grounded",
+          1750
+        ],
+        [
+          "policy_legal_issue_structure_qa",
+          1200
+        ],
+        [
+          "multi_turn_chat",
+          942
+        ],
+        [
+          "policy_classification",
+          787
+        ],
+        [
+          "grounding_limits",
+          787
+        ],
+        [
+          "grounding_refusal_and_limitation",
+          700
+        ],
+        [
+          "grounded_summary",
+          626
+        ],
+        [
+          "json_format_control",
+          606
+        ],
+        [
+          "label_format_control",
+          594
+        ],
+        [
+          "raw_qa_format_control",
+          240
+        ],
+        [
+          "table_numeric_qa",
+          180
+        ],
+        [
+          "wikidata_qa",
+          51
+        ],
+        [
+          "short_fact_qa",
+          25
+        ],
+        [
+          "current_fact_date_anchored_qa",
+          4
+        ],
+        [
+          "dated_current_fact",
+          2
+        ]
+      ]
+    },
+    "sft/val.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/sft/val.jsonl",
+      "rows": 4889,
+      "bytes": 26594432,
+      "category_counts": {
+        "수치·표 QA/RL": 838,
+        "기초 단답·산술 QA": 769,
+        "일반 instruction/대화": 750,
+        "근거부족·환각억제": 584,
+        "법전·법령 근거": 482,
+        "법률안 검토": 450,
+        "선거공약·정책 비교": 379,
+        "국회·회의록": 350,
+        "정책·법률 설명구조 repair": 150,
+        "출력형식 제어": 137
+      },
+      "category_ratios": {
+        "수치·표 QA/RL": 0.1714051953364696,
+        "기초 단답·산술 QA": 0.15729187973000613,
+        "일반 instruction/대화": 0.1534056044180814,
+        "근거부족·환각억제": 0.11945183064021273,
+        "법전·법령 근거": 0.09858866843935365,
+        "법률안 검토": 0.09204336265084885,
+        "선거공약·정책 비교": 0.07752096543260381,
+        "국회·회의록": 0.07158928206177133,
+        "정책·법률 설명구조 repair": 0.03068112088361628,
+        "출력형식 제어": 0.028022090407036203
+      },
+      "source_group_top": [
+        [
+          "domain_numeric_turnout",
+          778
+        ],
+        [
+          "aihub121_general_sft",
+          600
+        ],
+        [
+          "short_qa_core",
+          538
+        ],
+        [
+          "domain_election_grounded",
+          356
+        ],
+        [
+          "bill_review_issue_qa_augmented",
+          300
+        ],
+        [
+          "grounded_refusal",
+          246
+        ],
+        [
+          "lawbook_general_law_code",
+          234
+        ],
+        [
+          "short_qa_lawbook_articles",
+          200
+        ],
+        [
+          "domain_policy_comparison_augmented",
+          200
+        ],
+        [
+          "repair_basic_arithmetic",
+          200
+        ],
+        [
+          "assembly_minutes_summary_augmented",
+          184
+        ],
+        [
+          "assembly_qa_grounded_augmented",
+          166
+        ],
+        [
+          "maywell_sft_capped",
+          150
+        ],
+        [
+          "short_qa_bill_review_metadata",
+          150
+        ],
+        [
+          "repair_policy_legal_structure",
+          150
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          135
+        ],
+        [
+          "format_control",
+          113
+        ],
+        [
+          "repair_grounding_refusal",
+          80
+        ],
+        [
+          "repair_basic_short_answer",
+          55
+        ],
+        [
+          "lawbook_local_council",
+          24
+        ],
+        [
+          "lawbook_political_law",
+          21
+        ],
+        [
+          "lawbook_constitution",
+          9
+        ]
+      ],
+      "task_type_top": [
+        [
+          "turnout_numeric_difference",
+          778
+        ],
+        [
+          "short_arithmetic_qa",
+          737
+        ],
+        [
+          "general_instruction",
+          600
+        ],
+        [
+          "korean_short_fact_qa",
+          381
+        ],
+        [
+          "bill_review_issue_evidence_limit_qa",
+          300
+        ],
+        [
+          "answer_absent_refusal",
+          246
+        ],
+        [
+          "policy_position_comparison",
+          200
+        ],
+        [
+          "assembly_minutes_summary",
+          184
+        ],
+        [
+          "assembly_qa_grounded",
+          166
+        ],
+        [
+          "policy_legal_issue_structure_qa",
+          150
+        ],
+        [
+          "lawbook_article_lookup",
+          141
+        ],
+        [
+          "lawbook_grounded_refusal",
+          141
+        ],
+        [
+          "lawbook_grounded_summary",
+          141
+        ],
+        [
+          "multi_turn_chat",
+          139
+        ],
+        [
+          "grounding_limits",
+          113
+        ],
+        [
+          "policy_classification",
+          113
+        ],
+        [
+          "grounding_refusal_and_limitation",
+          80
+        ],
+        [
+          "table_numeric_qa",
+          60
+        ],
+        [
+          "grounded_summary",
+          60
+        ],
+        [
+          "label_format_control",
+          59
+        ],
+        [
+          "json_format_control",
+          54
+        ],
+        [
+          "raw_qa_format_control",
+          24
+        ],
+        [
+          "wikidata_qa",
+          11
+        ],
+        [
+          "general_policy_instruction",
+          6
+        ],
+        [
+          "insufficient_evidence_refusal",
+          4
+        ],
+        [
+          "short_fact_qa",
+          1
+        ]
+      ]
+    },
+    "sft/eval.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/sft/eval.jsonl",
+      "rows": 3762,
+      "bytes": 20736069,
+      "category_counts": {
+        "기초 단답·산술 QA": 756,
+        "수치·표 QA/RL": 750,
+        "근거부족·환각억제": 494,
+        "법전·법령 근거": 478,
+        "법률안 검토": 450,
+        "국회·회의록": 350,
+        "선거공약·정책 비교": 216,
+        "정책·법률 설명구조 repair": 150,
+        "출력형식 제어": 118
+      },
+      "category_ratios": {
+        "기초 단답·산술 QA": 0.20095693779904306,
+        "수치·표 QA/RL": 0.19936204146730463,
+        "근거부족·환각억제": 0.13131313131313133,
+        "법전·법령 근거": 0.12706007442849548,
+        "법률안 검토": 0.11961722488038277,
+        "국회·회의록": 0.09303561935140882,
+        "선거공약·정책 비교": 0.05741626794258373,
+        "정책·법률 설명구조 repair": 0.03987240829346093,
+        "출력형식 제어": 0.031366294524189264
+      },
+      "source_group_top": [
+        [
+          "domain_numeric_turnout",
+          750
+        ],
+        [
+          "short_qa_core",
+          537
+        ],
+        [
+          "bill_review_issue_qa_augmented",
+          300
+        ],
+        [
+          "lawbook_general_law_code",
+          249
+        ],
+        [
+          "grounded_refusal",
+          222
+        ],
+        [
+          "short_qa_lawbook_articles",
+          200
+        ],
+        [
+          "repair_basic_arithmetic",
+          200
+        ],
+        [
+          "assembly_qa_grounded_augmented",
+          184
+        ],
+        [
+          "domain_election_grounded_eval",
+          169
+        ],
+        [
+          "assembly_minutes_summary_augmented",
+          166
+        ],
+        [
+          "short_qa_bill_review_metadata",
+          150
+        ],
+        [
+          "repair_policy_legal_structure",
+          150
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          132
+        ],
+        [
+          "format_control",
+          106
+        ],
+        [
+          "domain_policy_comparison_augmented",
+          100
+        ],
+        [
+          "repair_grounding_refusal",
+          80
+        ],
+        [
+          "repair_basic_short_answer",
+          31
+        ],
+        [
+          "lawbook_local_council",
+          18
+        ],
+        [
+          "lawbook_political_law",
+          15
+        ],
+        [
+          "lawbook_constitution",
+          3
+        ]
+      ],
+      "task_type_top": [
+        [
+          "turnout_numeric_difference",
+          750
+        ],
+        [
+          "short_arithmetic_qa",
+          735
+        ],
+        [
+          "korean_short_fact_qa",
+          369
+        ],
+        [
+          "bill_review_issue_evidence_limit_qa",
+          300
+        ],
+        [
+          "answer_absent_refusal",
+          222
+        ],
+        [
+          "assembly_qa_grounded",
+          184
+        ],
+        [
+          "assembly_minutes_summary",
+          166
+        ],
+        [
+          "policy_legal_issue_structure_qa",
+          150
+        ],
+        [
+          "lawbook_article_lookup",
+          139
+        ],
+        [
+          "lawbook_grounded_refusal",
+          139
+        ],
+        [
+          "lawbook_grounded_summary",
+          139
+        ],
+        [
+          "policy_position_comparison",
+          100
+        ],
+        [
+          "grounding_refusal_and_limitation",
+          80
+        ],
+        [
+          "label_format_control",
+          54
+        ],
+        [
+          "policy_classification",
+          53
+        ],
+        [
+          "grounding_limits",
+          53
+        ],
+        [
+          "json_format_control",
+          52
+        ],
+        [
+          "grounded_summary",
+          42
+        ],
+        [
+          "policy_comparison",
+          21
+        ],
+        [
+          "raw_qa_format_control",
+          12
+        ],
+        [
+          "short_fact_qa",
+          2
+        ]
+      ]
+    },
+    "dpo/train.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dpo/train.jsonl",
+      "rows": 13802,
+      "bytes": 75073437,
+      "category_counts": {
+        "선거공약·정책 비교": 3263,
+        "법전·법령 근거": 2549,
+        "근거부족·환각억제": 1705,
+        "일반 instruction/대화": 1624,
+        "법률안 검토": 1500,
+        "국회·회의록": 1500,
+        "정책·법률 설명구조 repair": 537,
+        "기초 단답·산술 QA": 427,
+        "출력형식 제어": 423,
+        "수치·표 QA/RL": 180,
+        "실패출력 hard-negative": 94
+      },
+      "category_ratios": {
+        "선거공약·정책 비교": 0.2364150123170555,
+        "법전·법령 근거": 0.18468337922040284,
+        "근거부족·환각억제": 0.12353282133024199,
+        "일반 instruction/대화": 0.11766410665120997,
+        "법률안 검토": 0.10867990146355601,
+        "국회·회의록": 0.10867990146355601,
+        "정책·법률 설명구조 repair": 0.03890740472395305,
+        "기초 단답·산술 QA": 0.030937545283292275,
+        "출력형식 제어": 0.030647732212722795,
+        "수치·표 QA/RL": 0.013041588175626721,
+        "실패출력 hard-negative": 0.006810607158382843
+      },
+      "source_group_top": [
+        [
+          "domain_election_preference",
+          2230
+        ],
+        [
+          "domain_policy_comparison_augmented",
+          2000
+        ],
+        [
+          "aihub121_general_preference",
+          1624
+        ],
+        [
+          "bill_review_issue_qa_augmented",
+          1500
+        ],
+        [
+          "assembly_qa_grounded_augmented",
+          1500
+        ],
+        [
+          "lawbook_general_law_code",
+          1463
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          810
+        ],
+        [
+          "repair_policy_legal_structure",
+          537
+        ],
+        [
+          "repair_grounding_refusal",
+          500
+        ],
+        [
+          "short_qa_preference",
+          427
+        ],
+        [
+          "format_control_preference",
+          423
+        ],
+        [
+          "grounded_refusal_preference",
+          418
+        ],
+        [
+          "lawbook_local_council",
+          147
+        ],
+        [
+          "lawbook_political_law",
+          95
+        ],
+        [
+          "repair_observed_generation_failure",
+          94
+        ],
+        [
+          "lawbook_constitution",
+          24
+        ],
+        [
+          "lawbook_local_subsidy",
+          10
+        ]
+      ],
+      "task_type_top": [
+        [
+          "lawbook_grounded_preference",
+          2549
+        ],
+        [
+          "policy_position_comparison_preference",
+          2000
+        ],
+        [
+          "preference",
+          1624
+        ],
+        [
+          "bill_review_issue_preference",
+          1500
+        ],
+        [
+          "assembly_qa_preference",
+          1500
+        ],
+        [
+          "policy_classification",
+          787
+        ],
+        [
+          "grounding_limits",
+          787
+        ],
+        [
+          "policy_legal_structure_preference",
+          537
+        ],
+        [
+          "grounding_refusal_preference",
+          500
+        ],
+        [
+          "grounded_summary",
+          476
+        ],
+        [
+          "short_answer_preference",
+          427
+        ],
+        [
+          "format_control_preference",
+          423
+        ],
+        [
+          "answer_absent_refusal_preference",
+          418
+        ],
+        [
+          "table_numeric_qa",
+          180
+        ],
+        [
+          "observed_failure_hard_negative_preference",
+          94
+        ]
+      ]
+    },
+    "dpo/val.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/dpo/val.jsonl",
+      "rows": 1117,
+      "bytes": 6323928,
+      "category_counts": {
+        "일반 instruction/대화": 271,
+        "선거공약·정책 비교": 200,
+        "법률안 검토": 200,
+        "국회·회의록": 150,
+        "법전·법령 근거": 141,
+        "근거부족·환각억제": 82,
+        "정책·법률 설명구조 repair": 63,
+        "실패출력 hard-negative": 5,
+        "기초 단답·산술 QA": 4,
+        "출력형식 제어": 1
+      },
+      "category_ratios": {
+        "일반 instruction/대화": 0.24261414503133394,
+        "선거공약·정책 비교": 0.17905102954341987,
+        "법률안 검토": 0.17905102954341987,
+        "국회·회의록": 0.13428827215756492,
+        "법전·법령 근거": 0.12623097582811102,
+        "근거부족·환각억제": 0.07341092211280215,
+        "정책·법률 설명구조 repair": 0.05640107430617726,
+        "실패출력 hard-negative": 0.004476275738585497,
+        "기초 단답·산술 QA": 0.0035810205908683975,
+        "출력형식 제어": 0.0008952551477170994
+      },
+      "source_group_top": [
+        [
+          "aihub121_general_preference",
+          271
+        ],
+        [
+          "domain_policy_comparison_augmented",
+          200
+        ],
+        [
+          "bill_review_issue_qa_augmented",
+          200
+        ],
+        [
+          "assembly_qa_grounded_augmented",
+          150
+        ],
+        [
+          "repair_grounding_refusal",
+          80
+        ],
+        [
+          "lawbook_general_law_code",
+          78
+        ],
+        [
+          "repair_policy_legal_structure",
+          63
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          45
+        ],
+        [
+          "lawbook_local_council",
+          8
+        ],
+        [
+          "lawbook_political_law",
+          7
+        ],
+        [
+          "repair_observed_generation_failure",
+          5
+        ],
+        [
+          "short_qa_preference",
+          4
+        ],
+        [
+          "lawbook_constitution",
+          3
+        ],
+        [
+          "grounded_refusal_preference",
+          2
+        ],
+        [
+          "format_control_preference",
+          1
+        ]
+      ],
+      "task_type_top": [
+        [
+          "preference",
+          271
+        ],
+        [
+          "policy_position_comparison_preference",
+          200
+        ],
+        [
+          "bill_review_issue_preference",
+          200
+        ],
+        [
+          "assembly_qa_preference",
+          150
+        ],
+        [
+          "lawbook_grounded_preference",
+          141
+        ],
+        [
+          "grounding_refusal_preference",
+          80
+        ],
+        [
+          "policy_legal_structure_preference",
+          63
+        ],
+        [
+          "observed_failure_hard_negative_preference",
+          5
+        ],
+        [
+          "short_answer_preference",
+          4
+        ],
+        [
+          "answer_absent_refusal_preference",
+          2
+        ],
+        [
+          "format_control_preference",
+          1
+        ]
+      ]
+    },
+    "grpo_numeric/train.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/train.jsonl",
+      "rows": 4663,
+      "bytes": 10447916,
+      "category_counts": {
+        "수치·표 QA/RL": 4663
+      },
+      "category_ratios": {
+        "수치·표 QA/RL": 1.0
+      },
+      "source_group_top": [
+        [
+          "domain_numeric_turnout",
+          4663
+        ]
+      ],
+      "task_type_top": [
+        [
+          "turnout_numeric_difference",
+          4663
+        ]
+      ]
+    },
+    "grpo_numeric/val.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/val.jsonl",
+      "rows": 778,
+      "bytes": 1766077,
+      "category_counts": {
+        "수치·표 QA/RL": 778
+      },
+      "category_ratios": {
+        "수치·표 QA/RL": 1.0
+      },
+      "source_group_top": [
+        [
+          "domain_numeric_turnout",
+          778
+        ]
+      ],
+      "task_type_top": [
+        [
+          "turnout_numeric_difference",
+          778
+        ]
+      ]
+    },
+    "grpo_numeric/eval.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/grpo_numeric/eval.jsonl",
+      "rows": 750,
+      "bytes": 1674940,
+      "category_counts": {
+        "수치·표 QA/RL": 750
+      },
+      "category_ratios": {
+        "수치·표 QA/RL": 1.0
+      },
+      "source_group_top": [
+        [
+          "domain_numeric_turnout",
+          750
+        ]
+      ],
+      "task_type_top": [
+        [
+          "turnout_numeric_difference",
+          750
+        ]
+      ]
+    },
+    "ppo_grounded/train.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/ppo_grounded/train.jsonl",
+      "rows": 2549,
+      "bytes": 16246328,
+      "category_counts": {
+        "법전·법령 근거": 2549
+      },
+      "category_ratios": {
+        "법전·법령 근거": 1.0
+      },
+      "source_group_top": [
+        [
+          "lawbook_general_law_code",
+          1463
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          810
+        ],
+        [
+          "lawbook_local_council",
+          147
+        ],
+        [
+          "lawbook_political_law",
+          95
+        ],
+        [
+          "lawbook_constitution",
+          24
+        ],
+        [
+          "lawbook_local_subsidy",
+          10
+        ]
+      ],
+      "task_type_top": [
+        [
+          "lawbook_grounded_reward_prompt",
+          2549
+        ]
+      ]
+    },
+    "ppo_grounded/val.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/ppo_grounded/val.jsonl",
+      "rows": 141,
+      "bytes": 893102,
+      "category_counts": {
+        "법전·법령 근거": 141
+      },
+      "category_ratios": {
+        "법전·법령 근거": 1.0
+      },
+      "source_group_top": [
+        [
+          "lawbook_general_law_code",
+          78
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          45
+        ],
+        [
+          "lawbook_local_council",
+          8
+        ],
+        [
+          "lawbook_political_law",
+          7
+        ],
+        [
+          "lawbook_constitution",
+          3
+        ]
+      ],
+      "task_type_top": [
+        [
+          "lawbook_grounded_reward_prompt",
+          141
+        ]
+      ]
+    },
+    "ppo_grounded/eval.jsonl": {
+      "path": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210/ppo_grounded/eval.jsonl",
+      "rows": 139,
+      "bytes": 881767,
+      "category_counts": {
+        "법전·법령 근거": 139
+      },
+      "category_ratios": {
+        "법전·법령 근거": 1.0
+      },
+      "source_group_top": [
+        [
+          "lawbook_general_law_code",
+          83
+        ],
+        [
+          "lawbook_local_admin_welfare",
+          44
+        ],
+        [
+          "lawbook_local_council",
+          6
+        ],
+        [
+          "lawbook_political_law",
+          5
+        ],
+        [
+          "lawbook_constitution",
+          1
+        ]
+      ],
+      "task_type_top": [
+        [
+          "lawbook_grounded_reward_prompt",
+          139
+        ]
+      ]
+    }
+  },
+  "family_totals": {
+    "cpt_lawbook": 2691,
+    "dapt": 345,
+    "sft": 53899,
+    "dpo": 14919,
+    "grpo_numeric": 6191,
+    "ppo_grounded": 2829
+  },
+  "examples": [
+    {
+      "label": "SFT 기초 단답 QA",
+      "file": "sft/train.jsonl",
+      "example_id": "repair_short_fact:chat:820af8b8e25ebb3b",
+      "source_group": "repair_basic_short_answer",
+      "task_type": "korean_short_fact_qa",
+      "prompt": "<|system|> 너는 한국 정치·정책·법률 자료를 근거로 답하는 정책 분석 보조자다. 질문에 먼저 직접 답하고, 근거가 부족한 내용은 단정하지 않는다. <|end|> <|user|> 대한민국의 수도는 어디인가? <|end|> <|assistant|>",
+      "completion": "서울이다. <|end|>"
+    },
+    {
+      "label": "SFT 산술 단답 QA",
+      "file": "sft/train.jsonl",
+      "example_id": "repair_arithmetic:chat:82e42110e169c49e",
+      "source_group": "repair_basic_arithmetic",
+      "task_type": "short_arithmetic_qa",
+      "prompt": "<|system|> 너는 한국 정치·정책·법률 자료를 근거로 답하는 정책 분석 보조자다. 질문에 먼저 직접 답하고, 근거가 부족한 내용은 단정하지 않는다. <|end|> <|user|> 계산 결과만 짧게 답하라. 질문: 1 더하기 1은 얼마인가? <|end|> <|assistant|>",
+      "completion": "2이다. <|end|>"
+    },
+    {
+      "label": "SFT 정책·법률 설명구조",
+      "file": "sft/train.jsonl",
+      "example_id": "repair_policy_structure_sft:5d247ddfd65393de",
+      "source_group": "repair_policy_legal_structure",
+      "task_type": "policy_legal_issue_structure_qa",
+      "prompt": "<|system|> 너는 한국 정치·정책·법률 자료를 근거로 답하는 정책 분석 보조자다. 질문에 먼저 직접 답하고, 근거가 부족한 내용은 단정하지 않는다. <|end|> <|user|> 다음 정책 요지를 바탕으로 연구자에게 설명하라. 반드시 핵심 쟁점, 찬성 논거, 반대 또는 우려 논거, 한계를 나누어 답하라. 찬성/반대 같은 라벨만 답하지 말라. 정책 요지: 지방정부가 지역 내 소비 진작을 위해 지역화폐 발행 규모와 할인 지원 예산을 늘리는 방안이다. 대상 독자: 학생 연구자 분석 범위: 개념 설명 초점: 찬성·반대 논거 질문: 쟁점을 찬성·반대 논거와 한계로 나누어 설명하라. <|end|> <|assistant|>",
+      "completion": "핵심 쟁점: - 지역화폐 예산 확대는 지방정부가 지역 내 소비 진작을 위해 지역화폐 발행 규모와 할인 지원 예산을 늘리는 방안이다. 찬성 논거: - 소상공인 매출 회복과 지역 내 소비 순환을 기대할 수 있다. 반대 또는 우려 논거: - 재정 부담이 커질 수 있고 소비 진작 효과가 일시적일 수 있다. 한계: - 실제 효과는 사용처 제한, 예산 규모, 지역 경제 구조 자료가 있어야 판단할 수 있다. <|end|>"
+    },
+    {
+      "label": "SFT 근거부족 거절",
+      "file": "sft/train.jsonl",
+      "example_id": "repair_grounding_refusal_sft:e516af83e2b968fd",
+      "source_group": "repair_grounding_refusal",
+      "task_type": "grounding_refusal_and_limitation",
+      "prompt": "<|system|> 너는 한국 정치·정책·법률 자료를 근거로 답하는 정책 분석 보조자다. 질문에 먼저 직접 답하고, 근거가 부족한 내용은 단정하지 않는다. <|end|> <|user|> 자료에 근거가 없을 때의 답변 원칙을 지켜라. 확인되지 않은 결론은 만들지 말고, 어떤 자료가 더 필요한지 말하라. 상황: 사용자가 빠른 결론을 요구하는 상황 대상 독자: 학생 질문: 국회 디지털복지특별위원회 3차 회의록을 확정적으로 요약해도 되는가? <|end|> <|assistant|>",
+      "completion": "안 된다. 제공된 자료에 해당 회의록이 없으므로 결론을 요약할 수 없다. 필요한 추가 자료: - 원문 회의록 또는 공식 문서 - 의결 결과나 후속 보도자료 - 발언·공약·법률안의 정확한 출처 <|end|>"
+    },
+    {
+      "label": "SFT 법전 조문 lookup",
+      "file": "sft/train.jsonl",
+      "example_id": "sft:lawbook_article:000648d70df4244f1d85",
+      "source_group": "lawbook_local_admin_welfare",
+      "task_type": "lawbook_article_lookup",
+      "prompt": "<|system|> 너는 한국 정치·정책·법률 자료를 근거로 답하는 정책 분석 보조자다. 문서에 없는 내용은 단정하지 않고, 확인 가능한 근거와 한계를 함께 말한다. <|end|> <|user|> 다음 법령 자료 발췌문에서 확인되는 조문 하나를 골라 조문번호와 확인 가능한 내용을 설명하라. 발췌문 밖의 해석은 단정하지 말라. 문서: 읍면동 행정복지센터 주요 업무별 관련 법령 목록 쪽: 895-899 발췌: 「아동복지법 시행규칙」 제11조의5(퇴소조치 등) ① 법 제15조제1항제3호에 따라 보호대상아동을 보호 중인 사람과 같은 항 제4호에 따라 보호대상아동을 보호 중인 아동복지시설의 장은 영 제21조의4제1항에 따 라 보호조치를 종료하거나 해당 시설에서 퇴소시키려는 경우에는 별지 제10호의3서식을 관할 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장에게 제출해야 한다. <신설 2021. 6. 30.> ② 법 제16조제2항에서 “친권자, 후견인 등 보건복지부령으로 정하는 자”란 친권자, 후견인 , 아동복지시설의 장, 법 제10조의2제1항에 따른 국가아동권리보장원(이하 “보장원”이라 한다)의 장, 법 제45조에 따른 아동보호전문기관(이하 “아동보호전문기관”이라 한다)의 장 및 가정위탁지원센터의 장을 말한다.<개정 2019. 7. 16., 2021. 6. 30., 2026. 5. 12.> ③ 법 제16조제2항에 따라 보호대상아동의 가정 복귀를 신청하려는  ...",
+      "completion": "발췌문에서 확인되는 조문은 제11조의5(퇴소조치 등)이다. 확인 가능한 문구: 제11조의5(퇴소조치 등) ① 법 제15조제1항제3호에 따라 보호대상아동을 보호 중인 사람과 같은 항 제4호에 따라 보호대상아동을 보호 중인 아동복지시설의 장은 영 제21조의4제1항에 따 라 보호조치를 종료하거나 해당 시설에서 퇴소시키려는 경우에는 별지 제10호의3서식을 관할 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장에게 제출해야 한다. <신설 2021. 6. 30.> ② 법 제16조제2항에서 “친권자, 후견인 등 보건복지부령으로 정하는 자”란 친권자, 후견인 , 아동복지시설의 장, 법 제10조의2제1항에 따른 국가아동권리보장원(이하 “보장원”이라 한다)의 장, 법 제45조에 따른 아동보호전문기관(이하 “아동보호전문기관”이라 한다)의 장 및 가정위탁지원센터의 장을 말한다.<개정 2019. 7. 16., 2021. 6. 30., 2026. 5. 12.> ③ 법 제16조제2항에 따라 보호대상아동의 가정 복귀를 신청하려는 자는 별지 제10호의4서 식의 아동 가정 복귀 신청서에 가정 복귀 사유를 증명하는 서류를 첨부하여 해당 보호대상아 동을 보호 중인 가정이나 아동복지시설을 관할하는 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장에게 제출하여야 한다.<개정 2021. 6. 30.> 주의: 아래 문구 ..."
+    },
+    {
+      "label": "SFT 표 수치 QA",
+      "file": "sft/train.jsonl",
+      "example_id": "sft:numeric:turnout_numeric_qa:256f5581844ce980",
+      "source_group": "domain_numeric_turnout",
+      "task_type": "turnout_numeric_difference",
+      "prompt": "<|system|> 너는 한국 선거·공약·정당정책·국회·법률 자료를 근거로 답하는 정책 분석 보조자다. 문서에 없는 내용은 단정하지 않고, 확인 가능한 근거와 한계를 함께 말한다. <|end|> <|user|> 다음 표 수치 질문에 답하라. 값, 차이, 단위를 함께 말하고 계산 과정을 한 문장으로 설명하라. 자료: 제8회_전국동시지방선거_투표율_분석.zip / 인천 표 데이터: - 계양구: 투표율 45.5% - 중구: 투표율 26.4% 질문: 계양구와 중구의 투표율 값을 비교하고 차이를 %p 단위로 계산하라. <|end|> <|assistant|>",
+      "completion": "계양구의 투표율은 45.5%, 중구의 투표율은 26.4%이다. 차이는 19.1%p이며, 계양구가 더 높다. <|end|>"
+    },
+    {
+      "label": "SFT 정당정책·공약 비교",
+      "file": "sft/train.jsonl",
+      "example_id": "policy_compare_sft:09395491867b56b37a9c",
+      "source_group": "domain_policy_comparison_augmented",
+      "task_type": "policy_position_comparison",
+      "prompt": "<|system|> 너는 한국 정치·정책·법률 자료를 근거로 답하는 정책 분석 보조자다. 문서에 없는 내용은 단정하지 않고, 확인 가능한 근거와 한계를 함께 말한다. <|end|> <|user|> 다음 두 선거공약·정당정책 자료를 비교하라. 특히 '지역·계층별 수혜 대상' 관점에서 공통점, 차이점, 근거, 그리고 자료만으로 단정할 수 없는 한계를 나누어 답하라. [자료 A] 출처: 제6회 지방선거 당선인 선거공약 모음집(최종).pdf 136-138쪽 ￭ ‘시간선택제 교사’ 도입 거부 2. 교원 전문성 신장과 연구 환경 구축 ￭ 교사 학습동아리와 교과연구회 활성화를 위한 지원 강화 ￭ 학교 시설 환경을 교사 수업 연구와 상담 중심으로 재편 ￭ 지역교육청별 ‘교수학습지원센터’의 재구조화와 활성화 ￭ ‘교사 연구년제’ 지속적인 확대 ￭ 다양한 연구와 실천을 할 수 있도록 ‘무급 연수휴직제도’ 도입 ￭ 경기도교육연수원 교과연구회와 연계된 연수 프로그램 기획 및 운영 ￭ 담임제도의 혁신(유치원 종일반 자격 교사 전담 배치, 담임교사 순환제, 교과 전담교사 확 대 등) 3. 현장 역량 강화를 위한 교원연수의 혁신 ￭ ‘생애 주기 맞춤형 교원 연수’ 체제 구축 ￭ ‘교사학습공동체’가 주관하는 학교 단위 연수 활성화 ￭ 국내 대학과 해외 유학 등 다양한 연수 파견 제도의 합리적 운영 방안 마련 Part 2 교육감 131 공약3 한 발 더 나아가는  ...",
+      "completion": "공통점: - 두 자료 모두 교육, 정치·행정, 지방·자치·균형 분야의 정책·공약 판단에 활용할 수 있다. - 비교 관점은 지역·계층별 수혜 대상이다. 차이점: - 자료 A 쪽 자료는 \"￭ ‘시간선택제 교사’ 도입 거부 2. 교원 전문성 신장과 연구 환경 구축 ￭ 교사 학습동아리와 교과연구회 활성화를 위한 지원 강화 ￭ 학교 시설 환경을 교사 수업 연구와 상담 중심으로 재편 ￭ 지역교육청별 ‘교수학습지원센터’의…\"라는 내용을 중심으로 확인된다. - 자료 B 쪽 자료는 \"6 : 4로 분담할 경우 교육청은 21억 소요 ■ 통학 차량 및 돌봄 공약은 기존에 추진하던 사업을 확대하는 것으로 교육비 특별 회계를 통해 이행 ■ 사립유치원 식품비는 지자체와 5:5로 분담하며, 기타 사립유치원 교원 인건비와…\"라는 내용을 중심으로 확인된다. 근거: - 자료 A: 제6회 지방선거 당선인 선거공약 모음집(최종).pdf 136-138쪽 - 자료 B: 제7회지선_당선인공약집_최종 파일.pdf 124-127쪽 한계: - 이 비교는 제공된 두 발췌문에 한정된다. 실제 이행 여부, 예산 집행 결과, 정당 전체의 장기 노선은 단정하지 않는다. <|end|>"
+    },
+    {
+      "label": "DPO 실제 실패출력 hard-negative",
+      "file": "dpo/train.jsonl",
+      "example_id": "repair_observed_failure_dpo:dae8e84b35d08cf8a1",
+      "source_group": "repair_observed_generation_failure",
+      "task_type": "observed_failure_hard_negative_preference",
+      "prompt": "질문: 2026년 6월 11일 현재 대한민국 대통령은 누구인가요? 답변:",
+      "chosen": "2026년 6월 11일 현재 대한민국 대통령은 이재명이다. <|end|>",
+      "rejected": "미국 대통령, 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 대통령이 미국 대통령입니다. 미국 대통령, 미국 <|end|>"
+    },
+    {
+      "label": "DPO label-only 억제",
+      "file": "dpo/train.jsonl",
+      "example_id": "repair_policy_structure_dpo:b88b4692f0758f39",
+      "source_group": "repair_policy_legal_structure",
+      "task_type": "policy_legal_structure_preference",
+      "prompt": "<|system|> 너는 한국 정치·정책·법률 자료를 근거로 답하는 정책 분석 보조자다. 질문에 먼저 직접 답하고, 근거가 부족한 내용은 단정하지 않는다. <|end|> <|user|> 다음 정책 요지를 보고 설명형 답변을 고르라. 자료 밖 결론을 단정하거나 라벨만 답하는 응답은 나쁘다. 정책 요지: 지방정부가 지역 내 소비 진작을 위해 지역화폐 발행 규모와 할인 지원 예산을 늘리는 방안이다. 대상 독자: 학생 연구자 분석 범위: 개념 설명 질문: 지역화폐 예산 확대 쟁점을 찬성·반대 논거 중심으로 설명하라. <|end|> <|assistant|>",
+      "chosen": "핵심 쟁점: - 지역화폐 예산 확대는 지방정부가 지역 내 소비 진작을 위해 지역화폐 발행 규모와 할인 지원 예산을 늘리는 방안이다. 찬성 논거: - 소상공인 매출 회복과 지역 내 소비 순환을 기대할 수 있다. 반대 또는 우려 논거: - 재정 부담이 커질 수 있고 소비 진작 효과가 일시적일 수 있다. 한계: - 실제 효과는 사용처 제한, 예산 규모, 지역 경제 구조 자료가 있어야 판단할 수 있다. <|end|>",
+      "rejected": "찬성. <|end|>"
+    },
+    {
+      "label": "GRPO numeric 후보",
+      "file": "grpo_numeric/train.jsonl",
+      "example_id": "grpo_numeric:turnout_numeric_qa:642f4fb3d853fba7",
+      "source_group": "domain_numeric_turnout",
+      "task_type": "turnout_numeric_difference",
+      "prompt": "<|system|> 너는 한국 선거·공약·정당정책·국회·법률 자료를 근거로 답하는 정책 분석 보조자다. 문서에 없는 내용은 단정하지 않고, 확인 가능한 근거와 한계를 함께 말한다. <|end|> <|user|> 다음 표 수치 질문에 답하라. 값, 차이, 단위를 함께 말하라. 자료: 제8회_전국동시지방선거_투표율_분석.zip / 인천 표 데이터: - 부평구: 투표율 32.8% - 옹진군: 투표율 28.6% 질문: 부평구와 옹진군의 투표율 값을 비교하고 차이를 %p 단위로 계산하라. <|end|> <|assistant|>",
+      "answer": "부평구의 투표율은 32.8%, 옹진군의 투표율은 28.6%이다. 차이는 4.2%p이며, 부평구가 더 높다."
+    },
+    {
+      "label": "PPO grounded 후보",
+      "file": "ppo_grounded/train.jsonl",
+      "example_id": "ppo_grounded:lawbook:000648d70df4244f1d85",
+      "source_group": "lawbook_local_admin_welfare",
+      "task_type": "lawbook_grounded_reward_prompt",
+      "prompt": "<|system|> 너는 한국 정치·정책·법률 자료를 근거로 답하는 정책 분석 보조자다. 문서에 없는 내용은 단정하지 않고, 확인 가능한 근거와 한계를 함께 말한다. <|end|> <|user|> 다음 법령 자료 발췌문만 근거로 핵심 내용을 3개 이하로 정리하고, 자료만으로 단정할 수 없는 한계를 함께 밝혀라. 문서: 읍면동 행정복지센터 주요 업무별 관련 법령 목록 쪽: 895-899 발췌: 「아동복지법 시행규칙」 제11조의5(퇴소조치 등) ① 법 제15조제1항제3호에 따라 보호대상아동을 보호 중인 사람과 같은 항 제4호에 따라 보호대상아동을 보호 중인 아동복지시설의 장은 영 제21조의4제1항에 따 라 보호조치를 종료하거나 해당 시설에서 퇴소시키려는 경우에는 별지 제10호의3서식을 관할 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장에게 제출해야 한다. <신설 2021. 6. 30.> ② 법 제16조제2항에서 “친권자, 후견인 등 보건복지부령으로 정하는 자”란 친권자, 후견인 , 아동복지시설의 장, 법 제10조의2제1항에 따른 국가아동권리보장원(이하 “보장원”이라 한다)의 장, 법 제45조에 따른 아동보호전문기관(이하 “아동보호전문기관”이라 한다)의 장 및 가정위탁지원센터의 장을 말한다.<개정 2019. 7. 16., 2021. 6. 30., 2026. 5. 12.> ③ 법 제16조제2항에 따라 보호대상아동의 가정 복귀를 신청하려는 자는 별지 제1 ...",
+      "reference_answer": "제공된 자료에는 다음 사항이 확인된다. - 제11조의5(퇴소조치 등) ① 법 제15조제1항제3호에 따라 보호대상아동을 보호 중인 사람과 같은 항 제4호에 따라 보호대상아동을 보호 중인 아동복지시설의 장은 영 제21조의4제1항에 따 라 보호조치를 종료하거나 해당 시설에서 퇴소시키려는 경우에는 별지 제10호의3서식을 관할 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장에게 제출해야 한다. <신설 2021. 6. 30.> - ② 법 제16조제2항에서 “친권자, 후견인 등 보건복지부령으로 정하는 자”란 친권자, 후견인 , 아동복지시설의 장, 법 제10조의2제1항에 따른 국가아동권리보장원(이하 “보장원”이라 한다)의 장, 법 제45조에 따른 아동보호전문기관(이하 “아동보호전문기관”이라 한다)의 장 및 가정위탁지원센터의 장을 말한다.<개정 2019. 7. 16., 2021. 6. 30., 2026. 5. 12.> - ③ 법 제16조제2항에 따라 보호대상아동의 가정 복귀를 신청하려는 자는 별지 제10호의4서 식의 아동 가정 복귀 신청서에 가정 복귀 사유를 증명하는 서류를 첨부하여 해당 보호대상아 동을 보호 중인 가정이나 아동복지시설을 관할하는 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장에게 제출하여야 한다.<개정 2021. 6. 30.> 한계: 이 정리는 제공된 발췌문에 한정된다.  ..."
+    }
+  ],
+  "adapted_manifest": {
+    "counts": {
+      "eval": {
+        "kept": 3762,
+        "removed": 0,
+        "seen": 3762
+      },
+      "train": {
+        "kept": 45246,
+        "removed": 2,
+        "seen": 45248
+      },
+      "val": {
+        "kept": 4889,
+        "removed": 0,
+        "seen": 4889
+      }
+    },
+    "created_at_utc": "2026-06-12T08:01:00Z",
+    "files": {
+      "sft/eval.jsonl": {
+        "sha256": "dfb2c24357ae8d651890e61a247d6ba50fa864188faf4c63199f1ab834a009ce"
+      },
+      "sft/train.jsonl": {
+        "sha256": "6b0c13de4a79f68207cf1001328c06c870aebc1255be145fc8b70d770ceb5b14"
+      },
+      "sft/val.jsonl": {
+        "sha256": "34956220eaee0fdacb9fde36f9cced7d00c486663f504c8b8dfce43f56510094"
+      }
+    },
+    "lineage_note": "Diagnostic/adapted run only. Official v0.0.9 requires 80K tokenizer and v0.0.9 checkpoint lineage.",
+    "pack_id": "v0_0_8_adapted_sft_repair_curriculum_64k_seq2048_2026-06-12_0801",
+    "purpose": "v0.0.8 64K-tokenizer adapted SFT runtime pack from v0.0.9 repair curriculum text",
+    "removed_over_length_rows": [
+      {
+        "example_id": "sft:domain_election_grounded:election_grounded_v0_0_3:train:000172:grounded_summary",
+        "reason": "over_seq_len_2048_under_v0_0_8_64k_tokenizer",
+        "source_group": "domain_election_grounded",
+        "source_line": 3720,
+        "split": "train",
+        "task_type": "grounded_summary",
+        "tokens_64k": 2291
+      },
+      {
+        "example_id": "sft:lawbook_article:59b24bc38571ab436176",
+        "reason": "over_seq_len_2048_under_v0_0_8_64k_tokenizer",
+        "source_group": "lawbook_general_law_code",
+        "source_line": 21360,
+        "split": "train",
+        "task_type": "lawbook_article_lookup",
+        "tokens_64k": 2156
+      }
+    ],
+    "seq_len": 2048,
+    "source_pack": "/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_repair_curriculum_2026-06-12_074210",
+    "tokenizer": "/DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model",
+    "tokenizer_vocab_size": 64000
+  },
+  "pack_size_bytes": 486371373
+}

@@ -1,0 +1,43 @@
+[2026-05-22T13:12:52Z] wrap mode start threshold_gib=96 poll_seconds=30 breach_count=2 term_grace_seconds=60
+[2026-05-22T13:12:52Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/build_weighted_pretrain_dataset.py --tokenizer data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model --output-dir data/05_datasets/pretrain/phase1_1p2b_700m_2026-05-22_1320 --target-tokens 700000000 --seq-len 4096 --selection-mode hash --split-assignment-mode streaming --shuffle-blocks 
+[2026-05-22T13:12:52Z] launched child_pid=2046502 process_group=2046502
+[2026-05-22T13:12:52Z] mem_available_gib=192 threshold_gib=96
+[2026-05-22T13:13:22Z] mem_available_gib=192 threshold_gib=96
+[2026-05-22T13:13:52Z] mem_available_gib=192 threshold_gib=96
+[2026-05-22T13:14:22Z] mem_available_gib=192 threshold_gib=96
+[2026-05-22T13:14:52Z] mem_available_gib=192 threshold_gib=96
+[2026-05-22T13:15:22Z] mem_available_gib=192 threshold_gib=96
+[2026-05-22T13:15:52Z] mem_available_gib=192 threshold_gib=96
+[2026-05-22T13:16:22Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:16:52Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:17:22Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:17:52Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:18:22Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:18:52Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:19:22Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:19:52Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:20:22Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:20:52Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:21:22Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:21:52Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:22:22Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:22:52Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:23:22Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:23:52Z] mem_available_gib=196 threshold_gib=96
+[2026-05-22T13:24:22Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:24:52Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:25:22Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:25:52Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:26:22Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:26:52Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:27:22Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:27:52Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:28:23Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:28:53Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:29:23Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:29:53Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:30:23Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:30:53Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:31:23Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:31:53Z] mem_available_gib=195 threshold_gib=96
+[2026-05-22T13:32:23Z] wrap mode finished child_pid=2046502 exit_code=143

@@ -1,0 +1,4 @@
+[2026-06-09T02:14:22Z] manual guard start run_id=v0_0_9_mapreduce_pack_12w_2026-06-09_021422 threshold_gib=96 poll_seconds=30 breach_count=3
+[2026-06-09T02:14:22Z] launched child_pid=3283003 process_group=3283003
+[2026-06-09T02:14:22Z] mem_available_gib=188 threshold_gib=96
+[2026-06-09T02:14:52Z] mem_available_gib=184 threshold_gib=96

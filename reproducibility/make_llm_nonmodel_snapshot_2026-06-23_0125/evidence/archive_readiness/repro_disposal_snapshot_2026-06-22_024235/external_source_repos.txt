@@ -1,0 +1,15 @@
+== /DATA/castle/projects/make_llm/source/im-not-ai
+origin	https://github.com/epoko77-ai/im-not-ai.git (fetch)
+origin	https://github.com/epoko77-ai/im-not-ai.git (push)
+14aeb52d13e737beb4e999cb7cb92275d0969689
+
+== /DATA/castle/projects/make_llm/source/llama.cpp
+origin	https://github.com/ggml-org/llama.cpp.git (fetch)
+origin	https://github.com/ggml-org/llama.cpp.git (push)
+4f0e43da6f8f6e9390d88409610098ec2d2dc5c7
+
+== /DATA/castle/projects/make_llm/source/opendataloader-pdf
+origin	https://github.com/opendataloader-project/opendataloader-pdf.git (fetch)
+origin	https://github.com/opendataloader-project/opendataloader-pdf.git (push)
+93663e591b0a61a3786f03d88e06d315f992a833
+

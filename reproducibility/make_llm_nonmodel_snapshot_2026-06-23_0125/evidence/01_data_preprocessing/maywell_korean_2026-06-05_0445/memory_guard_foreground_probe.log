@@ -1,0 +1,54 @@
+[2026-06-05T04:44:30Z] wrap mode start threshold_gib=96 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-05T04:44:30Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python scripts/prepare_maywell_korean_datasets.py --output-dir data/02_clean/maywell_korean/full_probe_2026-06-05_0445 --max-examples-per-dataset 1 
+[2026-06-05T04:44:30Z] launched child_pid=2550474 process_group=2550474
+[2026-06-05T04:44:30Z] mem_available_gib=195 threshold_gib=96
+[2026-06-05T04:44:35Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:44:40Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:44:45Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:44:50Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:44:55Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:45:00Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:45:05Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:45:10Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:45:15Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:45:20Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:45:25Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:45:30Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:45:35Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:45:40Z] mem_available_gib=194 threshold_gib=96
+[2026-06-05T04:45:45Z] mem_available_gib=194 threshold_gib=96
+{
+  "output_dir": "data/02_clean/maywell_korean/full_probe_2026-06-05_0445",
+  "counts": {
+    "seen:maywell/ko_youtube_transcription_sample": 1,
+    "seen_total": 8,
+    "pretrain_train": 2,
+    "pretrain:maywell/ko_youtube_transcription_sample": 1,
+    "stopped_after_max_examples:maywell/ko_youtube_transcription_sample": 1,
+    "seen:maywell/koVast": 1,
+    "sft_train": 7,
+    "sft:maywell/koVast": 4,
+    "stopped_after_max_examples:maywell/koVast": 1,
+    "excluded_config:public_eval_leakage_risk_mmlu_config": 36,
+    "seen:maywell/korean_textbooks": 1,
+    "pretrain:maywell/korean_textbooks": 1,
+    "stopped_after_max_examples:maywell/korean_textbooks": 6,
+    "seen:maywell/ko_hh-rlhf-20k_filtered": 1,
+    "preference_train": 2,
+    "preference:maywell/ko_hh-rlhf-20k_filtered": 1,
+    "stopped_after_max_examples:maywell/ko_hh-rlhf-20k_filtered": 1,
+    "seen:maywell/ko_wikidata_QA": 1,
+    "sft:maywell/ko_wikidata_QA": 1,
+    "stopped_after_max_examples:maywell/ko_wikidata_QA": 1,
+    "seen:maywell/ko_Ultrafeedback_binarized": 1,
+    "preference:maywell/ko_Ultrafeedback_binarized": 1,
+    "stopped_after_max_examples:maywell/ko_Ultrafeedback_binarized": 1,
+    "seen:maywell/gpt4_evol_1.3k": 1,
+    "sft:maywell/gpt4_evol_1.3k": 1,
+    "stopped_after_max_examples:maywell/gpt4_evol_1.3k": 1,
+    "seen:maywell/ko-gpt3_14k": 1,
+    "sft:maywell/ko-gpt3_14k": 1,
+    "stopped_after_max_examples:maywell/ko-gpt3_14k": 1
+  }
+}
+[2026-06-05T04:45:50Z] wrap mode finished child_pid=2550474 exit_code=0

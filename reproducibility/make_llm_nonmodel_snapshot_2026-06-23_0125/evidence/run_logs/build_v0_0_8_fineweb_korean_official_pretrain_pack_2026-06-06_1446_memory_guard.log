@@ -1,0 +1,50 @@
+[2026-06-06T14:43:53Z] wrap mode start threshold_gib=64 poll_seconds=5 breach_count=2 term_grace_seconds=15
+[2026-06-06T14:43:53Z] wrap command=nice -n 10 ionice -c2 -n7 env PYTHON=/DATA/castle/envs/make_llm/.venv/bin/python bash /DATA/castle/projects/make_llm/scripts/run_build_v0_0_8_fineweb_korean_official_pretrain_pack.sh 
+[2026-06-06T14:43:53Z] launched child_pid=2768437 process_group=2768437
+[2026-06-06T14:43:53Z] mem_available_gib=191 threshold_gib=64
+[v0.0.8 fineweb official pack] fineweb2 shard_count=6/10 ready_ordered=5/10
+[2026-06-06T14:43:58Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:03Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:08Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:13Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:18Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:23Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:28Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:33Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:38Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:43Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:48Z] mem_available_gib=191 threshold_gib=64
+[v0.0.8 fineweb official pack] fineweb2 shard_count=6/10 ready_ordered=5/10
+[2026-06-06T14:44:53Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:44:58Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:45:03Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:45:08Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:45:13Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:45:18Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:45:23Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:45:28Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:45:33Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:45:38Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:45:43Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:45:48Z] mem_available_gib=190 threshold_gib=64
+[v0.0.8 fineweb official pack] fineweb2 shard_count=6/10 ready_ordered=5/10
+[2026-06-06T14:45:53Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:45:59Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:04Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:09Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:14Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:19Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:24Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:29Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:34Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:39Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:44Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:49Z] mem_available_gib=190 threshold_gib=64
+[v0.0.8 fineweb official pack] fineweb2 shard_count=6/10 ready_ordered=5/10
+[2026-06-06T14:46:54Z] mem_available_gib=190 threshold_gib=64
+[2026-06-06T14:46:59Z] mem_available_gib=192 threshold_gib=64
+[2026-06-06T14:47:04Z] mem_available_gib=192 threshold_gib=64
+[2026-06-06T14:47:09Z] mem_available_gib=192 threshold_gib=64
+[2026-06-06T14:47:14Z] mem_available_gib=192 threshold_gib=64
+[2026-06-06T14:47:19Z] mem_available_gib=191 threshold_gib=64
+[2026-06-06T14:47:24Z] mem_available_gib=191 threshold_gib=64

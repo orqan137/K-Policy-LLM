@@ -1,0 +1,18 @@
+run_name=v0_0_9_lawbook_posttrain_suite_style_spacingfix_2026-06-11_062630
+start_time=2026-06-11T06:26:30Z
+{"event": "pdf_done", "file": "경기 광주시의회 의사운영_정책지원 등 법령집.pdf", "source_group": "lawbook_local_council", "chunks": 162, "kept_unique_chunks": 162, "time": "2026-06-11T06:26:54Z"}
+{"event": "pdf_done", "file": "대한민국 헌법전.pdf", "source_group": "lawbook_constitution", "chunks": 28, "kept_unique_chunks": 28, "time": "2026-06-11T06:26:55Z"}
+{"event": "pdf_done", "file": "변호사시험_법전 (1).pdf", "source_group": "lawbook_general_law_code", "chunks": 145, "kept_unique_chunks": 145, "time": "2026-06-11T06:26:59Z"}
+{"event": "pdf_done", "file": "변호사시험_법전 (2).pdf", "source_group": "lawbook_general_law_code", "chunks": 549, "kept_unique_chunks": 542, "time": "2026-06-11T06:27:11Z"}
+{"event": "pdf_done", "file": "변호사시험_법전 (3).pdf", "source_group": "lawbook_general_law_code", "chunks": 7, "kept_unique_chunks": 7, "time": "2026-06-11T06:27:12Z"}
+{"event": "pdf_done", "file": "변호사시험_법전 (4).pdf", "source_group": "lawbook_general_law_code", "chunks": 98, "kept_unique_chunks": 98, "time": "2026-06-11T06:27:14Z"}
+{"event": "pdf_done", "file": "변호사시험_법전 (5).pdf", "source_group": "lawbook_general_law_code", "chunks": 167, "kept_unique_chunks": 167, "time": "2026-06-11T06:27:18Z"}
+{"event": "pdf_done", "file": "변호사시험_법전 (6).pdf", "source_group": "lawbook_general_law_code", "chunks": 343, "kept_unique_chunks": 343, "time": "2026-06-11T06:27:27Z"}
+{"event": "pdf_done", "file": "변호사시험_법전 (7).pdf", "source_group": "lawbook_general_law_code", "chunks": 343, "kept_unique_chunks": 0, "time": "2026-06-11T06:27:36Z"}
+{"event": "pdf_done", "file": "변호사시험_법전 (8).pdf", "source_group": "lawbook_general_law_code", "chunks": 80, "kept_unique_chunks": 80, "time": "2026-06-11T06:27:38Z"}
+{"event": "pdf_done", "file": "변호사시험_법전 (9).pdf", "source_group": "lawbook_general_law_code", "chunks": 85, "kept_unique_chunks": 72, "time": "2026-06-11T06:27:41Z"}
+{"event": "pdf_done", "file": "변호사시험_법전.pdf", "source_group": "lawbook_general_law_code", "chunks": 172, "kept_unique_chunks": 172, "time": "2026-06-11T06:27:46Z"}
+{"event": "pdf_done", "file": "읍면동 행정복지센터 주요 업무별 관련 법령 목록.pdf", "source_group": "lawbook_local_admin_welfare", "chunks": 970, "kept_unique_chunks": 902, "time": "2026-06-11T06:28:12Z"}
+{"event": "pdf_done", "file": "정치관계법규집(위탁선거법포함).pdf", "source_group": "lawbook_political_law", "chunks": 107, "kept_unique_chunks": 107, "time": "2026-06-11T06:28:15Z"}
+{"event": "pdf_done", "file": "지방보조금 관련 법.pdf", "source_group": "lawbook_local_subsidy", "chunks": 10, "kept_unique_chunks": 10, "time": "2026-06-11T06:28:16Z"}
+{"event": "done", "status": "pass", "output_dir": "data/05_datasets/posttrain/v0_0_9_lawbook_posttrain_suite_style_spacingfix_2026-06-11_062630"}

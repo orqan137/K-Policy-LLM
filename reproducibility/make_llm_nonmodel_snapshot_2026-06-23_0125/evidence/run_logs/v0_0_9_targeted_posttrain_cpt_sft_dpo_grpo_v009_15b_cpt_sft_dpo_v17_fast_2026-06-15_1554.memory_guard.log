@@ -1,0 +1,48 @@
+[2026-06-15T15:54:33Z] wrap mode start threshold_gib=64 poll_seconds=10 breach_count=3 term_grace_seconds=15
+[2026-06-15T15:54:33Z] wrap command=/DATA/castle/envs/make_llm/.venv/bin/python -u scripts/train_tiny_pretrain.py --train-config /DATA/castle/projects/make_llm/configs/03_train/pretrain_1p2b_v0_0_9_targeted_clean_cpt.yaml --dataset /DATA/castle/projects/make_llm/data/05_datasets/cpt/v0_0_9_targeted_clean_cpt_80k_2026-06-15_0134/combined_2048_shuffle --tokenizer /DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model --model-config /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b_v0_0_9_80k.yaml --resume-from /DATA/castle/projects/make_llm/results/02_training_runs/v0_0_9_15b/checkpoint --resume-model-only --device cuda:0 --max-steps 4408 --save-every-steps 1104 --max-checkpoints-to-keep 4 
+[2026-06-15T15:54:33Z] launched child_pid=3618026 process_group=3618026
+[2026-06-15T15:54:33Z] mem_available_gib=197 threshold_gib=64
+[2026-06-15T15:54:43Z] mem_available_gib=196 threshold_gib=64
+[2026-06-15T15:54:53Z] mem_available_gib=196 threshold_gib=64
+`torch_dtype` is deprecated! Use `dtype` instead!
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"step": 1, "optimizer_steps": 0, "loss": 2.5179924964904785, "ppl": 12.403671239466108, "elapsed_seconds": 1.6236169338226318, "tokens_seen": 2048, "lr": 1e-05}
+{"step": 2, "optimizer_steps": 0, "loss": 2.7190847396850586, "ppl": 15.166434654784615, "elapsed_seconds": 2.0093960762023926, "tokens_seen": 4096, "lr": 1e-05}
+{"step": 3, "optimizer_steps": 0, "loss": 2.5355823040008545, "ppl": 12.623779585588204, "elapsed_seconds": 2.3772590160369873, "tokens_seen": 6144, "lr": 1e-05}
+{"step": 4, "optimizer_steps": 0, "loss": 2.402778148651123, "ppl": 11.05384298169874, "elapsed_seconds": 2.74428391456604, "tokens_seen": 8192, "lr": 1e-05}
+{"step": 5, "optimizer_steps": 0, "loss": 1.9124020338058472, "ppl": 6.769329443599761, "elapsed_seconds": 3.111992359161377, "tokens_seen": 10240, "lr": 1e-05}
+{"step": 10, "optimizer_steps": 1, "loss": 5.43609619140625, "ppl": 229.54433493911952, "elapsed_seconds": 5.090802192687988, "tokens_seen": 20480, "lr": 1e-05}
+[2026-06-15T15:55:03Z] mem_available_gib=196 threshold_gib=64
+{"step": 20, "optimizer_steps": 2, "loss": 2.7469418048858643, "ppl": 15.594866738582365, "elapsed_seconds": 9.096720933914185, "tokens_seen": 40960, "lr": 1e-05}
+{"step": 30, "optimizer_steps": 3, "loss": 1.2739568948745728, "ppl": 3.574970394577337, "elapsed_seconds": 12.862092733383179, "tokens_seen": 61440, "lr": 1e-05}
+[2026-06-15T15:55:13Z] mem_available_gib=195 threshold_gib=64
+{"step": 40, "optimizer_steps": 5, "loss": 2.0905168056488037, "ppl": 8.089094574010321, "elapsed_seconds": 16.698728799819946, "tokens_seen": 81920, "lr": 1e-05}
+{"step": 50, "optimizer_steps": 6, "loss": 2.690023422241211, "ppl": 14.73202097335036, "elapsed_seconds": 20.447187423706055, "tokens_seen": 102400, "lr": 1e-05}
+{"step": 60, "optimizer_steps": 7, "loss": 1.8771069049835205, "ppl": 6.534572349917746, "elapsed_seconds": 24.218069791793823, "tokens_seen": 122880, "lr": 1e-05}
+[2026-06-15T15:55:23Z] mem_available_gib=195 threshold_gib=64
+{"step": 70, "optimizer_steps": 8, "loss": 2.3845174312591553, "ppl": 10.853823684909214, "elapsed_seconds": 27.99324321746826, "tokens_seen": 143360, "lr": 1e-05}
+{"step": 80, "optimizer_steps": 10, "loss": 3.810741424560547, "ppl": 45.18392692351366, "elapsed_seconds": 31.86479425430298, "tokens_seen": 163840, "lr": 1e-05}
+{"step": 90, "optimizer_steps": 11, "loss": 3.567793607711792, "ppl": 35.438316001201336, "elapsed_seconds": 35.632023096084595, "tokens_seen": 184320, "lr": 1e-05}
+[2026-06-15T15:55:33Z] mem_available_gib=195 threshold_gib=64
+{"step": 100, "optimizer_steps": 12, "loss": 1.8557568788528442, "ppl": 6.396537823114559, "elapsed_seconds": 39.42675518989563, "tokens_seen": 204800, "lr": 1e-05}
+{"step": 110, "optimizer_steps": 13, "loss": 1.6626293659210205, "ppl": 5.273157693388111, "elapsed_seconds": 43.216598987579346, "tokens_seen": 225280, "lr": 1e-05}
+[2026-06-15T15:55:43Z] mem_available_gib=195 threshold_gib=64
+{"step": 120, "optimizer_steps": 15, "loss": 4.620260238647461, "ppl": 101.52044823628923, "elapsed_seconds": 47.09340190887451, "tokens_seen": 245760, "lr": 1e-05}
+{"step": 130, "optimizer_steps": 16, "loss": 1.7413065433502197, "ppl": 5.7047921137941175, "elapsed_seconds": 50.874818563461304, "tokens_seen": 266240, "lr": 1e-05}
+{"step": 140, "optimizer_steps": 17, "loss": 3.6210379600524902, "ppl": 37.376342845891756, "elapsed_seconds": 54.659807443618774, "tokens_seen": 286720, "lr": 1e-05}
+[2026-06-15T15:55:53Z] mem_available_gib=195 threshold_gib=64
+{"step": 150, "optimizer_steps": 18, "loss": 3.2875256538391113, "ppl": 26.77652722275845, "elapsed_seconds": 58.46424126625061, "tokens_seen": 307200, "lr": 1e-05}
+{"step": 160, "optimizer_steps": 20, "loss": 2.3803584575653076, "ppl": 10.80877665735905, "elapsed_seconds": 62.36573624610901, "tokens_seen": 327680, "lr": 1e-05}
+{"step": 170, "optimizer_steps": 21, "loss": 2.7851524353027344, "ppl": 16.202287489128214, "elapsed_seconds": 66.1581461429596, "tokens_seen": 348160, "lr": 1e-05}
+[2026-06-15T15:56:03Z] mem_available_gib=195 threshold_gib=64
+{"step": 180, "optimizer_steps": 22, "loss": 2.5788557529449463, "ppl": 13.182046009404953, "elapsed_seconds": 69.96932196617126, "tokens_seen": 368640, "lr": 1e-05}
+{"step": 190, "optimizer_steps": 23, "loss": 2.853520631790161, "ppl": 17.34875302045665, "elapsed_seconds": 73.78018879890442, "tokens_seen": 389120, "lr": 1e-05}
+[2026-06-15T15:56:13Z] mem_available_gib=195 threshold_gib=64
+{"step": 200, "optimizer_steps": 25, "loss": 2.51857328414917, "ppl": 12.410877231017379, "elapsed_seconds": 77.68156051635742, "tokens_seen": 409600, "lr": 1e-05}
+{"step": 210, "optimizer_steps": 26, "loss": 4.571604251861572, "ppl": 96.69911514125319, "elapsed_seconds": 81.49046897888184, "tokens_seen": 430080, "lr": 1e-05}
+{"step": 220, "optimizer_steps": 27, "loss": 2.4128503799438477, "ppl": 11.165742437470312, "elapsed_seconds": 85.30538940429688, "tokens_seen": 450560, "lr": 1e-05}
+[2026-06-15T15:56:23Z] mem_available_gib=195 threshold_gib=64
+{"step": 230, "optimizer_steps": 28, "loss": 2.9294984340667725, "ppl": 18.718239710451808, "elapsed_seconds": 89.14107966423035, "tokens_seen": 471040, "lr": 1e-05}
+{"step": 240, "optimizer_steps": 30, "loss": 2.703526258468628, "ppl": 14.932294124716789, "elapsed_seconds": 93.06738305091858, "tokens_seen": 491520, "lr": 1e-05}
+{"step": 250, "optimizer_steps": 31, "loss": 2.356254816055298, "ppl": 10.551360574930852, "elapsed_seconds": 96.88642883300781, "tokens_seen": 512000, "lr": 1e-05}
+{"step": 260, "optimizer_steps": 32, "loss": 2.4953653812408447, "ppl": 12.126163381868842, "elapsed_seconds": 100.72943592071533, "tokens_seen": 532480, "lr": 1e-05}

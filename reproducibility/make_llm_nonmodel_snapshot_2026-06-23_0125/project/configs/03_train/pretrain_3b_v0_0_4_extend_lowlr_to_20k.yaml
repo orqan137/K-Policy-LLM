@@ -1,0 +1,28 @@
+run_type: pretrain_3b_v0_0_4_extend_lowlr_to_20k
+run_id_prefix: pretrain_3b_v0_0_4_extend_lowlr_to_20k
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_3.00b_2560h_48l_probe.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_361m_election_full_v0_0_3_2026-05-27_103921
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 14000
+learning_rate: 2.0e-5
+weight_decay: 0.1
+warmup_steps: 0
+lr_schedule: constant
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 2400
+eval_every_steps: 2400
+seed: 42
+notes:
+  - v0.0.4 same-lineage 3B pretrain extension from the first 6000-step run checkpoint_final.
+  - Optimizer and scheduler are intentionally reset with --resume-model-only because extending the old 7200-step cosine schedule to 20000 caused an LR jump and loss regression.
+  - Runs 14000 additional micro-steps so total lineage exposure is 6000 + 14000 = 20000 micro-steps, matching v0.0.3's 81.92M observed tokens.
+  - Public light eval should monitor overall_avg and preserve checkpoint_best_public_macro.
+  - Early stop should remain disabled.
+

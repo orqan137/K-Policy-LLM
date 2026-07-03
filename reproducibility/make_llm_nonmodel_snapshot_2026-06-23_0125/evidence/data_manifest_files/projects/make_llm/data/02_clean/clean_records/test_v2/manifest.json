@@ -1,0 +1,27 @@
+{
+  "created_at_utc": "2026-05-14T07:25:45Z",
+  "script": "scripts/build_clean_records.py",
+  "datasets": [
+    "022",
+    "023",
+    "030"
+  ],
+  "splits": [
+    "train"
+  ],
+  "max_records_per_dataset_split": 200,
+  "min_chars": 100,
+  "seed": 42,
+  "selection_mode": "hash",
+  "output": "data/02_clean/clean_records/test_v2/records.jsonl",
+  "records": 600,
+  "source_dataset_counts": {
+    "022": 200,
+    "023": 200,
+    "030": 200
+  },
+  "decision_counts": {
+    "approve": 599,
+    "reject": 1
+  }
+}

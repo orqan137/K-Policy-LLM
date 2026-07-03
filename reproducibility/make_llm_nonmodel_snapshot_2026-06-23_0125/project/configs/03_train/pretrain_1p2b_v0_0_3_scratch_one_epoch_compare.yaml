@@ -1,0 +1,28 @@
+run_type: pretrain_1p2b_v0_0_3_scratch_one_epoch_compare
+run_id_prefix: pretrain_1p2b_v0_0_3_scratch_one_epoch_compare
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_361m_election_full_v0_0_3_2026-05-27_103921
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 88208
+learning_rate: 2.0e-4
+weight_decay: 0.1
+warmup_steps: 1100
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 8824
+eval_every_steps: 8824
+seed: 42
+notes:
+  - Comparison rerun for v0.0.3 under the corrected training discipline.
+  - Starts from fresh random 1.2B weights and does not resume from any older checkpoint.
+  - Uses the same 361M-token packed dataset as v0.0.5 to separate data effects from model-size and training-budget effects.
+  - One full pass over 88,208 packed blocks at seq_len 4096.
+  - Public light eval monitors overall_avg, not kr_avg.
+  - Early stop must remain disabled.

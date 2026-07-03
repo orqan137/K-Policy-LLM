@@ -1,0 +1,7 @@
+{"event":"v0_0_9_start","created_at_utc":"2026-06-08T09:23:11Z","fineweb2_files":15,"vocab_size":80000,"target_tokens":35500000000,"hard_min_packed_tokens":24000000000,"warn_packed_tokens":34000000000}
+{"event":"tokenizer_corpus_early_accepted","finished_at_utc":"2026-06-08T11:04:52Z","output_dir":"/DATA/castle/projects/make_llm/data/02_clean/tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211","reason":"sparse_policy_core_tail_timeout"}
+{"event":"tokenizer_corpus_early_accepted","finished_at_utc":"2026-06-08T11:07:01Z","output_dir":"/DATA/castle/projects/make_llm/data/02_clean/tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211","reason":"sparse_policy_core_tail_timeout"}
+{"event":"tokenizer_corpus_early_accepted","finished_at_utc":"2026-06-08T11:07:49Z","output_dir":"/DATA/castle/projects/make_llm/data/02_clean/tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211","reason":"sparse_policy_core_tail_timeout"}
+{"event":"tokenizer_train_done","finished_at_utc":"2026-06-08T14:08:15Z","tokenizer":"/DATA/castle/projects/make_llm/data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model"}
+{"event":"tokenizer_audit_reviewed","finished_at_utc":"2026-06-09T00:43:07Z","acceptance_json":"/DATA/castle/projects/make_llm/results/01_data_audits/v0_0_9_80k_tokenizer_2026-06-08_092211/audit_acceptance_after_review.json"}
+{"event":"tokenizer_pack_gate_audit_done","finished_at_utc":"2026-06-09T00:43:08Z","audit_json":"/DATA/castle/projects/make_llm/results/01_data_audits/v0_0_9_80k_tokenizer_2026-06-08_092211/audit_pack_gate.json"}

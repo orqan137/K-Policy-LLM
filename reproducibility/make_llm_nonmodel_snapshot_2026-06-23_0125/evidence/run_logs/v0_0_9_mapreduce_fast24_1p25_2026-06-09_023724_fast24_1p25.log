@@ -1,0 +1,73 @@
+{"event":"mapreduce_pack_start","created_at_utc":"2026-06-09T02:37:24Z","fineweb2_files":15,"vocab_size":80000,"target_tokens":35500000000,"workers":24,"map_chunk_tokens":16777216,"map_cap_oversample":1.25,"fineweb2_map_cap_oversample":1.25}
+{"event": "map_start", "created_at_utc": "2026-06-09T02:37:25Z", "tasks": 29, "workers": 24, "output_dir": "data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25"}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T02:37:27Z", "task_index": 7, "stream_name": "election_policy", "tokens_tokenized": 876881, "elapsed_seconds": 1.847}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T02:37:27Z", "task_index": 6, "stream_name": "phase1:korea_policy_rss", "tokens_tokenized": 408635, "elapsed_seconds": 1.929}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T02:38:16Z", "task_index": 5, "stream_name": "phase1:nikl_assembly_summary", "tokens_tokenized": 9558376, "elapsed_seconds": 51.039}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T02:38:26Z", "task_index": 13, "stream_name": "added_korean_v0_0_8", "tokens_tokenized": 38876840, "elapsed_seconds": 61.113}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T02:38:34Z", "task_index": 3, "stream_name": "phase1:022", "tokens_tokenized": 19219227, "elapsed_seconds": 68.576}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T02:39:08Z", "task_index": 4, "stream_name": "phase1:023", "tokens_tokenized": 26629475, "elapsed_seconds": 102.391}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T02:45:05Z", "task_index": 2, "stream_name": "phase1:nikl_kparlty_2021", "tokens_tokenized": 102148674, "elapsed_seconds": 459.309}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T02:53:07Z", "task_index": 10, "stream_name": "nemotron_personas_korea", "tokens_tokenized": 443750194, "elapsed_seconds": 941.824}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T02:58:14Z", "task_index": 12, "stream_name": "maywell_pretrain", "tokens_tokenized": 665451996, "elapsed_seconds": 1248.551}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:25:42Z", "task_index": 11, "stream_name": "purchased_books_029", "tokens_tokenized": 1094251721, "elapsed_seconds": 2897.082}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:37:59Z", "task_index": 20, "stream_name": "fineweb2_kor_hang:001_00001.parquet", "tokens_tokenized": 1402538109, "elapsed_seconds": 3633.372}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:38:13Z", "task_index": 19, "stream_name": "fineweb2_kor_hang:001_00000.parquet", "tokens_tokenized": 1404666370, "elapsed_seconds": 3647.543}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:38:24Z", "task_index": 24, "stream_name": "fineweb2_kor_hang:002_00000.parquet", "tokens_tokenized": 1398695371, "elapsed_seconds": 3656.543}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:38:28Z", "task_index": 18, "stream_name": "fineweb2_kor_hang:000_00004.parquet", "tokens_tokenized": 1419176337, "elapsed_seconds": 3662.905}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:38:32Z", "task_index": 21, "stream_name": "fineweb2_kor_hang:001_00002.parquet", "tokens_tokenized": 1401634875, "elapsed_seconds": 3666.92}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:38:32Z", "task_index": 23, "stream_name": "fineweb2_kor_hang:001_00004.parquet", "tokens_tokenized": 1403713243, "elapsed_seconds": 3667.065}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:38:33Z", "task_index": 15, "stream_name": "fineweb2_kor_hang:000_00001.parquet", "tokens_tokenized": 1416604737, "elapsed_seconds": 3667.42}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:38:42Z", "task_index": 17, "stream_name": "fineweb2_kor_hang:000_00003.parquet", "tokens_tokenized": 1417222315, "elapsed_seconds": 3676.27}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:38:50Z", "task_index": 22, "stream_name": "fineweb2_kor_hang:001_00003.parquet", "tokens_tokenized": 1402531925, "elapsed_seconds": 3684.49}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:39:07Z", "task_index": 25, "stream_name": "fineweb2_kor_hang:002_00001.parquet", "tokens_tokenized": 1397473250, "elapsed_seconds": 3699.582}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:39:19Z", "task_index": 14, "stream_name": "fineweb2_kor_hang:000_00000.parquet", "tokens_tokenized": 1411765265, "elapsed_seconds": 3713.256}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:39:32Z", "task_index": 27, "stream_name": "fineweb2_kor_hang:002_00003.parquet", "tokens_tokenized": 1401498608, "elapsed_seconds": 3665.991}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:39:40Z", "task_index": 16, "stream_name": "fineweb2_kor_hang:000_00002.parquet", "tokens_tokenized": 1417198398, "elapsed_seconds": 3734.395}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:39:52Z", "task_index": 26, "stream_name": "fineweb2_kor_hang:002_00002.parquet", "tokens_tokenized": 1399060273, "elapsed_seconds": 3695.391}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T03:40:18Z", "task_index": 28, "stream_name": "fineweb2_kor_hang:002_00004.parquet", "tokens_tokenized": 1399650919, "elapsed_seconds": 3703.675}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T04:20:31Z", "task_index": 9, "stream_name": "aihub_121_external", "tokens_tokenized": 1974696441, "elapsed_seconds": 6186.002}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T04:22:12Z", "task_index": 8, "stream_name": "aihub_121_pretrain", "tokens_tokenized": 3831484368, "elapsed_seconds": 6286.317}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T04:53:52Z", "task_index": 0, "stream_name": "phase1:nikl_newspaper", "tokens_tokenized": 2662500236, "elapsed_seconds": 8186.75}
+{"event": "map_task_done", "created_at_utc": "2026-06-09T05:11:02Z", "task_index": 1, "stream_name": "phase1:030", "tokens_tokenized": 1690419931, "elapsed_seconds": 9216.072}
+{"event": "reduce_start", "created_at_utc": "2026-06-09T05:11:02Z"}
+{
+  "output_dir": "data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25",
+  "tokens": 31209664512,
+  "raw_tokens_after_dedup": 31209667360,
+  "shards": 3721,
+  "map_elapsed_seconds": 9216.74,
+  "reduce_elapsed_seconds": 5220.308
+}
+{"event":"mapreduce_token_pack_done","finished_at_utc":"2026-06-09T06:38:25Z","pack_dir":"/DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25"}
+{
+  "created_at_utc": "2026-06-09T06:38:26Z",
+  "manifest": "data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25/manifest.json",
+  "status": "pass",
+  "tokens_field": "packed_tokens",
+  "token_value": 31209664512,
+  "min_tokens": 24000000000,
+  "tokenizer_path": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_vocab_size": 80000,
+  "expected_tokenizer_vocab_size": 80000,
+  "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+  "english_tokens": 1974387009,
+  "english_ratio": 0.06326203308179058,
+  "max_english_ratio": 0.12,
+  "korean_tokens": 29235280351,
+  "korean_ratio": 0.9367379669182094,
+  "min_korean_ratio": 0.85,
+  "domain_ratio": 0.1239699566602494,
+  "min_domain_ratio": 0.08,
+  "fineweb2_policy_core_ratio": 0.11863842655835342,
+  "official_primary_domain_ratio": 0.005861234882447014,
+  "min_official_primary_domain_ratio_warn": 0.02,
+  "synthetic_or_weakly_reviewed_ratio": 0.02843670160795972,
+  "max_synthetic_ratio": 0.05,
+  "errors": [],
+  "warnings": [
+    "official_primary_domain_ratio_low:0.005861 < 0.020000; report as source-volume limitation and rely on DAPT/post-training/eval for behavior."
+  ]
+}
+{"event":"mapreduce_validation_done","finished_at_utc":"2026-06-09T06:38:26Z","validation":"/DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25/validation_report_only.json"}
+{"event": "mapreduce_packed_token_warning_check", "packed_tokens": 31209664512, "warn_packed_tokens": 34000000000, "status": "warn", "warning": "packed_tokens_below_34b_goal_not_hard_fail"}
+[v0.0.9] mapreduce complete: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25

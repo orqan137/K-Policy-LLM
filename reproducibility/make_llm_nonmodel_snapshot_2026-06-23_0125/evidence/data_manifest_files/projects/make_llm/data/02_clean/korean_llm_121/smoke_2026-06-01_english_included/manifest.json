@@ -1,0 +1,73 @@
+{
+  "created_at_utc": "2026-06-01T00:52:07.719556+00:00",
+  "script": "scripts/prepare_121_korean_llm_data.py",
+  "raw_root": "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터",
+  "output_dir": "data/02_clean/korean_llm_121/smoke_2026-06-01_english_included",
+  "limits": {
+    "max_source_records": 500,
+    "max_other_rag_records": 500,
+    "max_other_external_records": 500,
+    "max_sft_records": 100,
+    "max_preference_records": 100,
+    "max_rl_prompt_records": 100,
+    "stage_other_external": true
+  },
+  "counts": {
+    "pretrain_train": 500,
+    "pretrain_other_rag_train": 500,
+    "pretrain_val": 500,
+    "pretrain_other_rag_val": 500,
+    "pretrain_other_rag_limit:train": 47074,
+    "pretrain_other_rag_limit:val": 10,
+    "skipped_other_member_after_limit:rag_korean": 40,
+    "pretrain_external_train": 500,
+    "pretrain_external_external_pes2o_train": 500,
+    "pretrain_external_val": 500,
+    "pretrain_external_external_pes2o_val": 500,
+    "pretrain_external_drop:external_pes2o:replacement_char": 7,
+    "pretrain_external_limit:train": 58951,
+    "pretrain_external_limit:val": 42,
+    "skipped_other_member_after_limit:external_pes2o": 294,
+    "skipped_other_member_after_limit:external_project_gutenberg": 272,
+    "skipped_zip_after_limit:pretrain": 50,
+    "rl_prompt_train": 100,
+    "member_limit_reached:PPO": 2,
+    "ignored_member:SFT": 2,
+    "ignored_member:RM": 2,
+    "preference_train": 100,
+    "member_limit_reached:RM": 2,
+    "sft_train": 100,
+    "member_limit_reached:SFT": 2,
+    "rl_prompt_val": 100,
+    "sft_val": 100,
+    "preference_val": 100
+  },
+  "processed_zips": [
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Other/Other.zip",
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/01.원천데이터/TS_02.RLHF데이터.zip",
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Training/02.라벨링데이터/TL_02.RLHF데이터.zip",
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/01.원천데이터/VS_02.RLHF데이터.zip",
+    "/DATA/castle/projects/make_llm/data/00_raw_external/121.한국어 성능이 개선된 초거대AI 언어모델 개발 및 데이터/3.개방데이터/1.데이터/Validation/02.라벨링데이터/VL.zip"
+  ],
+  "skipped_zips": [],
+  "outputs": {
+    "pretrain_train": "pretrain/train.jsonl",
+    "pretrain_val": "pretrain/val.jsonl",
+    "pretrain_external_train": "pretrain_external/train.jsonl",
+    "pretrain_external_val": "pretrain_external/val.jsonl",
+    "sft_train": "sft/train.jsonl",
+    "sft_val": "sft/val.jsonl",
+    "preference_train": "preference/train.jsonl",
+    "preference_val": "preference/val.jsonl",
+    "rl_prompt_train": "rl_prompts/train.jsonl",
+    "rl_prompt_val": "rl_prompts/val.jsonl"
+  },
+  "notes": [
+    "Unlabeled 121 corpus records are staged for pretraining only.",
+    "SFT/RM/PPO records are staged separately for post-training review.",
+    "Other.zip RaG data is staged as Korean pretraining text with deterministic hash split.",
+    "Other.zip external English data is excluded unless --stage-other-external is set.",
+    "Not-listable zip files are skipped; rerun after upload completion.",
+    "This staging step does not pack/tokenize data and does not mutate any versioned training dataset."
+  ]
+}

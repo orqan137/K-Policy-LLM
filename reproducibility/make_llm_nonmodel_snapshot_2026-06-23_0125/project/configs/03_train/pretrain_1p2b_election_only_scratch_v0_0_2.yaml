@@ -1,0 +1,27 @@
+run_type: pretrain_1p2b_election_only_scratch_v0_0_2
+run_id_prefix: pretrain_1p2b_election_only_scratch_v0_0_2
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/election_only_full_seq4096_2026-05-22_1325
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 200000
+learning_rate: 2.0e-4
+weight_decay: 0.1
+warmup_steps: 500
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 2759
+eval_every_steps: 2759
+seed: 42
+notes:
+  - Scratch pretraining loop using only newly added election raw/cleaned materials.
+  - No existing phase1 corpus is mixed into this training dataset.
+  - Existing tokenizer is reused for operational continuity; model weights are initialized from scratch.
+  - Dataset includes train-split election PDF chunks and non-heldout XLSX turnout tables.
+  - Held-out election eval sources and 제22대 국회의원선거 turnout XLSX archive are excluded from pretraining.

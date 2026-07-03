@@ -1,0 +1,803 @@
+{"event":"v0_0_9_posttrain_suite_start","created_at_utc":"2026-06-10T11:51:34Z","run_name":"v0_0_9_posttrain_suite_2026-06-10_115134","pack_dir":"/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134"}
+[v0.0.9 posttrain suite] hardware snapshot
+               total        used        free      shared  buff/cache   available
+Mem:           235Gi        42Gi       953Mi        21Mi       191Gi       191Gi
+Swap:             0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        17T  9.4T  6.2T  61% /DATA
+{'event': 'pretrain_validation_gate_pass', 'status': 'pass', 'korean_ratio': 0.9367379669182094, 'english_ratio': 0.06326203308179058}
+{
+  "audit_reference_fingerprints": {
+    "dapt_exclude_election_heldout_eval_source": {
+      "mtime_ns": 1779455015155473207,
+      "path": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/heldout_eval_source.jsonl",
+      "sha256": "5f0ebfc46525618bd59020a14bfa581faa73d60e789b9a0c69899709b2928c3f",
+      "size_bytes": 2692509
+    },
+    "dapt_exclude_election_pretrain_train": {
+      "mtime_ns": 1779455014647516401,
+      "path": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/pretrain_train.jsonl",
+      "sha256": "0b579dfc1a618a7e38b698942a27260c484d334f735221858ec26f5b8f878dbe",
+      "size_bytes": 6651366
+    }
+  },
+  "base_gate_required": true,
+  "base_posttrain_pack": "data/05_datasets/posttrain/v0_0_9_posttrain_candidate_2026-06-09_144957",
+  "blocking_errors": [],
+  "copied_stage_files": {
+    "dpo/train.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/dpo/train.jsonl",
+    "dpo/val.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/dpo/val.jsonl",
+    "grpo_numeric/eval.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/grpo_numeric/eval.jsonl",
+    "grpo_numeric/train.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/grpo_numeric/train.jsonl",
+    "grpo_numeric/val.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/grpo_numeric/val.jsonl",
+    "sft/eval.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/sft/eval.jsonl",
+    "sft/train.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/sft/train.jsonl",
+    "sft/val.jsonl": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/sft/val.jsonl"
+  },
+  "counts": {
+    "dapt": {
+      "train": 313,
+      "val": 34
+    },
+    "dpo": {
+      "train": 5122,
+      "val": 278
+    },
+    "grpo_numeric": {
+      "eval": 750,
+      "train": 4665,
+      "val": 778
+    },
+    "sft": {
+      "eval": 1784,
+      "train": 20436,
+      "val": 2781
+    }
+  },
+  "created_at": "2026-06-10T11:51:35Z",
+  "dapt_audit": {
+    "counts": {
+      "drop_heldout_eval_text_sha": 433,
+      "drop_not_narrative_text": 4809,
+      "drop_pretrain_text_sha": 1001,
+      "drop_safety_issue": 15,
+      "drop_too_short": 72,
+      "kept_train": 313,
+      "kept_val": 34,
+      "records_in": 6677
+    },
+    "heldout_eval_text_sha_reference": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/heldout_eval_source.jsonl",
+    "pretrain_text_sha_reference": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/pretrain_train.jsonl",
+    "source": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/rag_chunks.jsonl",
+    "source_family_overlap_note": "DAPT rows are from the election clean corpus family. Exact text_sha overlap with the election pretrain_train file and heldout eval source is removed, but source-family overlap with earlier pretraining is intentionally documented rather than hidden.",
+    "text_sha_overlap_policy": "drop rows whose text_sha256 appears in election pretrain_train or heldout_eval_source"
+  },
+  "dapt_tokenizer_audit": {
+    "blocking_errors": [],
+    "created_at": "2026-06-10T11:51:35Z",
+    "files": {
+      "dapt/train.jsonl": {
+        "count": 313,
+        "gt_seq_len": 0,
+        "max": 3757,
+        "p50": 1499,
+        "p90": 3503,
+        "p99": 3656,
+        "schema_errors": 0
+      },
+      "dapt/val.jsonl": {
+        "count": 34,
+        "gt_seq_len": 0,
+        "max": 3679,
+        "p50": 1072,
+        "p90": 3457,
+        "p99": 3576,
+        "schema_errors": 0
+      }
+    },
+    "seq_len": 4096,
+    "status": "pass",
+    "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+    "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+    "tokenizer_vocab_size": 80000
+  },
+  "dataset_id": "v0_0_9_posttrain_suite_2026-06-10_115134",
+  "input_fingerprints": {
+    "base:aihub121_dpo_train": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/train.jsonl",
+      "size_bytes": 101298119
+    },
+    "base:aihub121_dpo_val": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/preference/val.jsonl",
+      "size_bytes": 12533294
+    },
+    "base:aihub121_sft_train": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/train.jsonl",
+      "size_bytes": 44059653
+    },
+    "base:aihub121_sft_val": {
+      "mtime_ns": 1780278180553796325,
+      "path": "data/02_clean/korean_llm_121/full_2026-06-01_english_included/sft/val.jsonl",
+      "size_bytes": 5546034
+    },
+    "base:election_dpo_train": {
+      "mtime_ns": 1779969123500432118,
+      "path": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146/train.jsonl",
+      "size_bytes": 14238717
+    },
+    "base:election_dpo_val": {
+      "mtime_ns": 1779969123628420312,
+      "path": "data/05_datasets/dpo/election_grounded_preference_v0_0_3_2026-05-28_1146/val.jsonl",
+      "size_bytes": 1951510
+    },
+    "base:election_eval": {
+      "mtime_ns": 1779872785808792619,
+      "path": "data/05_datasets/eval/election_grounded_v0_0_3/eval.jsonl",
+      "size_bytes": 2244751
+    },
+    "base:election_sft_train": {
+      "mtime_ns": 1779872785644807525,
+      "path": "data/05_datasets/sft/election_grounded_v0_0_3/train.jsonl",
+      "size_bytes": 22821321
+    },
+    "base:election_sft_val": {
+      "mtime_ns": 1779872785776795527,
+      "path": "data/05_datasets/sft/election_grounded_v0_0_3/val.jsonl",
+      "size_bytes": 3098546
+    },
+    "base:maywell_dpo_train": {
+      "mtime_ns": 1780641811702093794,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference/train.jsonl",
+      "size_bytes": 234656040
+    },
+    "base:maywell_dpo_val": {
+      "mtime_ns": 1780641811786086764,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/preference/val.jsonl",
+      "size_bytes": 2463778
+    },
+    "base:maywell_sft_train": {
+      "mtime_ns": 1780641800115063180,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/train.jsonl",
+      "size_bytes": 7525395211
+    },
+    "base:maywell_sft_val": {
+      "mtime_ns": 1780641802566858096,
+      "path": "data/02_clean/maywell_korean/filtered_2026-06-05_0637/sft/val.jsonl",
+      "size_bytes": 75108549
+    },
+    "base:numeric_review": {
+      "mtime_ns": 1779707831208416444,
+      "path": "data/03_reviewed/election_tables_turnout_2026-05-25_1100/turnout_numeric_qa_review.jsonl",
+      "size_bytes": 58575250
+    },
+    "base_posttrain_manifest": {
+      "mtime_ns": 1781016653278806247,
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_candidate_2026-06-09_144957/manifest.json",
+      "sha256": "2ef050c46f23954fbb1476264963489cd8ee6302495dd309cd94923bdbd4006f",
+      "size_bytes": 15339
+    },
+    "dapt_election_rag_chunks": {
+      "mtime_ns": 1779455014987487493,
+      "path": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed/rag_chunks.jsonl",
+      "sha256": "b7bcdacf124150db0642a4eacb2e8416a9b80b59ad6d077a8c7f99c5c3d639e0",
+      "size_bytes": 31585349
+    }
+  },
+  "known_risks": [
+    "DAPT train is small and should be short; excessive epochs can overfit official-domain phrasing.",
+    "DAPT source-family overlaps with election clean corpus; exact text_sha overlap with election pretrain/eval is removed.",
+    "SFT/DPO/GRPO must not start for an official candidate until the base generation gate passes.",
+    "Public benchmark macro must remain a support signal, not the sole best-checkpoint gate."
+  ],
+  "lineage_audit": {
+    "content_overlap_checked": "partial_for_dapt_text_sha_only",
+    "content_overlap_note": "DAPT excludes exact text_sha256 overlap with election pretrain_train and heldout_eval_source. SFT/DPO/GRPO are audited at path/split level; the full pretrain token pack does not retain raw text.",
+    "exact_pretrain_suite_input_path_overlap_count": 0,
+    "exact_pretrain_suite_input_path_overlap_sample": [],
+    "forbidden_pretrain_hits_count": 0,
+    "forbidden_pretrain_hits_sample": [],
+    "pretrain_source_path_count": 126528,
+    "suite_input_path_count": 16
+  },
+  "output_dir": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134",
+  "pretrain_manifest": "data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25/manifest.json",
+  "purpose": "v0.0.9",
+  "schema_version_label": "v0_0_9",
+  "stage_order": [
+    "base_gate",
+    "dapt",
+    "sft",
+    "dpo",
+    "grpo_numeric"
+  ],
+  "stage_policy": {
+    "dapt": "Domain-adaptive continued pretraining text. Use only after base generation gate pass. Do not report as instruction following improvement by itself.",
+    "dpo": "Use after SFT gate. Maywell preference remains excluded due label inversion risk.",
+    "grpo_numeric": "Use after reward parser and trainer smoke. Restrict to numeric/table verifiable reward first.",
+    "sft": "Use after DAPT/base gate. Optimize chat format, EOS, grounded answers, refusal, numeric format."
+  },
+  "status": "pass",
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+  "trainable_files": {
+    "dapt/train.jsonl": true,
+    "dapt/val.jsonl": false,
+    "dpo/train.jsonl": true,
+    "dpo/val.jsonl": false,
+    "grpo_numeric/eval.jsonl": false,
+    "grpo_numeric/train.jsonl": true,
+    "grpo_numeric/val.jsonl": false,
+    "sft/eval.jsonl": false,
+    "sft/train.jsonl": true,
+    "sft/val.jsonl": false
+  },
+  "training_glob_policy": {
+    "dapt": [
+      "dapt/train.jsonl"
+    ],
+    "dpo": [
+      "dpo/train.jsonl"
+    ],
+    "grpo_numeric": [
+      "grpo_numeric/train.jsonl"
+    ],
+    "never_train": [
+      "dapt/val.jsonl",
+      "sft/val.jsonl",
+      "sft/eval.jsonl",
+      "dpo/val.jsonl",
+      "grpo_numeric/val.jsonl",
+      "grpo_numeric/eval.jsonl"
+    ],
+    "policy": "recursive globs are forbidden; train only the explicit stage train files listed here",
+    "sft": [
+      "sft/train.jsonl"
+    ]
+  }
+}
+{
+  "blocking_errors": [],
+  "created_at": "2026-06-10T11:51:42Z",
+  "files": {
+    "dpo/train": {
+      "count": 5122,
+      "duplicate_content_hash_count": 0,
+      "duplicate_example_ids_sample": [],
+      "error_count": 0,
+      "errors": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/dpo/train.jsonl",
+      "pii_or_mojibake_rows": {},
+      "replacement_char_rows": 0,
+      "rows_gt_20000_chars": 0,
+      "source_groups": {
+        "aihub121_general_preference": 1624,
+        "domain_election_preference": 2230,
+        "format_control_preference": 423,
+        "grounded_refusal_preference": 418,
+        "short_qa_preference": 427
+      },
+      "task_types": {
+        "answer_absent_refusal_preference": 418,
+        "format_control_preference": 423,
+        "grounded_summary": 476,
+        "grounding_limits": 787,
+        "policy_classification": 787,
+        "preference": 1624,
+        "short_answer_preference": 427,
+        "table_numeric_qa": 180
+      }
+    },
+    "dpo/val": {
+      "count": 278,
+      "duplicate_content_hash_count": 0,
+      "duplicate_example_ids_sample": [],
+      "error_count": 0,
+      "errors": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/dpo/val.jsonl",
+      "pii_or_mojibake_rows": {},
+      "replacement_char_rows": 0,
+      "rows_gt_20000_chars": 0,
+      "source_groups": {
+        "aihub121_general_preference": 271,
+        "format_control_preference": 1,
+        "grounded_refusal_preference": 2,
+        "short_qa_preference": 4
+      },
+      "task_types": {
+        "answer_absent_refusal_preference": 2,
+        "format_control_preference": 1,
+        "preference": 271,
+        "short_answer_preference": 4
+      }
+    },
+    "grpo_numeric/eval": {
+      "count": 750,
+      "duplicate_content_hash_count": 0,
+      "duplicate_example_ids_sample": [],
+      "error_count": 0,
+      "errors": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/grpo_numeric/eval.jsonl",
+      "pii_or_mojibake_rows": {},
+      "replacement_char_rows": 0,
+      "rows_gt_20000_chars": 0,
+      "source_groups": {
+        "domain_numeric_turnout": 750
+      },
+      "task_types": {
+        "turnout_numeric_difference": 750
+      }
+    },
+    "grpo_numeric/train": {
+      "count": 4665,
+      "duplicate_content_hash_count": 0,
+      "duplicate_example_ids_sample": [],
+      "error_count": 0,
+      "errors": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/grpo_numeric/train.jsonl",
+      "pii_or_mojibake_rows": {},
+      "replacement_char_rows": 0,
+      "rows_gt_20000_chars": 0,
+      "source_groups": {
+        "domain_numeric_turnout": 4665
+      },
+      "task_types": {
+        "turnout_numeric_difference": 4665
+      }
+    },
+    "grpo_numeric/val": {
+      "count": 778,
+      "duplicate_content_hash_count": 0,
+      "duplicate_example_ids_sample": [],
+      "error_count": 0,
+      "errors": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/grpo_numeric/val.jsonl",
+      "pii_or_mojibake_rows": {},
+      "replacement_char_rows": 0,
+      "rows_gt_20000_chars": 0,
+      "source_groups": {
+        "domain_numeric_turnout": 778
+      },
+      "task_types": {
+        "turnout_numeric_difference": 778
+      }
+    },
+    "sft/eval": {
+      "count": 1784,
+      "duplicate_content_hash_count": 0,
+      "duplicate_example_ids_sample": [],
+      "error_count": 0,
+      "errors": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/sft/eval.jsonl",
+      "pii_or_mojibake_rows": {},
+      "replacement_char_rows": 0,
+      "rows_gt_20000_chars": 0,
+      "source_groups": {
+        "domain_election_grounded_eval": 169,
+        "domain_numeric_turnout": 750,
+        "format_control": 106,
+        "grounded_refusal": 222,
+        "short_qa_core": 537
+      },
+      "task_types": {
+        "answer_absent_refusal": 222,
+        "grounded_summary": 42,
+        "grounding_limits": 53,
+        "json_format_control": 52,
+        "label_format_control": 54,
+        "policy_classification": 53,
+        "policy_comparison": 21,
+        "short_arithmetic_qa": 535,
+        "short_fact_qa": 2,
+        "turnout_numeric_difference": 750
+      }
+    },
+    "sft/train": {
+      "count": 20436,
+      "duplicate_content_hash_count": 0,
+      "duplicate_example_ids_sample": [],
+      "error_count": 0,
+      "errors": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/sft/train.jsonl",
+      "pii_or_mojibake_rows": {},
+      "replacement_char_rows": 0,
+      "rows_gt_20000_chars": 0,
+      "source_groups": {
+        "aihub121_general_sft": 3989,
+        "current_fact_anchored": 2,
+        "domain_election_grounded": 2380,
+        "domain_numeric_turnout": 4665,
+        "format_control": 1200,
+        "grounded_refusal": 2200,
+        "maywell_sft_capped": 1000,
+        "short_qa_core": 5000
+      },
+      "task_types": {
+        "answer_absent_refusal": 2200,
+        "dated_current_fact": 2,
+        "general_instruction": 3996,
+        "grounded_summary": 626,
+        "grounding_limits": 787,
+        "json_format_control": 606,
+        "label_format_control": 594,
+        "multi_turn_chat": 942,
+        "policy_classification": 787,
+        "short_arithmetic_qa": 4975,
+        "short_fact_qa": 25,
+        "table_numeric_qa": 180,
+        "turnout_numeric_difference": 4665,
+        "wikidata_qa": 51
+      }
+    },
+    "sft/val": {
+      "count": 2781,
+      "duplicate_content_hash_count": 0,
+      "duplicate_example_ids_sample": [],
+      "error_count": 0,
+      "errors": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/sft/val.jsonl",
+      "pii_or_mojibake_rows": {},
+      "replacement_char_rows": 0,
+      "rows_gt_20000_chars": 0,
+      "source_groups": {
+        "aihub121_general_sft": 600,
+        "domain_election_grounded": 356,
+        "domain_numeric_turnout": 778,
+        "format_control": 113,
+        "grounded_refusal": 246,
+        "maywell_sft_capped": 150,
+        "short_qa_core": 538
+      },
+      "task_types": {
+        "answer_absent_refusal": 246,
+        "general_instruction": 600,
+        "general_policy_instruction": 6,
+        "grounded_summary": 60,
+        "grounding_limits": 113,
+        "insufficient_evidence_refusal": 4,
+        "json_format_control": 54,
+        "label_format_control": 59,
+        "multi_turn_chat": 139,
+        "policy_classification": 113,
+        "short_arithmetic_qa": 537,
+        "short_fact_qa": 1,
+        "table_numeric_qa": 60,
+        "turnout_numeric_difference": 778,
+        "wikidata_qa": 11
+      }
+    }
+  },
+  "manifest_counts": {
+    "dapt": {
+      "train": 313,
+      "val": 34
+    },
+    "dpo": {
+      "train": 5122,
+      "val": 278
+    },
+    "grpo_numeric": {
+      "eval": 750,
+      "train": 4665,
+      "val": 778
+    },
+    "sft": {
+      "eval": 1784,
+      "train": 20436,
+      "val": 2781
+    }
+  },
+  "numeric_family_overlap": {
+    "train_eval": 0,
+    "train_val": 0,
+    "val_eval": 0
+  },
+  "numeric_prompt_audit": {
+    "grpo_eval": {
+      "checked": 750,
+      "error_count": 0,
+      "errors": []
+    },
+    "grpo_train": {
+      "checked": 4665,
+      "error_count": 0,
+      "errors": []
+    },
+    "grpo_val": {
+      "checked": 778,
+      "error_count": 0,
+      "errors": []
+    },
+    "sft_eval": {
+      "checked": 750,
+      "error_count": 0,
+      "errors": []
+    },
+    "sft_train": {
+      "checked": 4665,
+      "error_count": 0,
+      "errors": []
+    },
+    "sft_val": {
+      "checked": 778,
+      "error_count": 0,
+      "errors": []
+    }
+  },
+  "pack_dir": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134",
+  "pack_id": "v0_0_9_posttrain_suite_2026-06-10_115134",
+  "status": "pass"
+}
+{
+  "blocking_errors": [],
+  "created_at": "2026-06-10T11:51:54Z",
+  "files": {
+    "dpo/train.jsonl": {
+      "count": 5122,
+      "error_count": 0,
+      "errors": [],
+      "over_limit_sample": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/dpo/train.jsonl",
+      "source_groups": {
+        "aihub121_general_preference": 1624,
+        "domain_election_preference": 2230,
+        "format_control_preference": 423,
+        "grounded_refusal_preference": 418,
+        "short_qa_preference": 427
+      },
+      "task_types": {
+        "answer_absent_refusal_preference": 418,
+        "format_control_preference": 423,
+        "grounded_summary": 476,
+        "grounding_limits": 787,
+        "policy_classification": 787,
+        "preference": 1624,
+        "short_answer_preference": 427,
+        "table_numeric_qa": 180
+      },
+      "token_length": {
+        "gt_seq_len": 0,
+        "max": 2277,
+        "p50": 321,
+        "p90": 787,
+        "p95": 874,
+        "p99": 950
+      }
+    },
+    "dpo/val.jsonl": {
+      "count": 278,
+      "error_count": 0,
+      "errors": [],
+      "over_limit_sample": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/dpo/val.jsonl",
+      "source_groups": {
+        "aihub121_general_preference": 271,
+        "format_control_preference": 1,
+        "grounded_refusal_preference": 2,
+        "short_qa_preference": 4
+      },
+      "task_types": {
+        "answer_absent_refusal_preference": 2,
+        "format_control_preference": 1,
+        "preference": 271,
+        "short_answer_preference": 4
+      },
+      "token_length": {
+        "gt_seq_len": 0,
+        "max": 792,
+        "p50": 273,
+        "p90": 361,
+        "p95": 387,
+        "p99": 575
+      }
+    },
+    "grpo_numeric/eval.jsonl": {
+      "count": 750,
+      "error_count": 0,
+      "errors": [],
+      "over_limit_sample": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/grpo_numeric/eval.jsonl",
+      "source_groups": {
+        "domain_numeric_turnout": 750
+      },
+      "task_types": {
+        "turnout_numeric_difference": 750
+      },
+      "token_length": {
+        "gt_seq_len": 0,
+        "max": 197,
+        "p50": 151,
+        "p90": 164,
+        "p95": 175,
+        "p99": 196
+      }
+    },
+    "grpo_numeric/train.jsonl": {
+      "count": 4665,
+      "error_count": 0,
+      "errors": [],
+      "over_limit_sample": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/grpo_numeric/train.jsonl",
+      "source_groups": {
+        "domain_numeric_turnout": 4665
+      },
+      "task_types": {
+        "turnout_numeric_difference": 4665
+      },
+      "token_length": {
+        "gt_seq_len": 0,
+        "max": 165,
+        "p50": 147,
+        "p90": 153,
+        "p95": 155,
+        "p99": 159
+      }
+    },
+    "grpo_numeric/val.jsonl": {
+      "count": 778,
+      "error_count": 0,
+      "errors": [],
+      "over_limit_sample": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/grpo_numeric/val.jsonl",
+      "source_groups": {
+        "domain_numeric_turnout": 778
+      },
+      "task_types": {
+        "turnout_numeric_difference": 778
+      },
+      "token_length": {
+        "gt_seq_len": 0,
+        "max": 191,
+        "p50": 145,
+        "p90": 160,
+        "p95": 169,
+        "p99": 183
+      }
+    },
+    "sft/eval.jsonl": {
+      "count": 1784,
+      "error_count": 0,
+      "errors": [],
+      "over_limit_sample": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/sft/eval.jsonl",
+      "source_groups": {
+        "domain_election_grounded_eval": 169,
+        "domain_numeric_turnout": 750,
+        "format_control": 106,
+        "grounded_refusal": 222,
+        "short_qa_core": 537
+      },
+      "task_types": {
+        "answer_absent_refusal": 222,
+        "grounded_summary": 42,
+        "grounding_limits": 53,
+        "json_format_control": 52,
+        "label_format_control": 54,
+        "policy_classification": 53,
+        "policy_comparison": 21,
+        "short_arithmetic_qa": 535,
+        "short_fact_qa": 2,
+        "turnout_numeric_difference": 750
+      },
+      "token_length": {
+        "gt_seq_len": 0,
+        "max": 1078,
+        "p50": 152,
+        "p90": 201,
+        "p95": 713,
+        "p99": 969
+      }
+    },
+    "sft/train.jsonl": {
+      "count": 20436,
+      "error_count": 0,
+      "errors": [],
+      "over_limit_sample": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/sft/train.jsonl",
+      "source_groups": {
+        "aihub121_general_sft": 3989,
+        "current_fact_anchored": 2,
+        "domain_election_grounded": 2380,
+        "domain_numeric_turnout": 4665,
+        "format_control": 1200,
+        "grounded_refusal": 2200,
+        "maywell_sft_capped": 1000,
+        "short_qa_core": 5000
+      },
+      "task_types": {
+        "answer_absent_refusal": 2200,
+        "dated_current_fact": 2,
+        "general_instruction": 3996,
+        "grounded_summary": 626,
+        "grounding_limits": 787,
+        "json_format_control": 606,
+        "label_format_control": 594,
+        "multi_turn_chat": 942,
+        "policy_classification": 787,
+        "short_arithmetic_qa": 4975,
+        "short_fact_qa": 25,
+        "table_numeric_qa": 180,
+        "turnout_numeric_difference": 4665,
+        "wikidata_qa": 51
+      },
+      "token_length": {
+        "gt_seq_len": 0,
+        "max": 2277,
+        "p50": 151,
+        "p90": 647,
+        "p95": 725,
+        "p99": 917
+      }
+    },
+    "sft/val.jsonl": {
+      "count": 2781,
+      "error_count": 0,
+      "errors": [],
+      "over_limit_sample": [],
+      "path": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134/sft/val.jsonl",
+      "source_groups": {
+        "aihub121_general_sft": 600,
+        "domain_election_grounded": 356,
+        "domain_numeric_turnout": 778,
+        "format_control": 113,
+        "grounded_refusal": 246,
+        "maywell_sft_capped": 150,
+        "short_qa_core": 538
+      },
+      "task_types": {
+        "answer_absent_refusal": 246,
+        "general_instruction": 600,
+        "general_policy_instruction": 6,
+        "grounded_summary": 60,
+        "grounding_limits": 113,
+        "insufficient_evidence_refusal": 4,
+        "json_format_control": 54,
+        "label_format_control": 59,
+        "multi_turn_chat": 139,
+        "policy_classification": 113,
+        "short_arithmetic_qa": 537,
+        "short_fact_qa": 1,
+        "table_numeric_qa": 60,
+        "turnout_numeric_difference": 778,
+        "wikidata_qa": 11
+      },
+      "token_length": {
+        "gt_seq_len": 0,
+        "max": 1097,
+        "p50": 150,
+        "p90": 645,
+        "p95": 729,
+        "p99": 933
+      }
+    }
+  },
+  "pack_dir": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134",
+  "pack_id": "v0_0_9_posttrain_suite_2026-06-10_115134",
+  "seq_len": 4096,
+  "status": "pass",
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+  "tokenizer_vocab_size": 80000
+}
+{
+  "blocking_errors": [],
+  "content_overlap_checked": false,
+  "content_overlap_note": "The pretrain pack is tokenized and does not retain raw text. This audit verifies path-level leakage and split/trainable policy. Source-family reuse for domain SFT is allowed when eval splits remain held out and is documented in the posttrain manifest.",
+  "created_at": "2026-06-10T11:51:55Z",
+  "exact_input_path_overlap_count": 0,
+  "exact_input_path_overlap_sample": [],
+  "forbidden_pretrain_hits_count": 0,
+  "forbidden_pretrain_hits_sample": [],
+  "posttrain_dataset_id": "v0_0_9_posttrain_suite_2026-06-10_115134",
+  "posttrain_input_path_count": 16,
+  "posttrain_pack_dir": "data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134",
+  "pretrain_dataset_id": "v0.0.9",
+  "pretrain_manifest": "data/05_datasets/pretrain/v0_0_9_80k_mapreduce_ratio_fineweb2_15shards_2026-06-09_023724_fast24_1p25/manifest.json",
+  "pretrain_source_path_count": 126528,
+  "status": "pass",
+  "trainable_mismatches": {}
+}
+111M	/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134
+{"event":"v0_0_9_posttrain_suite_done","finished_at_utc":"2026-06-10T11:51:55Z","run_name":"v0_0_9_posttrain_suite_2026-06-10_115134","pack_dir":"/DATA/castle/projects/make_llm/data/05_datasets/posttrain/v0_0_9_posttrain_suite_2026-06-10_115134","log_path":"/DATA/castle/projects/make_llm/results/run_logs/v0_0_9_posttrain_suite_2026-06-10_115134.log"}

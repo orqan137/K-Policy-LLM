@@ -1,0 +1,24 @@
+run_type: pretrain_1b_overnight_test
+run_id_prefix: pretrain_1b_overnight_test
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.0b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/reasoning_64k_test_v1/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/reasoning_64k_seq4096_test_v1
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 1
+max_steps: 100000000
+learning_rate: 1.0e-4
+weight_decay: 0.01
+warmup_steps: 0
+precision: bf16
+gradient_checkpointing: true
+flash_attention: true
+packing: true
+save_every_steps: null
+eval_every_steps: null
+seed: 42
+notes:
+  - Long environment stability run on the current small seq4096 smoke corpus.
+  - This repeatedly cycles the small dataset and is not a quality pretraining run.
+  - Use --stop-after-seconds at launch so final checkpoint is written before the morning check.

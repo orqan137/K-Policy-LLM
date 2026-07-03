@@ -1,0 +1,93 @@
+{
+  "created_at_utc": "2026-05-22T03:26:38Z",
+  "script": "scripts/prepare_common_llm_benchmarks.py",
+  "output_root": "data/05_datasets/eval/public_benchmarks/normalized",
+  "cache_dir": "/DATA/castle/common/cache/hf/huggingface/datasets",
+  "benchmarks": [
+    {
+      "benchmark_id": "arc_challenge",
+      "status": "normalized",
+      "started_at_utc": "2026-05-22T03:26:10Z",
+      "ended_at_utc": "2026-05-22T03:26:13Z",
+      "output": "data/05_datasets/eval/public_benchmarks/normalized/arc_challenge.jsonl",
+      "examples": 299
+    },
+    {
+      "benchmark_id": "arc_easy",
+      "status": "normalized",
+      "started_at_utc": "2026-05-22T03:26:13Z",
+      "ended_at_utc": "2026-05-22T03:26:14Z",
+      "output": "data/05_datasets/eval/public_benchmarks/normalized/arc_easy.jsonl",
+      "examples": 570
+    },
+    {
+      "benchmark_id": "boolq",
+      "status": "normalized",
+      "started_at_utc": "2026-05-22T03:26:14Z",
+      "ended_at_utc": "2026-05-22T03:26:17Z",
+      "output": "data/05_datasets/eval/public_benchmarks/normalized/boolq.jsonl",
+      "examples": 3270
+    },
+    {
+      "benchmark_id": "commonsenseqa",
+      "status": "normalized",
+      "started_at_utc": "2026-05-22T03:26:17Z",
+      "ended_at_utc": "2026-05-22T03:26:19Z",
+      "output": "data/05_datasets/eval/public_benchmarks/normalized/commonsenseqa.jsonl",
+      "examples": 1221
+    },
+    {
+      "benchmark_id": "hellaswag",
+      "status": "normalized",
+      "started_at_utc": "2026-05-22T03:26:19Z",
+      "ended_at_utc": "2026-05-22T03:26:21Z",
+      "output": "data/05_datasets/eval/public_benchmarks/normalized/hellaswag.jsonl",
+      "examples": 10042
+    },
+    {
+      "benchmark_id": "mmlu",
+      "status": "normalized",
+      "started_at_utc": "2026-05-22T03:26:21Z",
+      "ended_at_utc": "2026-05-22T03:26:25Z",
+      "output": "data/05_datasets/eval/public_benchmarks/normalized/mmlu.jsonl",
+      "examples": 14042
+    },
+    {
+      "benchmark_id": "mmlu_pro",
+      "status": "normalized",
+      "started_at_utc": "2026-05-22T03:26:25Z",
+      "ended_at_utc": "2026-05-22T03:26:28Z",
+      "output": "data/05_datasets/eval/public_benchmarks/normalized/mmlu_pro.jsonl",
+      "examples": 12032
+    },
+    {
+      "benchmark_id": "openbookqa",
+      "status": "normalized",
+      "started_at_utc": "2026-05-22T03:26:28Z",
+      "ended_at_utc": "2026-05-22T03:26:31Z",
+      "output": "data/05_datasets/eval/public_benchmarks/normalized/openbookqa.jsonl",
+      "examples": 500
+    },
+    {
+      "benchmark_id": "truthfulqa_mc1",
+      "status": "normalized",
+      "started_at_utc": "2026-05-22T03:26:31Z",
+      "ended_at_utc": "2026-05-22T03:26:34Z",
+      "output": "data/05_datasets/eval/public_benchmarks/normalized/truthfulqa_mc1.jsonl",
+      "examples": 817
+    },
+    {
+      "benchmark_id": "winogrande",
+      "status": "normalized",
+      "started_at_utc": "2026-05-22T03:26:34Z",
+      "ended_at_utc": "2026-05-22T03:26:38Z",
+      "output": "data/05_datasets/eval/public_benchmarks/normalized/winogrande.jsonl",
+      "examples": 1267
+    }
+  ],
+  "notes": [
+    "These normalized views are eval-only.",
+    "English benchmarks use an English MCQ prompt in evaluate_public_benchmarks.py.",
+    "PIQA is omitted because datasets 4.8.5 rejects the available dataset script format."
+  ]
+}

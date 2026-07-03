@@ -1,0 +1,47 @@
+{
+  "created_at_utc": "2026-05-15T08:47:28Z",
+  "script": "scripts/export_training_corpus.py",
+  "input": "data/02_clean/clean_records/integration_smoke_v3/records.split.jsonl",
+  "tokenizer_train": "data/02_clean/tokenizer/integration_smoke_v3/train.txt",
+  "pretrain_jsonl": {
+    "train": "data/02_clean/pretrain_text/integration_smoke_v3/train.jsonl",
+    "val": "data/02_clean/pretrain_text/integration_smoke_v3/val.jsonl",
+    "eval": "data/02_clean/pretrain_text/integration_smoke_v3/eval.jsonl"
+  },
+  "counts": {
+    "tokenizer_lines": 14,
+    "pretrain": {
+      "val": 6,
+      "train": 9,
+      "eval": 6
+    },
+    "source_type": {
+      "bill_review": 3,
+      "assembly_qa": 3,
+      "general_korean_web": 3,
+      "news_article": 3,
+      "assembly_minutes": 3,
+      "assembly_summary_analysis": 3,
+      "government_policy_rss": 3
+    },
+    "tokenizer_source_dataset_chars": {
+      "022": 2184,
+      "023": 894,
+      "030": 2627,
+      "nikl_newspaper": 7428,
+      "nikl_kparlty_2021": 51564,
+      "nikl_assembly_summary": 23952,
+      "korea_policy_rss": 2507
+    },
+    "tokenizer_source_type_chars": {
+      "bill_review": 2184,
+      "assembly_qa": 894,
+      "general_korean_web": 2627,
+      "news_article": 7428,
+      "assembly_minutes": 51564,
+      "assembly_summary_analysis": 23952,
+      "government_policy_rss": 2507
+    },
+    "tokenizer_leakage_violations": 0
+  }
+}

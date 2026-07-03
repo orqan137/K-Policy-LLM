@@ -1,0 +1,28 @@
+run_type: pretrain_1p2b_v0_0_3_scratch_full_election_overnight
+run_id_prefix: pretrain_1p2b_v0_0_3_scratch_full_election_overnight
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.2b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/phase1_1p2b_361m_election_full_v0_0_3_2026-05-27_103921
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 20000
+learning_rate: 2.0e-4
+weight_decay: 0.1
+warmup_steps: 200
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: true
+flash_attention: false
+packing: true
+save_every_steps: 2400
+eval_every_steps: 2400
+seed: 42
+notes:
+  - v0.0.3 scratch pretraining run with fresh random weights.
+  - This intentionally does not resume from phase1 or any older version checkpoint.
+  - Uses the phase1 64K tokenizer only; tokenizer reuse is data-interface reuse, not model-weight reuse.
+  - Training data is the v0.0.3 361M-token packed dataset with full election corpus appended once.
+  - Save/eval interval is aligned to gradient_accumulation_steps=8.
+  - Public light eval runs at each checkpoint; checkpoint_best_public is preserved separately.

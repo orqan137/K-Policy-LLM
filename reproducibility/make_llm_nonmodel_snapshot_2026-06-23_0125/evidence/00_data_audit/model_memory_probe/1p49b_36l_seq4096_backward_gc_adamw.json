@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-05-14T08:04:12Z",
+  "model_config": "configs/02_model/make_llm_1.49b_36l_probe.yaml",
+  "params": 1490176000,
+  "params_b": 1.490176,
+  "batch_size": 1,
+  "seq_len": 4096,
+  "vocab_size": 64000,
+  "dtype": "bf16",
+  "device": "cuda:0",
+  "backward": true,
+  "optimizer": "adamw",
+  "gradient_checkpointing": true,
+  "loss": 11.48243522644043,
+  "init_seconds": 19.06622886657715,
+  "step_seconds": 2.5117735862731934,
+  "tokens_per_second": 1630.7202298744526,
+  "memory_gib": {
+    "peak_after_init": 2.775700092315674,
+    "peak_total": 14.40013599395752
+  }
+}

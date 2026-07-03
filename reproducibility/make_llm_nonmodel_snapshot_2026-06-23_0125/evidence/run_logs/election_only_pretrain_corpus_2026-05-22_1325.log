@@ -1,0 +1,58 @@
+{
+  "schema_version": "election_only_pretrain_manifest_v1",
+  "created_at_utc": "2026-05-22T13:37:23Z",
+  "script": "scripts/build_election_only_pretrain_corpus.py",
+  "clean_dir": "data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed",
+  "xlsx_jsonl": "data/01_extracted/external/election_raw_pdf_2026-05-22_1250_ocr_fixed/xlsx_sheets.jsonl",
+  "output_dir": "data/02_clean/election/election_only_pretrain_2026-05-22_1325",
+  "include_xlsx": true,
+  "min_chars": 160,
+  "records": 6901,
+  "source_counts": {
+    "pdf_chunks": 6209,
+    "xlsx_sheets": 692
+  },
+  "source_chars": {
+    "pdf_chunks": 13035355,
+    "xlsx_sheets": 12244287
+  },
+  "material_counts": {
+    "winner_pledge_collection": 971,
+    "party_policy_collection": 833,
+    "turnout_analysis": 3216,
+    "candidate_or_party_pledge_collection": 258,
+    "election_compendium": 931,
+    "turnout_table": 692
+  },
+  "paths": {
+    "train_jsonl": "data/02_clean/election/election_only_pretrain_2026-05-22_1325/train.jsonl"
+  },
+  "heldout_policy": [
+    "clean corpus split=val/eval is excluded",
+    "제22대 국회의원선거 turnout xlsx archive is excluded for numeric eval",
+    "existing phase1 corpus is not included"
+  ]
+}
+	Command being timed: "/DATA/castle/envs/make_llm/.venv/bin/python scripts/build_election_only_pretrain_corpus.py --clean-dir data/02_clean/election/election_corpus_2026-05-22_1250_ocr_fixed --xlsx-jsonl data/01_extracted/external/election_raw_pdf_2026-05-22_1250_ocr_fixed/xlsx_sheets.jsonl --output-dir data/02_clean/election/election_only_pretrain_2026-05-22_1325 --include-xlsx"
+	User time (seconds): 1.91
+	System time (seconds): 0.15
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 109756
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 49405
+	Voluntary context switches: 1
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 87944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

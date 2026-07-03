@@ -1,0 +1,52 @@
+{
+  "added_counts": {
+    "dpo": {
+      "train": 1131,
+      "val": 148
+    },
+    "sft": {
+      "eval": 461,
+      "train": 4170,
+      "val": 485
+    }
+  },
+  "base_dataset_id": "v0_0_9_posttrain_final_source_grounded_dedup_2026-06-12_0500",
+  "base_gate_required": true,
+  "base_pack": "data/05_datasets/posttrain/v0_0_9_posttrain_final_source_grounded_dedup_2026-06-12_0500",
+  "created_at": "2026-06-12T07:43:23Z",
+  "dataset_id": "v0_0_9_posttrain_repair_curriculum_2026-06-12_074210",
+  "notes": [
+    "This repair pack extends the validated final source-grounded pack without rewriting the original pack.",
+    "Synthetic policy/legal rows teach answer structure from hypothetical summaries and must not be reported as factual source records.",
+    "Observed failure DPO rows use model outputs as rejected answers; they are not human preference labels."
+  ],
+  "repair_policy": {
+    "current_fact_rows_are_date_anchored": true,
+    "observed_failure_probe_not_clean_eval_after_training": true,
+    "raw_and_chat_formats_both_included": true,
+    "synthetic_rows_are_narrow": true
+  },
+  "stage": "posttrain_repair_curriculum",
+  "tokenizer": "data/04_tokenizer/v0_0_9_80k_15shard_official_2026-06-08_092211/tokenizer.model",
+  "tokenizer_sha256": "313f809870a4e0edb688a5de36e985a3d1e1a688b9b8bb385e600aca5a12b297",
+  "tokenizer_vocab_size": 80000,
+  "trainable_files": {
+    "cpt_lawbook/train.jsonl": true,
+    "cpt_lawbook/val.jsonl": false,
+    "dapt/train.jsonl": true,
+    "dapt/val.jsonl": false,
+    "dpo/train.jsonl": true,
+    "dpo/val.jsonl": false,
+    "grpo_numeric/eval.jsonl": false,
+    "grpo_numeric/train.jsonl": true,
+    "grpo_numeric/val.jsonl": false,
+    "ppo_grounded/eval.jsonl": false,
+    "ppo_grounded/train.jsonl": true,
+    "ppo_grounded/val.jsonl": false,
+    "sft/eval.jsonl": false,
+    "sft/train.jsonl": true,
+    "sft/val.jsonl": false
+  },
+  "validation_report": "repair_validation_report.json",
+  "validation_status": "pass"
+}

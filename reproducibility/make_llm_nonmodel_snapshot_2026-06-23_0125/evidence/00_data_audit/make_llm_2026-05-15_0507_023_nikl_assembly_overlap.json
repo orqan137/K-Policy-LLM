@@ -1,0 +1,377 @@
+{
+  "created_at_utc": "2026-05-15T05:07:46Z",
+  "script": "scripts/profile_023_nikl_assembly_overlap.py",
+  "023": {
+    "records": 39643,
+    "unique_conference_numbers": 9663,
+    "unique_meeting_keys": 9070,
+    "unique_dates": 1626,
+    "date_min": "19960712",
+    "date_max": "20230130",
+    "qna_types": [
+      [
+        "추출형",
+        36623
+      ],
+      [
+        "단답형",
+        3010
+      ],
+      [
+        "unknown",
+        10
+      ]
+    ],
+    "context_chars": {
+      "min": 0,
+      "median": 1969,
+      "max": 82243
+    },
+    "examples": [
+      {
+        "path": "data/01_extracted/023/train/label/TL_국정감사/.extraction_complete.json",
+        "date": null,
+        "conference_number": ".extraction_complete",
+        "meeting_name": null,
+        "committee_name": null,
+        "agenda": null,
+        "question_present": false,
+        "answer_present": false,
+        "context_chars": 0
+      },
+      {
+        "path": "data/01_extracted/023/train/label/TL_국정감사/LAB_16대_2000_2000년10월19일_국정감사_건설교통위원회_0001(030045).json",
+        "date": null,
+        "conference_number": "030045",
+        "meeting_name": "국정감사",
+        "committee_name": "건설교통위원회",
+        "agenda": "감사개시",
+        "question_present": true,
+        "answer_present": true,
+        "context_chars": 626
+      },
+      {
+        "path": "data/01_extracted/023/train/label/TL_국정감사/LAB_16대_2000_2000년10월19일_국정감사_과학기술정보통신위원회_0001(029300).json",
+        "date": null,
+        "conference_number": "029300",
+        "meeting_name": "국정감사",
+        "committee_name": "과학기술정보통신위원회",
+        "agenda": "감사개시",
+        "question_present": true,
+        "answer_present": true,
+        "context_chars": 2438
+      }
+    ]
+  },
+  "nikl_kparlty_2021": {
+    "documents": 5395,
+    "unique_dates": 1934,
+    "date_min": "20000608",
+    "date_max": "20200519",
+    "categories": [
+      [
+        "회의록 > 국회소위원회 > 法案審査小委員會",
+        987
+      ],
+      [
+        "회의록 > 국회소위원회 > 법안심사소위원회",
+        456
+      ],
+      [
+        "회의록 > 국회소위원회 > 예산결산심사소위원회",
+        255
+      ],
+      [
+        "회의록 > 국회소위원회 > 豫算決算基金審査小委員會",
+        235
+      ],
+      [
+        "회의록 > 국회소위원회 > 法律案審査小委員會",
+        229
+      ],
+      [
+        "회의록 > 국회소위원회 > 예산결산기금심사소위원회",
+        220
+      ],
+      [
+        "회의록 > 국회소위원회 > 法案審査第1小委員會",
+        116
+      ],
+      [
+        "회의록 > 국회소위원회 > 豫算決算審査小委員會",
+        111
+      ],
+      [
+        "회의록 > 국회소위원회 > 조세소위원회",
+        111
+      ],
+      [
+        "회의록 > 국회소위원회 > 豫算案및基金運用計劃案調整小委員會",
+        103
+      ],
+      [
+        "회의록 > 국회소위원회 > 법안심사제1소위원회",
+        84
+      ],
+      [
+        "회의록 > 국회소위원회 > 法案審査第2小委員會",
+        79
+      ],
+      [
+        "회의록 > 국회소위원회 > 예산안등조정소위원회",
+        75
+      ],
+      [
+        "회의록 > 국회소위원회 > 租稅小委員會",
+        73
+      ],
+      [
+        "회의록 > 국회소위원회 > 법률안심사소위원회",
+        72
+      ],
+      [
+        "회의록 > 국회소위원회 > 법률안소위원회",
+        72
+      ],
+      [
+        "회의록 > 국회소위원회 > 법안심사제2소위원회",
+        64
+      ],
+      [
+        "회의록 > 국회소위원회 > 金融및經濟法案등審査小委員會",
+        62
+      ],
+      [
+        "회의록 > 국회소위원회 > 租稅法案등審査小委員會",
+        61
+      ],
+      [
+        "회의록 > 국회소위원회 > 請願審査小委員會",
+        59
+      ]
+    ],
+    "utterances": {
+      "min": 3,
+      "median": 670,
+      "max": 6455
+    },
+    "text_chars": {
+      "min": 79,
+      "median": 46166,
+      "max": 284206
+    },
+    "examples": [
+      {
+        "path": "data/01_extracted/nikl_kparlty_2021/NIKL_KParlty_2021_v1.1_JSON/NIKL_KParlty_2021_v1.1/Ω╡¡δª╜Ω╡¡∞û┤∞¢É Ω╡¡φÜî φÜî∞¥ÿδí¥ δºÉδ¡ë∞╣ÿ 2021(δ▓ä∞áä 1.1)/SBRW2100000001.json",
+        "doc_id": "SBRW2100000001.1",
+        "date": "20090925",
+        "title": "第284回國會(定期會)女性委員會會議錄(豫算決算基金審査小委員會)第1號",
+        "topic": "1. 2008회계연도 세입세출결산 > 가. 여성부 소관 / 2. 2008회계연도 기금결산 > 가. 여성발전기금",
+        "speaker_count": 13,
+        "utterances": 544,
+        "text_chars": 31143
+      },
+      {
+        "path": "data/01_extracted/nikl_kparlty_2021/NIKL_KParlty_2021_v1.1_JSON/NIKL_KParlty_2021_v1.1/Ω╡¡δª╜Ω╡¡∞û┤∞¢É Ω╡¡φÜî φÜî∞¥ÿδí¥ δºÉδ¡ë∞╣ÿ 2021(δ▓ä∞áä 1.1)/SBRW2100000002.json",
+        "doc_id": "SBRW2100000002.1",
+        "date": "20121115",
+        "title": "제311회국회(정기회)법제사법위원회회의록(법안심사제1소위원회)제1호",
+        "topic": "1. 헤이그 국제아동탈취협약 이행에 관한 법률안(정부 제출) / 2. 법원조직법 일부개정법률안(권성동 의원 대표발의) / 3. 사면법 일부개정법률안(오제세 의원 발의) / 4. 전자어음의 발행 및 유통에 관한 법률 일부개정법률안(권성동 의원 대표발의) / 5. 집합건물의 소유 및 관리에 관한 법률 일부개정법률안(정부 제출) / 6. 각급 법원의 설치와 관할구역에 관한 법률 일부개정법률안(김진표 의원 대표발의) / 7. 각급 법원의 설치와 관할구역에 관한 법률 일부개정법률안(원유철 의원 대표발의) / 8. 각급 법원의 설치와 관할구역에 관한 법률 일부개정법률안(안덕수 의원 대표발의) / 9. 각급 법원의 설치와 관할구역에 관한 법률 일부개정법률안(민홍철 의원 대표발의) / 10. 각급 법원의 설치와 관할구역에 관한 법률 일부개정법률안(서영교 의원 대표발의) / 11. 각급 법원의 설치와 관할구역에 관한 법률 일부개정법률안(신계륜 의원 대표발의) / 12. 각급 법원의 설치와 관할구역에 관한 법률 일부개정법률안(이춘석 의원 대표발의) / 5. 집합건물의 소유 및 관리에 관한 법률 일부개정법률안(정부 제출)(계속)",
+        "speaker_count": 20,
+        "utterances": 502,
+        "text_chars": 30371
+      },
+      {
+        "path": "data/01_extracted/nikl_kparlty_2021/NIKL_KParlty_2021_v1.1_JSON/NIKL_KParlty_2021_v1.1/Ω╡¡δª╜Ω╡¡∞û┤∞¢É Ω╡¡φÜî φÜî∞¥ÿδí¥ δºÉδ¡ë∞╣ÿ 2021(δ▓ä∞áä 1.1)/SBRW2100000003.json",
+        "doc_id": "SBRW2100000003.1",
+        "date": "20120917",
+        "title": "제311회국회(정기회)환경노동위원회회의록(법안심사소위원회)제1호",
+        "topic": "4. 자원의 절약과 재활용촉진에 관한 법률 일부개정법률안(최봉홍 의원 대표발의) / 1. 먹는물관리법 일부개정법률안(이완영 의원 대표발의) / 2. 물의 재이용 촉진 및 지원에 관한 법률 일부개정법률안(이낙연 의원 대표발의) / 3. 환경범죄 등의 단속 및 가중처벌에 관한 법률 일부개정법률안(정부 제출) / 5. 수질 및 수생태계 보전에 관한 법률 일부개정법률안(박기춘 의원 대표발의) / 6. 수질 및 수생태계 보전에 관한 법률 일부개정법률안(이찬열 의원 대표발의) / 7. 다중이용시설 등의 실내공기질관리법 일부개정법률안(한정애 의원 대표발의) / 8. 소음·진동관리법 일부개정법률안(심재철 의원 대표발의) / 9. 영산강·섬진강수계 물관리 및 주민지원 등에 관한 법률 일부개정법률안(우윤근 의원 대표발의) / 10. 한강수계 상수원수질개선 및 주민지원 등에 관한 법률 일부개정법률안(김진태 의원 대표발의) / 11. 건설폐기물의 재활용촉진에 관한 법률 일부개정법률안(주호영 의원 대표발의)",
+        "speaker_count": 14,
+        "utterances": 501,
+        "text_chars": 34147
+      }
+    ]
+  },
+  "nikl_assembly_summary": {
+    "documents": 800,
+    "unique_dates": 632,
+    "date_min": "20001012",
+    "date_max": "20200506",
+    "categories": [
+      [
+        "회의록 > 국회소위원회 > 法案審査小委員會",
+        150
+      ],
+      [
+        "회의록 > 국회소위원회 > 法律案審査小委員會",
+        49
+      ],
+      [
+        "회의록 > 국회소위원회 > 법안심사소위원회",
+        43
+      ],
+      [
+        "회의록 > 국회소위원회 > 예산결산심사소위원회",
+        29
+      ],
+      [
+        "회의록 > 국회소위원회 > 豫算決算基金審査小委員會",
+        24
+      ],
+      [
+        "회의록 > 국회소위원회 > 예산결산기금심사소위원회",
+        19
+      ],
+      [
+        "회의록 > 국회소위원회 > 租稅小委員會",
+        18
+      ],
+      [
+        "회의록 > 국회소위원회 > 法案審査第1小委員會",
+        17
+      ],
+      [
+        "회의록 > 국회소위원회 > 經濟財政小委員會",
+        16
+      ],
+      [
+        "회의록 > 국회소위원회 > 경제재정소위원회",
+        16
+      ],
+      [
+        "회의록 > 국회소위원회 > 제2소위원회",
+        15
+      ],
+      [
+        "회의록 > 국회소위원회 > 헌법개정소위원회",
+        14
+      ],
+      [
+        "회의록 > 국회소위원회 > 法案審査第2小委員會",
+        13
+      ],
+      [
+        "회의록 > 국회소위원회 > 法院關係法審査小委員會",
+        13
+      ],
+      [
+        "회의록 > 국회소위원회 > 법안심사제2소위원회",
+        12
+      ],
+      [
+        "회의록 > 국회소위원회 > 租稅法案등審査小委員會",
+        11
+      ],
+      [
+        "회의록 > 국회소위원회 > 檢察關係法審査小委員會",
+        11
+      ],
+      [
+        "회의록 > 국회소위원회 > 제1소위원회",
+        11
+      ],
+      [
+        "회의록 > 국회소위원회 > 공직선거법심사소위원회",
+        11
+      ],
+      [
+        "회의록 > 국회소위원회 > 豫算決算審査小委員會",
+        10
+      ]
+    ],
+    "sentences": {
+      "min": 177,
+      "median": 491,
+      "max": 1030
+    },
+    "summary_types": [
+      [
+        "Problems/Issues",
+        62139
+      ],
+      [
+        "Decisions",
+        3445
+      ],
+      [
+        "issue_abstract",
+        2267
+      ],
+      [
+        "Actions",
+        1360
+      ],
+      [
+        "main_summary",
+        800
+      ]
+    ],
+    "summary_reference_counts": {
+      "min": 0,
+      "median": 2,
+      "max": 254
+    },
+    "examples": [
+      {
+        "path": "data/01_extracted/nikl_assembly_summary/NIKL_SBSC_2023_v1.0/NIKL_SBSC_2023_v1.0/SBSC2300000215.json",
+        "doc_id": "SBRW2100000215.1",
+        "date": "20001207",
+        "title": "第215回國會(定期會)敎育委員會會議錄(法案審査小委員會)第2號",
+        "topic": "1. 私立學校法中改正法律案 / 2. 學院의設立·운영에관한法律中改正法律案 / 4. 敎育公務員法中改正法律案(黃祐呂 의원 대표발의) / 5. 敎育公務員法中改正法律案(趙富英 의원 대표발의) / 3. 私立學校敎職員年金法中改正法律案",
+        "speaker_count": 10,
+        "sentences": 561,
+        "summary_items": 73,
+        "summary_types": [
+          "Actions",
+          "Decisions",
+          "Problems/Issues",
+          "issue_abstract",
+          "main_summary"
+        ]
+      },
+      {
+        "path": "data/01_extracted/nikl_assembly_summary/NIKL_SBSC_2023_v1.0/NIKL_SBSC_2023_v1.0/SBSC2300000220.json",
+        "doc_id": "SBRW2100000220.1",
+        "date": "20001012",
+        "title": "第215回國會(定期會)豫算決算特別委員會會議錄(豫算案調整小委員會)第1號",
+        "topic": "1. 2000년도제1회추가경정예산안",
+        "speaker_count": 24,
+        "sentences": 644,
+        "summary_items": 117,
+        "summary_types": [
+          "Problems/Issues",
+          "issue_abstract",
+          "main_summary"
+        ]
+      },
+      {
+        "path": "data/01_extracted/nikl_assembly_summary/NIKL_SBSC_2023_v1.0/NIKL_SBSC_2023_v1.0/SBSC2300000231.json",
+        "doc_id": "SBRW2100000231.1",
+        "date": "20001128",
+        "title": "第215回國會(定期會)環境勞動委員會會議錄(豫算案審査小委員會)第1號",
+        "topic": "1. 2001년도노동부소관세입세출예산안 / 2. 2001년도실업대책예산확보에관한청원",
+        "speaker_count": 19,
+        "sentences": 651,
+        "summary_items": 110,
+        "summary_types": [
+          "Actions",
+          "Problems/Issues",
+          "issue_abstract",
+          "main_summary"
+        ]
+      }
+    ]
+  },
+  "overlap": {
+    "date_overlap": {
+      "023_and_kparlty_dates": 775,
+      "kparlty_docs_on_023_dates": 2416,
+      "kparlty_docs_on_023_dates_pct": 44.78,
+      "023_and_summary_dates": 266,
+      "summary_docs_on_023_dates": 333,
+      "summary_docs_on_023_dates_pct": 41.62
+    },
+    "important_caveat": "Date overlap is a coarse risk signal, not proof of same meeting. Split should use normalized meeting title/date/topic when parsers are added."
+  }
+}

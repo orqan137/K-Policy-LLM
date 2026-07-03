@@ -1,0 +1,82 @@
+{
+  "schema_version": "election_raw_pdf_extraction_manifest_v1",
+  "created_at_utc": "2026-05-22T11:35:17Z",
+  "ended_at_utc": "2026-05-22T11:35:17Z",
+  "script": "scripts/extract_election_raw_pdf.py",
+  "input_dir": "data/00_raw_external/raw_pdf",
+  "output_dir": "data/01_extracted/external/election_raw_pdf_smoke_2026-05-22_1130",
+  "max_pdfs": 1,
+  "max_pages_per_pdf": 5,
+  "max_zip_files": 1,
+  "max_xlsx_per_zip": 2,
+  "chunk_max_chars": 2400,
+  "chunk_min_chars": 120,
+  "pdf_summary": {
+    "pdf_files": 1,
+    "pdf_documents_jsonl": "data/01_extracted/external/election_raw_pdf_smoke_2026-05-22_1130/pdf_documents.jsonl",
+    "pdf_pages_jsonl": "data/01_extracted/external/election_raw_pdf_smoke_2026-05-22_1130/pdf_pages.jsonl",
+    "pdf_chunks_jsonl": "data/01_extracted/external/election_raw_pdf_smoke_2026-05-22_1130/pdf_chunks.jsonl",
+    "document_records": 1,
+    "page_records": 5,
+    "chunk_records": 4,
+    "document_stats": [
+      {
+        "doc_id": "election_pdf_703c0e24bdee",
+        "source_file_name": "[결과보고서] 제21대 국회의원선거 투표율 분석.pdf",
+        "page_count": 164,
+        "pages_extracted": 5,
+        "empty_pages": 2,
+        "chars": 9191,
+        "chunks": 4,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      }
+    ]
+  },
+  "xlsx_summary": {
+    "zip_files": 1,
+    "xlsx_sheets_jsonl": "data/01_extracted/external/election_raw_pdf_smoke_2026-05-22_1130/xlsx_sheets.jsonl",
+    "xlsx_sheet_records": 2,
+    "archive_stats": [
+      {
+        "archive_id": "election_zip_42bfa1825d46",
+        "archive_file_name": "[DATA] 제21대 국회의원선거 투표율 분석.zip",
+        "xlsx_files": 2,
+        "sheet_records": 2,
+        "errors": 0,
+        "language": "ko",
+        "country": "KR",
+        "source_family": "election_public_documents",
+        "election_round": 21,
+        "election_type": "national_assembly_election",
+        "material_type": "turnout_analysis",
+        "metadata": {
+          "language": "ko",
+          "country": "KR",
+          "source_family": "election_public_documents",
+          "election_round": 21,
+          "election_type": "national_assembly_election",
+          "material_type": "turnout_analysis"
+        }
+      }
+    ]
+  },
+  "material_type_counts": {
+    "turnout_analysis": 1
+  },
+  "election_type_counts": {
+    "national_assembly_election": 1
+  }
+}

@@ -1,0 +1,26 @@
+run_type: pretrain_1b_v0_0_7_full_unique_22b_ckptoff_resume
+run_id_prefix: pretrain_1b_v0_0_7_full_unique_22b_ckptoff_resume
+model_config: /DATA/castle/projects/make_llm/configs/02_model/make_llm_1.0b.yaml
+tokenizer_path: /DATA/castle/projects/make_llm/data/04_tokenizer/phase1_1p2b_64k_2026-05-18_010140/tokenizer.model
+train_data: /DATA/castle/projects/make_llm/data/05_datasets/pretrain/v0_0_7_all_sources_full_unique_2026-06-01_080232
+output_root: /DATA/castle/projects/make_llm/results/02_training_runs
+seq_len: 4096
+micro_batch_size: 1
+gradient_accumulation_steps: 8
+max_steps: 5411488
+learning_rate: 2.0e-4
+weight_decay: 0.1
+warmup_steps: 2000
+lr_schedule: cosine
+precision: bf16
+gradient_checkpointing: false
+flash_attention: false
+packing: true
+save_every_steps: 8192
+eval_every_steps: 8192
+seed: 42
+notes:
+  - Adapted v0.0.7 continuation config for A6000 efficiency testing.
+  - Keeps micro_batch_size and gradient_accumulation_steps unchanged so current trainer token accounting remains valid.
+  - Disables gradient checkpointing because the active A6000 run uses only about 12.9GB of 48GB.
+  - Resume checkpoints created by the original v0.0.7 run do not include data_iterator state, so this must be reported as model/optimizer/scheduler resume with data order restart.

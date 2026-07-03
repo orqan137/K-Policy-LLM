@@ -1,0 +1,86 @@
+policy_id: checkpoint_eval_v1
+goal: Track every saved checkpoint with reproducible logs and comparable metrics.
+
+principles:
+  - "Every saved checkpoint must have an eval registry row, even if expensive benchmarks are deferred."
+  - "Run cheap fixed validation on every saved checkpoint."
+  - "Run public benchmark smoke evaluation on every saved checkpoint when feasible."
+  - "Run full public benchmarks only on milestone checkpoints to avoid wasting GPU time."
+  - "Never use public benchmarks for tokenizer training, pretraining, SFT, DPO, synthetic data generation, or prompt construction."
+
+checkpoint_record:
+  required_files:
+    - checkpoint/config.json
+    - checkpoint/model*.safetensors
+    - training_run/progress.jsonl
+    - training_run/summary.json
+  eval_registry_path: /DATA/castle/projects/make_llm/results/03_evals/checkpoint_registry.jsonl
+
+tiers:
+  every_checkpoint:
+    name: light_eval
+    required: true
+    tasks:
+      - validation_lm_perplexity
+      - public_benchmark_smoke
+    public_benchmark_smoke:
+      max_examples_per_benchmark: 50
+      benchmarks:
+        - kmmlu_pro
+        - kobalt_700
+        - click
+    output_required:
+      - run_config.json
+      - summary.json
+      - predictions.jsonl
+      - launcher_stdout_stderr.log
+  milestone_checkpoint:
+    name: full_public_eval
+    required: true
+    trigger:
+      every_n_saved_checkpoints: 5
+      always_run_for:
+        - checkpoint_final
+        - best_validation_ppl
+    benchmarks:
+      - kmmlu_pro
+      - kobalt_700
+      - click
+    output_required:
+      - run_config.json
+      - summary.json
+      - predictions.jsonl
+      - launcher_stdout_stderr.log
+
+recommended_cadence:
+  smoke_or_short_run:
+    save_every_steps: 100
+    light_eval: every_saved_checkpoint
+    full_public_eval: final_only
+  pilot_run:
+    save_every_steps: 1000
+    light_eval: every_saved_checkpoint
+    full_public_eval: every_5_saved_checkpoints_and_final
+  long_run:
+    save_every_steps: 5000
+    light_eval: every_saved_checkpoint
+    full_public_eval: every_10_saved_checkpoints_and_final
+
+output_layout:
+  eval_root: /DATA/castle/projects/make_llm/results/03_evals
+  public_benchmark_run_template: "public_benchmarks/{run_alias}/{checkpoint_alias}/{eval_tier}_{timestamp}"
+
+minimum_summary_metrics:
+  - checkpoint_path
+  - checkpoint_alias
+  - eval_tier
+  - benchmark
+  - examples
+  - accuracy
+  - category_accuracy
+  - started_at_utc
+  - ended_at_utc
+  - elapsed_seconds
+  - device
+  - tokenizer_path
+  - git_or_script_state_note
