@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
   "accelerate>=1.0,<2",
-  "datasets>=3,<5",
+  "datasets>=3,<6",
   "evaluate>=0.4,<0.5",
   "numpy>=2,<3",
   "orjson>=3,<4",
