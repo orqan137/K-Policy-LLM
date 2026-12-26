@@ -128,6 +128,41 @@ def summarize(predictions: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
+def validate_labels(
+    rows: list[dict[str, Any]], benchmark_id: str, sp: spm.SentencePieceProcessor
+) -> dict[str, int]:
+    if not rows:
+        raise SystemExit(f"{benchmark_id}: empty benchmark")
+    tokens: dict[str, int] = {}
+    for number, row in enumerate(rows, start=1):
+        where = f"{benchmark_id} row {number}"
+        if not isinstance(row, dict):
+            raise SystemExit(f"{where}: expected an object")
+        labels = row.get("choice_labels")
+        if (
+            not isinstance(labels, list)
+            or len(labels) < 2
+            or any(not isinstance(label, str) or not label.strip() for label in labels)
+            or len(set(labels)) != len(labels)
+        ):
+            raise SystemExit(f"{where}: expected at least two distinct choice labels")
+        if row.get("answer_label") not in labels:
+            raise SystemExit(f"{where}: answer_label must identify a choice")
+        # Some datasets embed the choices directly in the question.
+        choices = row.get("choices")
+        if choices is not None and (not isinstance(choices, list) or len(choices) != len(labels)):
+            raise SystemExit(f"{where}: choices and choice_labels must be aligned")
+        for label in labels:
+            if label not in tokens:
+                ids = encode(sp, f" {label}")
+                if len(ids) != 1 or ids[0] == sp.unk_id():
+                    raise SystemExit(f"{where}: label {label!r} must encode as a single known token")
+                tokens[label] = ids[0]
+        if len({tokens[label] for label in labels}) != len(labels):
+            raise SystemExit(f"{where}: distinct choice labels must have distinct token IDs")
+    return tokens
+
+
 @torch.inference_mode()
 def evaluate_rows(
     *,
@@ -141,16 +176,11 @@ def evaluate_rows(
     max_length: int,
     pad_token_id: int,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    label_cache: dict[str, list[int]] = {}
-    for row in rows:
-        for label in row.get("choice_labels") or []:
-            label_cache.setdefault(str(label), encode(sp, f" {label}"))
-    multi_token_labels = {label: ids for label, ids in label_cache.items() if len(ids) != 1}
-    if multi_token_labels:
-        raise SystemExit(f"Label tokens must be single-token for fast next-token eval: {multi_token_labels}")
+    if batch_size <= 0 or max_length <= 0:
+        raise SystemExit("batch_size and max_length must be positive")
+    label_tokens = validate_labels(rows, benchmark_id, sp)
 
     predictions: list[dict[str, Any]] = []
-    batch_size = max(1, int(batch_size))
     started = time.time()
     for start in range(0, len(rows), batch_size):
         batch_rows = rows[start : start + batch_size]
@@ -170,12 +200,13 @@ def evaluate_rows(
         last_positions = mask_tensor.sum(dim=1) - 1
         for row_idx, row in enumerate(batch_rows):
             log_probs = torch.log_softmax(logits[row_idx, last_positions[row_idx]].float(), dim=-1)
-            scores = {
-                str(label): float(log_probs[label_cache[str(label)][0]].detach().cpu())
-                for label in row.get("choice_labels") or []
-            }
-            prediction = max(scores, key=scores.get) if scores else None
-            answer_label = row.get("answer_label")
+            labels = row["choice_labels"]
+            values = log_probs[[label_tokens[label] for label in labels]].tolist()
+            if not all(math.isfinite(value) for value in values):
+                raise SystemExit(f"{benchmark_id} row {start + row_idx + 1}: non-finite choice score")
+            scores = dict(zip(labels, values))
+            prediction = max(scores, key=scores.get)
+            answer_label = row["answer_label"]
             predictions.append(
                 {
                     "benchmark_id": benchmark_id,
@@ -205,7 +236,7 @@ def evaluate_rows(
                 ),
                 flush=True,
             )
-    return predictions, {"label_token_ids": {label: ids[0] for label, ids in sorted(label_cache.items())}}
+    return predictions, {"label_token_ids": dict(sorted(label_tokens.items()))}
 
 
 def main() -> int:

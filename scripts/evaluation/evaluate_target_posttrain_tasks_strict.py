@@ -14,17 +14,17 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import re
 import time
 import unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
-import sentencepiece as spm
-import torch
-from transformers import AutoModelForCausalLM
+if TYPE_CHECKING:
+    import sentencepiece as spm
 
 
 PROJECT = Path("/DATA/castle/projects/make_llm")
@@ -51,20 +51,33 @@ def rel(path: Path) -> str:
 
 def iter_jsonl(path: Path):
     with path.open(encoding="utf-8") as fp:
-        for line in fp:
+        for number, line in enumerate(fp, start=1):
             if line.strip():
-                yield json.loads(line)
+                row = json.loads(line)
+                if not isinstance(row, dict):
+                    raise SystemExit(f"{path}:{number}: expected an object")
+                yield number, row
+
+
+def example_id(value: Any, path: Path, number: int) -> str:
+    if type(value) is int or (isinstance(value, str) and value.strip()):
+        return str(value)
+    raise SystemExit(f"{path}:{number}: missing or invalid example ID")
 
 
 def load_target_rows(target_eval_dir: Path, limit_per_task: int | None = None) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     per_task = Counter()
+    seen: set[str] = set()
     for path in sorted(target_eval_dir.glob("*.jsonl")):
-        for row in iter_jsonl(path):
+        for number, row in iter_jsonl(path):
             task = str(row.get("task_type") or path.stem)
             if limit_per_task is not None and per_task[task] >= limit_per_task:
                 continue
-            row = dict(row)
+            row_id = example_id(row.get("example_id"), path, number)
+            if row_id in seen:
+                raise SystemExit(f"{path}:{number}: duplicate target ID {row_id!r}")
+            seen.add(row_id)
             row["_target_file"] = path.name
             rows.append(row)
             per_task[task] += 1
@@ -75,11 +88,17 @@ def load_target_rows(target_eval_dir: Path, limit_per_task: int | None = None) -
 
 def load_generations(path: Path) -> dict[str, str]:
     out: dict[str, str] = {}
-    for row in iter_jsonl(path):
-        row_id = str(row.get("id") or row.get("example_id") or "")
+    for number, row in iter_jsonl(path):
+        value = row.get("id")
+        if value is None or value == "":
+            value = row.get("example_id")
+        row_id = example_id(value, path, number)
+        if row_id in out:
+            raise SystemExit(f"{path}:{number}: duplicate generation ID {row_id!r}")
         completion = row.get("completion")
-        if row_id and isinstance(completion, str):
-            out[row_id] = completion
+        if not isinstance(completion, str):
+            raise SystemExit(f"{path}:{number}: expected a string completion")
+        out[row_id] = completion
     return out
 
 
@@ -133,10 +152,15 @@ def close_value_present(text: str, value: float, tolerance: float) -> bool:
     return numeric_close(numbers(text), value, tolerance)
 
 
+def reference_text(row: dict[str, Any]) -> str:
+    reference = row.get("reference_answer")
+    return "" if reference is None else str(reference)
+
+
 def short_answer_row(row: dict[str, Any]) -> bool:
     task = str(row.get("task_type") or "")
     prompt = str(row.get("prompt") or "")
-    reference = clean_completion(str(row.get("reference_answer") or ""))
+    reference = clean_completion(reference_text(row))
     return (
         "short_direct_answer" in task
         or "단답" in prompt
@@ -164,9 +188,14 @@ def weighted_score(parts: list[tuple[str, float, float]]) -> tuple[float, dict[s
 
 
 def numeric_answer_score(row: dict[str, Any], text: str) -> tuple[float, dict[str, float]]:
-    key = row.get("answer_key") if isinstance(row.get("answer_key"), dict) else {}
-    expected = float(key.get("value", 0.0))
-    tolerance = float(key.get("tolerance", 0.05))
+    key = row["answer_key"]
+    try:
+        expected = float(key["value"])
+        tolerance = float(key.get("tolerance", 0.05))
+    except (TypeError, ValueError, OverflowError) as exc:
+        raise SystemExit(f"{row.get('example_id')}: invalid numeric value or tolerance") from exc
+    if not math.isfinite(expected) or not math.isfinite(tolerance) or tolerance < 0:
+        raise SystemExit(f"{row.get('example_id')}: need a finite value and finite nonnegative tolerance")
     value_hit = 1.0 if close_value_present(text, expected, tolerance) else 0.0
 
     cue_parts: list[tuple[str, float, float]] = [("answer_value", 0.70, value_hit)]
@@ -198,7 +227,8 @@ def score_completion(row: dict[str, Any], completion: str) -> dict[str, Any]:
     len_score = length_score(row, text)
 
     key = row.get("answer_key") if isinstance(row.get("answer_key"), dict) else None
-    if key:
+    # Missing-data tasks can carry answer metadata without a numeric target.
+    if key and "value" in key:
         num_score, num_parts = numeric_answer_score(row, text)
         unit = str(key.get("unit", ""))
         unit_score = 1.0 if unit and contains_term(norm(text), compact(text), unit) else 0.0
@@ -283,6 +313,10 @@ def generate_completions(
     seed: int,
     batch_size: int,
 ) -> dict[str, str]:
+    import sentencepiece as spm
+    import torch
+    from transformers import AutoModelForCausalLM
+
     torch.manual_seed(seed)
     if torch.cuda.is_available():
         torch.cuda.manual_seed_all(seed)
@@ -336,7 +370,7 @@ def generate_completions(
             with torch.inference_mode():
                 output = model.generate(input_tensor, **kwargs)
             output_list = output.detach().cpu().tolist()
-            for row, output_ids, prompt_ids in zip(chunk, output_list, encoded):
+            for row, output_ids, prompt_ids in zip(chunk, output_list, encoded, strict=True):
                 completion = decode_new_text(sp, output_ids, max_len, stop_ids)
                 row_id = str(row["example_id"])
                 completions[row_id] = completion
@@ -439,7 +473,7 @@ def main() -> int:
     output_dir.mkdir(parents=True, exist_ok=True)
 
     if args.score_references:
-        completions = {str(row["example_id"]): str(row.get("reference_answer") or "") for row in rows}
+        completions = {str(row["example_id"]): reference_text(row) for row in rows}
         generations_path = output_dir / "reference_answers.jsonl"
         with generations_path.open("w", encoding="utf-8") as fp:
             for row in rows:
@@ -450,7 +484,7 @@ def main() -> int:
                             "task_type": row.get("task_type"),
                             "source_group": row.get("source_group"),
                             "target_file": row.get("_target_file"),
-                            "completion": row.get("reference_answer") or "",
+                            "completion": completions[str(row["example_id"])],
                         },
                         ensure_ascii=False,
                     )
@@ -508,7 +542,7 @@ def main() -> int:
             "name": "target_eval_strict_v2",
             "purpose": "project-internal target-task generation diagnostic, not a public benchmark or human score",
             "text_tasks": "active weights are normalized; sections 0.35 only when required_sections exist, required terms 0.25, forbidden absence 0.25, length 0.15",
-            "numeric_tasks": "active weights are normalized; numeric answer 0.45, unit 0.15, required terms 0.15, forbidden absence 0.15, length 0.10",
+            "numeric_tasks": "rows with answer_key.value use normalized weights; numeric answer 0.45, unit 0.15, required terms 0.15, forbidden absence 0.15, length 0.10",
             "matching": "Unicode NFKC and whitespace-normalized substring matching",
             "short_answer_length": "rows with short reference answers or explicit short-answer prompts use a 2-800 character length window",
         },
