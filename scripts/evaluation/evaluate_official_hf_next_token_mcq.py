@@ -160,8 +160,9 @@ def evaluate_rows(
         attention_mask = []
         for ids in prompt_ids:
             pad_len = max_len - len(ids)
-            input_ids.append([pad_token_id] * pad_len + ids)
-            attention_mask.append([0] * pad_len + [1] * len(ids))
+            # Right padding keeps the final prompt token at mask.sum() - 1.
+            input_ids.append(ids + [pad_token_id] * pad_len)
+            attention_mask.append([1] * len(ids) + [0] * pad_len)
         input_tensor = torch.tensor(input_ids, dtype=torch.long, device=device)
         mask_tensor = torch.tensor(attention_mask, dtype=torch.long, device=device)
         with torch.autocast(device_type=device.type, dtype=dtype, enabled=device.type == "cuda"):
