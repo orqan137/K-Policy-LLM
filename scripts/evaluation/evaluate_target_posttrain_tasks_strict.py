@@ -326,8 +326,8 @@ def generate_completions(
     sp = spm.SentencePieceProcessor(model_file=str(tokenizer_path))
     model = AutoModelForCausalLM.from_pretrained(
         checkpoint_dir,
-        torch_dtype=dtype if device.type == "cuda" else torch.float32,
-        low_cpu_mem_usage=True,
+        dtype=dtype if device.type == "cuda" else torch.float32,
+        local_files_only=True,
     ).to(device)
     model.eval()
 

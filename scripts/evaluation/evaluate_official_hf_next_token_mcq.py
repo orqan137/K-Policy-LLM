@@ -287,8 +287,8 @@ def main() -> int:
     pad_token_id = sp.pad_id() if sp.pad_id() >= 0 else max(sp.eos_id(), 0)
     model = AutoModelForCausalLM.from_pretrained(
         args.checkpoint_dir,
-        torch_dtype=dtype if device.type == "cuda" else torch.float32,
-        low_cpu_mem_usage=True,
+        dtype=dtype if device.type == "cuda" else torch.float32,
+        local_files_only=True,
     ).to(device)
     model.eval()
 
